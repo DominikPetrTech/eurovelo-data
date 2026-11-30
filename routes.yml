@@ -43,8 +43,7 @@ routes:
   name: EuroVelo 14 · Waters of Central Europe
   osm: relation[route=bicycle][network=icn][ref="EV14"]
   status: live
-  note: 'OSM relation lacks the section [HU]_6 Budapest – Gödöllő: 19 km gap between 19.1366,47.5037 and 19.3496,47.5964
-    (checked 2026-11-23). Rebuild (status build) once it is mapped in OSM.'
+  note: 'OSM relation lacks the section [HU]_6 Budapest – Gödöllő: 19 km gap between 19.1366,47.5037 and 19.3496,47.5964 (checked 2026-11-23). Rebuild (status build) once it is mapped in OSM.'
   built:
     date: '2026-11-18'
     km: 1130
@@ -70,7 +69,14 @@ routes:
   num: 11
   name: EuroVelo 11 · East Europe Route
   osm: relation[route=bicycle][network=icn][ref="EV11"]
-  status: build
+  status: live
+  built:
+    date: '2026-11-30'
+    km: 1866
+    gaps: 0
+    gap_km: 0.0
+    turns: 662
+    stages: 4
 - id: ev5
   kind: ev
   num: 5
