@@ -294,6 +294,18 @@
    },
    "kind": "caution",
    "note": "JSDI text truncated ('uzavřen prostor pro…'), 14 m for one day; not worth a detour"
+  },
+  "7417226": {
+   "title": {
+    "cs": "Dřevíkov – Veselý Kopec, III/3433: 6. 12. jednosměrný provoz (předvánoční jarmark)",
+    "en": "Dřevíkov – Veselý Kopec, road III/3433: one-way traffic on 6 Dec (Christmas market)"
+   },
+   "detour": {
+    "cs": "Silnice je zjednosměrněná kvůli jarmarku; počítejte s davem a parkujícími auty, v protisměru kolo veďte.",
+    "en": "The road is one-way for the market; expect crowds and parked cars, walk the bike against the one-way direction."
+   },
+   "kind": "caution",
+   "note": "one-way for a Christmas market, not a full closure"
   }
  }
 }
