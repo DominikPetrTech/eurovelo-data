@@ -951,6 +951,7 @@
     "en": "Ride the parallel Hlavní street (III/45710); one lane there until 4 Dec."
    },
    "source": "https://mapy.com/cs/dopravni?source=di&id=27592154",
+   "verified_by": "Dominik Petr, local knowledge, 2026-11-30",
    "geom": {
     "type": "LineString",
     "coordinates": [
