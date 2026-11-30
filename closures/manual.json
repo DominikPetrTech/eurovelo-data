@@ -1288,6 +1288,64 @@
     ]
    },
    "geometry_precision": "Zdroj uvádí jen 'mezi Maidenhead a Windsorem' bez přesných konců; úsek je celá trasa Maidenhead – Windsor (odhad), proto caution."
+  },
+  {
+   "id": "ev6-at-pupping-langer-haufen-2026",
+   "kind": "caution",
+   "title": {
+    "cs": "Pupping (Langer Haufen): Dunajská cyklostezka R1 uzavřena v pracovní dny (stavba nábřeží)",
+    "en": "Pupping (Langer Haufen): Danube Cycle Route R1 closed on weekdays (riverbank works)"
+   },
+   "from": "2026-11-09",
+   "to": "2027-03-31",
+   "detour": {
+    "cs": "Po–Pá uzavřeno, na místě značená objížďka. Přestávka v pracích mezi Vánoci a polovinou února. Přesný úsek není zveřejněn.",
+    "en": "Closed Mon–Fri, follow the signed diversion on site. Works pause between Christmas and mid-February. Exact section not published."
+   },
+   "source": "https://www.donauregion.at/en/current-news-danube-cycle-path/artikel/detail/10395/closure-of-the-danubecyclerouter1inthelangerhaufenarea.html",
+   "routes": [
+    "ev6"
+   ],
+   "slice": {
+    "a": [
+     14.04956,
+     48.32846
+    ],
+    "b": [
+     14.08591,
+     48.31817
+    ]
+   },
+   "geometry_precision": "Estimate: ±1.5 km of route around Rastplatz Langer Haufen (Brandstatt, Pupping, 48.3179/14.0643, ~400 m from our line); exact closed section not published."
+  },
+  {
+   "id": "ev6-at-mautern-schloss-2025",
+   "kind": "caution",
+   "title": {
+    "cs": "Mautern: Dunajská cyklostezka ve městě uzavřena (stavba u hotelu Schloss Mautern)",
+    "en": "Mautern: Danube cycle path closed within the town (works at Hotel Schloss Mautern)"
+   },
+   "from": "2025-05-01",
+   "to": "2027-04-30",
+   "detour": {
+    "cs": "Na místě značená objížďka městem. Most Mautern–Stein zůstává pro cyklisty otevřený (kyvadlově na semafory).",
+    "en": "Signed diversion through the town. The Mautern–Stein bridge stays open to cyclists (single lane, traffic lights)."
+   },
+   "source": "https://www.donau.com/en/latest-updates",
+   "routes": [
+    "ev6"
+   ],
+   "slice": {
+    "a": [
+     15.56059,
+     48.3938
+    ],
+    "b": [
+     15.58698,
+     48.4035
+    ]
+   },
+   "geometry_precision": "Estimate: our route through Mautern town up to the bridge; the source does not name the closed streets."
   }
  ]
 }

@@ -282,6 +282,18 @@
     "en": "The official car detour is one-way (Havlíčkova, Dukelská II/449); by bike go round the closed bit on nearby streets."
    },
    "kind": "closure"
+  },
+  "7425982": {
+   "title": {
+    "cs": "Karlovy Vary, Vřídelní (u č. p. 130/43): 16. 12. uzavřen 14 m dlouhý prostor",
+    "en": "Karlovy Vary, Vřídelní street (by no. 130/43): 14 m section closed on 16 Dec"
+   },
+   "detour": {
+    "cs": "Krátké místo, projeďte opatrně nebo kolo převeďte.",
+    "en": "Short spot: ride carefully or walk the bike past it."
+   },
+   "kind": "caution",
+   "note": "JSDI text truncated ('uzavřen prostor pro…'), 14 m for one day; not worth a detour"
   }
  }
 }

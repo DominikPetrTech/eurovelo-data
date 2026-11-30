@@ -69,14 +69,8 @@ routes:
   num: 11
   name: EuroVelo 11 · East Europe Route
   osm: relation[route=bicycle][network=icn][ref="EV11"]
-  status: live
-  built:
-    date: '2026-11-30'
-    km: 1866
-    gaps: 0
-    gap_km: 0.0
-    turns: 662
-    stages: 4
+  status: failed
+  error: 'Build 2026-11-30 gave only Norway + Finland (Honningsvåg – Mäntsälä, 1866 km, 0 gaps) of the official 6,950 km (en.eurovelo.com/ev11); EE, LV, LT, PL, SK, HU, RS, MK, GR missing. The OSM query seems to pick only the NO/FI relation, the other countries are under superroute 2766981 (OSM wiki EV11). Data removed from the app until fixed.'
 - id: ev5
   kind: ev
   num: 5
