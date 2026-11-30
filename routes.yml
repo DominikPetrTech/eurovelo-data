@@ -70,7 +70,7 @@ routes:
   num: 11
   name: EuroVelo 11 · East Europe Route
   osm: relation[route=bicycle][network=icn][ref="EV11"]
-  status: planned
+  status: build
 - id: ev5
   kind: ev
   num: 5
