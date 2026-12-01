@@ -59,4 +59,4 @@ jobs:
           git config user.email "eurovelo-bot@users.noreply.github.com"
           git add -A data closures routes.yml
           git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
-          git push
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
