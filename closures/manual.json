@@ -1007,8 +1007,8 @@
    "id": "ev9-cz-mikulovice-bela-path2-2026",
    "kind": "closure",
    "title": {
-    "cs": "Mikulovice – Hradec: další úsek cyklostezky podél Bělé zničený povodní, zákaz vjezdu cyklistů",
-    "en": "Mikulovice – Hradec: another stretch of the Bělá cycle path destroyed by the flood, closed to cyclists"
+    "cs": "Mikulovice – Hradec: cyklostezka podél Bělé po povodni částečně opravená, zákaz vjezdu cyklistů stále platí",
+    "en": "Mikulovice – Hradec: Bělá cycle path partly repaired after the flood, still closed to cyclists"
    },
    "from": "2026-10-01",
    "to": "2028-10-01",
@@ -1046,7 +1046,8 @@
      ]
     ]
    },
-   "approx": false
+   "approx": false,
+   "verified_by": "Dominik Petr, on site, 2026-12-01 (no-entry sign still up)"
   },
   {
    "id": "ev9-cz-pisecna-mk-2026",
