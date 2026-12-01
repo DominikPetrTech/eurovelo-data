@@ -939,19 +939,19 @@
   },
   {
    "id": "ev9-cz-mikulovice-bela-path-2026",
-   "kind": "closure",
+   "kind": "caution",
    "title": {
-    "cs": "Mikulovice: cyklostezka podél Bělé zničená povodní, zákaz vjezdu cyklistů",
-    "en": "Mikulovice: cycle path along the Bělá destroyed by the flood, closed to cyclists"
+    "cs": "Mikulovice: cyklostezka podél Bělé poškozená povodní – zákaz vjezdu už neplatí, povrch neopravený",
+    "en": "Mikulovice: cycle path along the Bělá damaged by the flood – no longer closed, surface not repaired"
    },
    "from": "2026-10-01",
-   "to": "2028-10-01",
+   "to": null,
    "detour": {
-    "cs": "Souběžně po ulici Hlavní (III/45710); tam je do 4. 12. zúžení na jeden pruh.",
-    "en": "Ride the parallel Hlavní street (III/45710); one lane there until 4 Dec."
+    "cs": "Průjezdné opatrně (rozbitý povrch). Pohodlnější je souběžná ulice Hlavní (III/45710).",
+    "en": "Passable with care (broken surface). The parallel Hlavní street (III/45710) is smoother."
    },
    "source": "https://mapy.com/cs/dopravni?source=di&id=27592154",
-   "verified_by": "Dominik Petr, local knowledge, 2026-11-30",
+   "verified_by": "Dominik Petr, on site, 2026-12-01",
    "geom": {
     "type": "LineString",
     "coordinates": [
@@ -998,49 +998,6 @@
      [
       17.31965,
       50.29815
-     ]
-    ]
-   },
-   "approx": false
-  },
-  {
-   "id": "ev9-cz-mikulovice-nabrezni-gap",
-   "kind": "closure",
-   "title": {
-    "cs": "Mikulovice, Nábřežní: úsek mezi oběma napojeními Sokolské neexistuje (na mapy.com přerušovaně)",
-    "en": "Mikulovice, Nábřežní: the stretch between the two Sokolská junctions does not exist (dashed on mapy.com)"
-   },
-   "detour": {
-    "cs": "Po ulici Sokolská (značená objížďka).",
-    "en": "Ride Sokolská street (signed detour)."
-   },
-   "source": "https://mapy.com/cs/zakladni?x=17.3139&y=50.2970&z=18",
-   "geom": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      17.31497,
-      50.29673
-     ],
-     [
-      17.31476,
-      50.29659
-     ],
-     [
-      17.31409,
-      50.29648
-     ],
-     [
-      17.31387,
-      50.29651
-     ],
-     [
-      17.31376,
-      50.29656
-     ],
-     [
-      17.3126,
-      50.29721
      ]
     ]
    },
