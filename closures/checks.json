@@ -292,18 +292,6 @@
   {
    "sev": "low",
    "route": "ev4",
-   "what": "expired item",
-   "detail": "jsdi-7425691 ended 2026-12-04"
-  },
-  {
-   "sev": "low",
-   "route": "ev4",
-   "what": "expired item",
-   "detail": "jsdi-7417226 ended 2026-12-06"
-  },
-  {
-   "sev": "low",
-   "route": "ev4",
    "what": "trip: there and back (ev)",
    "detail": "turns back at 18.22240,49.83404 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike)"
   },
@@ -546,36 +534,6 @@
    "route": "ev6",
    "what": "trip: there and back (ev)",
    "detail": "turns back at 1.32309,47.57430 on trip 1.47627,47.65944 → 1.29294,47.52509 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "expired item",
-   "detail": "jsdi-7428859 ended 2026-12-02"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "expired item",
-   "detail": "jsdi-7425691 ended 2026-12-04"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "expired item",
-   "detail": "jsdi-7413244 ended 2026-12-04"
-  },
-  {
-   "sev": "low",
-   "route": "ev9",
-   "what": "expired item",
-   "detail": "jsdi-7428844 ended 2026-12-04"
-  },
-  {
-   "sev": "low",
-   "route": "ev9",
-   "what": "expired item",
-   "detail": "jsdi-7428844 ended 2026-12-04"
   }
  ],
  "detours": [

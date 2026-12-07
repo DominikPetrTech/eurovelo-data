@@ -1,6 +1,6 @@
 # Sanity check 2026-12-07
 
-96 findings (27 high).
+89 findings (27 high).
 
 | severity | route | what | detail |
 |---|---|---|---|
@@ -52,8 +52,6 @@
 | low | ev15 | trip: there and back (ev) | turns back at 8.50279,49.39120 on trip 8.49624,49.39613 → 8.36950,49.69826 (walk) |
 | low | ev15 | trip: there and back (ev) | turns back at 7.32246,50.48921 on trip 7.21605,50.65667 → 7.36341,50.45235 (bike) |
 | low | ev15 | trip: there and back (ev) | turns back at 7.32248,50.48922 on trip 7.36342,50.46027 → 7.19541,50.65130 (bike) |
-| low | ev4 | expired item | jsdi-7425691 ended 2026-12-04 |
-| low | ev4 | expired item | jsdi-7417226 ended 2026-12-06 |
 | low | ev4 | trip: there and back (ev) | turns back at 18.22240,49.83404 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike) |
 | low | ev4 | trip: there and back (ev) | turns back at 18.28410,49.87308 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike) |
 | low | ev4 | trip: there and back (ev) | turns back at 18.32190,49.88565 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike) |
@@ -95,11 +93,6 @@
 | low | ev6 | trip: there and back (ev) | 1010 m out and back at 22.27472,44.60881 on trip 21.89594,44.64351 → 22.27809,44.61129 (walk) |
 | low | ev6 | trip: there and back (ev) | turns back at 1.32400,47.57457 on trip 1.28758,47.52091 → 1.48564,47.66227 (bike) |
 | low | ev6 | trip: there and back (ev) | turns back at 1.32309,47.57430 on trip 1.47627,47.65944 → 1.29294,47.52509 (bike) |
-| low | ev7 | expired item | jsdi-7428859 ended 2026-12-02 |
-| low | ev7 | expired item | jsdi-7425691 ended 2026-12-04 |
-| low | ev7 | expired item | jsdi-7413244 ended 2026-12-04 |
-| low | ev9 | expired item | jsdi-7428844 ended 2026-12-04 |
-| low | ev9 | expired item | jsdi-7428844 ended 2026-12-04 |
 
 ## Detours ridden
 
