@@ -43,8 +43,13 @@ def iso(d):
 
 
 def active_soon(frm, to):
-    f = dt.date.fromisoformat(frm) if frm else None
-    t = dt.date.fromisoformat(to) if to else None
+    def d(s):  # a malformed date must not stop the whole run
+        try:
+            return dt.date.fromisoformat(s) if s else None
+        except (ValueError, TypeError):
+            print(f"bad date {s!r} ignored", flush=True)
+            return None
+    f, t = d(frm), d(to)
     if t and t < TODAY:
         return False
     if f and f > TODAY + dt.timedelta(days=AHEAD_DAYS):
@@ -292,6 +297,19 @@ def scan_osm(routes, log):
     return osm_items(found), done
 
 
+def osm_date(s):
+    """OSM opening_date as YYYY-MM-DD: '2029' -> 2029-12-31, '2027-05' -> 2027-05-28; anything else unusable -> None."""
+    s = (s or "").strip()[:10]
+    if re.fullmatch(r"\d{4}", s):
+        s += "-12-31"
+    elif re.fullmatch(r"\d{4}-\d{2}", s):
+        s += "-28"
+    try:
+        return dt.date.fromisoformat(s).isoformat()
+    except ValueError:
+        return None
+
+
 def osm_items(found):
     out = []
     for wid, (geom, tags, night) in found.items():
@@ -300,7 +318,7 @@ def osm_items(found):
             continue
         nm = f"{tags['name']}: " if tags.get("name") else ""
         it = {"id": f"osm-{'night' if night else 'constr'}-{wid}", "kind": "caution", "from": None,
-              "to": (tags.get("opening_date") + ("-28" if len(tags.get("opening_date", "")) == 7 else ""))[:10] if tags.get("opening_date") and not night else None,
+              "to": osm_date(tags.get("opening_date")) if not night else None,
               "source": f"https://www.openstreetmap.org/way/{wid}", "geom": geom, "src": "OpenStreetMap"}
         if night:
             it["title"] = {"cs": f"{nm}stezka v noci uzavřena (od soumraku do svítání)", "en": f"{nm}path closed at night (sunset to sunrise)"}

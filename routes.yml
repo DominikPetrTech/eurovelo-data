@@ -78,6 +78,7 @@ routes:
   name: EuroVelo 5 · Via Romea Francigena
   osm: relation[route=bicycle][network=icn][ref="EV5"]
   status: live
+  note: 'Built 2026-12-07 from OSM: Canterbury – Brindisi, 3182 km (official 3,200–3,300 km, en.eurovelo.com/ev5). Two long gaps in the OSM relation (not checked on a map yet): 24.8 km at 7.3582,47.7512 (Alsace, Mulhouse area) and 27.4 km at 17.1081,40.5832 (Apulia, Taranto area). Rebuild (status build) once mapped in OSM.'
   built:
     date: '2026-12-07'
     km: 3182
