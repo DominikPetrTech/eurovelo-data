@@ -1,167 +1,167 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-07",
  "issues": [
   {
    "sev": "high",
    "route": "ev14",
    "what": "trip: there and back (exit)",
-   "detail": "turns back at 14.73036,47.42845 on trip 14.75045,47.42865 → 14.71310,47.43285 (bike)"
+   "detail": "turns back at 13.22227,47.41281 on trip 13.45912,47.38089 → 13.22789,47.40538 (bike)"
   },
   {
    "sev": "high",
    "route": "ev14",
-   "what": "trip: there and back (exit)",
-   "detail": "turns back at 14.72599,47.44034 on trip 14.75045,47.42865 → 14.71310,47.43285 (bike)"
+   "what": "trip: there and back (approach)",
+   "detail": "245 m out and back at 17.64838,46.78060 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
   },
   {
    "sev": "high",
    "route": "ev14",
-   "what": "trip: there and back (exit)",
-   "detail": "turns back at 14.72624,47.43758 on trip 14.75045,47.42865 → 14.71310,47.43285 (bike)"
+   "what": "trip: there and back (approach)",
+   "detail": "175 m out and back at 17.69096,46.79251 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
   },
   {
    "sev": "high",
    "route": "ev14",
-   "what": "trip: there and back (exit)",
-   "detail": "turns back at 14.71347,47.43446 on trip 14.75045,47.42865 → 14.71310,47.43285 (bike)"
+   "what": "trip: there and back (approach)",
+   "detail": "165 m out and back at 17.76783,46.81430 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
   },
   {
    "sev": "high",
    "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "110 m out and back at 17.89163,46.91020 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.44459,46.78377 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.64826,46.78057 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.69090,46.79257 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.76781,46.81438 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.89475,46.91684 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 17.88952,46.91121 on trip 17.31525,46.74837 → 17.08019,46.98189 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 15.30601,47.37448 on trip 15.30583,47.38567 → 15.33107,47.13420 (walk)"
+  },
+  {
+   "sev": "high",
+   "route": "ev14",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 15.68347,47.09810 on trip 15.68235,47.09921 → 15.97413,46.94830 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev15",
+   "what": "trip: there and back (approach)",
+   "detail": "1455 m out and back at 8.36548,49.68246 on trip 8.35542,49.69387 → 8.49311,49.38689 (walk)"
+  },
+  {
+   "sev": "high",
+   "route": "ev2",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 32.20555,54.82940 on trip 32.21241,54.83129 → 32.65707,54.91566 (bike)"
+  },
+  {
+   "sev": "high",
+   "route": "ev2",
    "what": "trip: there and back (exit)",
-   "detail": "turns back at 17.89473,46.91730 on trip 18.32756,47.09489 → 17.89350,46.95108 (bike)"
+   "detail": "turns back at 21.64667,52.51781 on trip 21.11694,52.29440 → 21.65701,52.52640 (bike)"
   },
   {
    "sev": "high",
-   "route": "ev2",
+   "route": "ev4",
    "what": "trip: there and back (link)",
-   "detail": "400 m out and back at -6.19525,53.34498 on trip -5.34779,53.33102 → -4.65879,53.30958 (walk)"
+   "detail": "turns back at 6.15988,51.37035 on trip 6.10637,51.35495 → 6.56041,51.22466 (bike)"
   },
   {
    "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "855 m out and back at -4.47150,54.14787 on trip -5.34779,53.33102 → -4.65879,53.30958 (walk)"
+   "route": "ev4",
+   "what": "trip: there and back (exit)",
+   "detail": "turns back at 16.67914,49.15127 on trip 16.56654,49.18851 → 16.68062,49.15075 (bike)"
   },
   {
    "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at -6.19510,53.34496 on trip -5.34779,53.33102 → -4.65879,53.30958 (walk)"
+   "route": "ev4",
+   "what": "trip: there and back (approach)",
+   "detail": "1495 m out and back at 3.37771,51.34928 on trip 3.36393,51.36261 → 2.94405,51.24362 (walk)"
   },
   {
    "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at -4.47136,54.14783 on trip -5.34779,53.33102 → -4.65879,53.30958 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "855 m out and back at -4.47153,54.14787 on trip -4.65156,53.30674 → -5.35821,53.32662 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "400 m out and back at -6.19523,53.34502 on trip -4.65156,53.30674 → -5.35821,53.32662 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at -3.96839,53.26191 on trip -4.65156,53.30674 → -5.35821,53.32662 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at -4.47139,54.14784 on trip -4.65156,53.30674 → -5.35821,53.32662 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev2",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at -6.19508,53.34501 on trip -4.65156,53.30674 → -5.35821,53.32662 (walk)"
+   "route": "ev5",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 7.08176,49.02055 on trip 7.10859,49.02362 → 7.04713,49.00550 (bike)"
   },
   {
    "sev": "high",
    "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "130 m out and back at 6.03187,47.22224 on trip 5.93160,47.16584 → 6.18021,47.28468 (bike)"
+   "what": "trip: there and back (exit)",
+   "detail": "turns back at 16.37671,48.26859 on trip 16.21911,48.34681 → 16.37029,48.27741 (bike)"
   },
   {
    "sev": "high",
    "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "turns back at 6.04135,47.21781 on trip 5.93160,47.16584 → 6.18021,47.28468 (bike)"
+   "what": "trip: there and back (exit)",
+   "detail": "turns back at 22.27300,44.60046 on trip 21.89594,44.64351 → 22.27809,44.61129 (walk)"
   },
   {
    "sev": "high",
    "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "125 m out and back at 6.03164,47.22231 on trip 6.16735,47.29300 → 5.92491,47.17766 (bike)"
-  },
-  {
-   "sev": "high",
-   "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "turns back at 6.06365,47.22684 on trip 6.16735,47.29300 → 5.92491,47.17766 (bike)"
-  },
-  {
-   "sev": "high",
-   "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "turns back at 6.04134,47.21778 on trip 6.16735,47.29300 → 5.92491,47.17766 (bike)"
-  },
-  {
-   "sev": "high",
-   "route": "ev6",
-   "what": "trip: there and back (link)",
-   "detail": "1495 m out and back at 18.86575,47.81533 on trip 19.09448,47.79559 → 18.67234,47.79521 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev6",
-   "what": "trip: there and back (detour)",
-   "detail": "turns back at 1.34781,47.59533 on trip 1.18093,47.47991 → 1.58758,47.73080 (bike)"
+   "what": "trip: there and back (exit)",
+   "detail": "turns back at 22.27295,44.59875 on trip 21.89594,44.64351 → 22.27809,44.61129 (walk)"
   },
   {
    "sev": "high",
    "route": "ev6",
    "what": "trip: there and back (approach)",
-   "detail": "1490 m out and back at 1.57203,47.71608 on trip 1.58292,47.71935 → 1.18371,47.48401 (bike)"
+   "detail": "turns back at 22.27300,44.59878 on trip 22.28098,44.59615 → 21.90891,44.64029 (walk)"
+  },
+  {
+   "sev": "high",
+   "route": "ev6",
+   "what": "trip: there and back (approach)",
+   "detail": "turns back at 22.27298,44.60049 on trip 22.28098,44.59615 → 21.90891,44.64029 (walk)"
   },
   {
    "sev": "high",
    "route": "ev6",
    "what": "trip: there and back (detour)",
-   "detail": "turns back at 1.34690,47.59466 on trip 1.58292,47.71935 → 1.18371,47.48401 (bike)"
+   "detail": "turns back at 1.34783,47.59535 on trip 1.28758,47.52091 → 1.48564,47.66227 (bike)"
   },
   {
    "sev": "high",
-   "route": "ev7",
-   "what": "trip: there and back (exit)",
-   "detail": "turns back at 11.56228,46.64463 on trip 11.69157,46.80730 → 11.56304,46.64637 (walk)"
-  },
-  {
-   "sev": "high",
-   "route": "ev9",
+   "route": "ev6",
    "what": "trip: there and back (detour)",
-   "detail": "545 m out and back at 17.22356,49.61680 on trip 16.93041,49.77367 → 17.21634,49.61654 (bike)"
-  },
-  {
-   "sev": "high",
-   "route": "ev9",
-   "what": "trip: there and back (exit)",
-   "detail": "turns back at 17.22343,49.61678 on trip 16.93041,49.77367 → 17.21634,49.61654 (bike)"
-  },
-  {
-   "sev": "high",
-   "route": "ev9",
-   "what": "trip: approach over closure",
-   "detail": "60 m of the approach runs on jsdi-7236966 (trip 17.22769,49.61717 → 16.94017,49.77854)"
+   "detail": "turns back at 1.34688,47.59465 on trip 1.47627,47.65944 → 1.29294,47.52509 (bike)"
   },
   {
    "sev": "medium",
@@ -170,382 +170,412 @@
    "detail": "19.0 km at 19.3496,47.5964"
   },
   {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "170 m out and back at 24.40386,58.40428 on trip 24.28946,58.32918 → 24.58687,58.31820 (bike)"
+   "sev": "medium",
+   "route": "ev5",
+   "what": "long gap",
+   "detail": "24.8 km at 7.3582,47.7512"
+  },
+  {
+   "sev": "medium",
+   "route": "ev5",
+   "what": "long gap",
+   "detail": "27.4 km at 17.1081,40.5832"
   },
   {
    "sev": "low",
    "route": "ev13",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 24.40405,58.40423 on trip 24.28946,58.32918 → 24.58687,58.31820 (bike)"
+   "detail": "turns back at 18.39788,54.72169 on trip 18.47157,54.67073 → 17.94475,54.81311 (walk)"
   },
   {
    "sev": "low",
    "route": "ev13",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 24.49581,58.38764 on trip 24.28946,58.32918 → 24.58687,58.31820 (bike)"
+   "detail": "turns back at 18.39788,54.72168 on trip 17.95669,54.81703 → 18.45649,54.66078 (walk)"
   },
   {
    "sev": "low",
    "route": "ev13",
    "what": "trip: there and back (ev)",
-   "detail": "165 m out and back at 24.40387,58.40424 on trip 24.59476,58.32099 → 24.28587,58.33407 (bike)"
+   "detail": "turns back at 10.02046,51.37477 on trip 10.24117,51.49186 → 9.92770,51.33467 (bike)"
   },
   {
    "sev": "low",
    "route": "ev13",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 24.49581,58.38765 on trip 24.59476,58.32099 → 24.28587,58.33407 (bike)"
+   "detail": "turns back at 10.02051,51.37473 on trip 9.91772,51.33776 → 10.25339,51.48536 (bike)"
   },
   {
    "sev": "low",
-   "route": "ev13",
+   "route": "ev14",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 24.40404,58.40425 on trip 24.59476,58.32099 → 24.28587,58.33407 (bike)"
+   "detail": "turns back at 15.32660,47.18025 on trip 15.32487,47.13615 → 15.30044,47.38876 (walk)"
   },
   {
    "sev": "low",
-   "route": "ev15",
+   "route": "ev14",
    "what": "trip: there and back (ev)",
-   "detail": "200 m out and back at 7.53022,48.11699 on trip 7.68368,48.39191 → 7.53674,48.03413 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev15",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.64999,48.31954 on trip 7.68368,48.39191 → 7.53674,48.03413 (bike)"
+   "detail": "turns back at 15.32671,47.18024 on trip 15.30583,47.38567 → 15.33107,47.13420 (walk)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.53030,48.11703 on trip 7.68368,48.39191 → 7.53674,48.03413 (bike)"
+   "detail": "turns back at 8.50281,49.39123 on trip 8.43280,49.61641 → 8.43230,49.29639 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "210 m out and back at 7.53025,48.11701 on trip 7.53857,48.02474 → 7.68622,48.39264 (bike)"
+   "detail": "turns back at 8.50283,49.39119 on trip 8.43862,49.29598 → 8.43923,49.61555 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.53027,48.11697 on trip 7.53857,48.02474 → 7.68622,48.39264 (bike)"
+   "detail": "205 m out and back at 7.53021,48.11699 on trip 7.70537,48.44214 → 7.54441,47.97631 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.65012,48.31963 on trip 7.53857,48.02474 → 7.68622,48.39264 (bike)"
+   "detail": "turns back at 7.64998,48.31954 on trip 7.70537,48.44214 → 7.54441,47.97631 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "200 m out and back at 7.53023,48.11698 on trip 7.53117,48.16242 → 7.54213,47.94003 (bike)"
+   "detail": "turns back at 7.53031,48.11703 on trip 7.70537,48.44214 → 7.54441,47.97631 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.53029,48.11702 on trip 7.53117,48.16242 → 7.54213,47.94003 (bike)"
+   "detail": "215 m out and back at 7.53025,48.11698 on trip 7.54664,47.97362 → 7.70223,48.43408 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "215 m out and back at 7.53022,48.11699 on trip 7.54623,47.95196 → 7.53495,48.15682 (bike)"
+   "detail": "turns back at 7.53025,48.11698 on trip 7.54664,47.97362 → 7.70223,48.43408 (bike)"
   },
   {
    "sev": "low",
    "route": "ev15",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 7.53022,48.11699 on trip 7.54623,47.95196 → 7.53495,48.15682 (bike)"
+   "detail": "turns back at 7.65008,48.31956 on trip 7.54664,47.97362 → 7.70223,48.43408 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev15",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 8.50280,49.39123 on trip 8.35542,49.69387 → 8.49311,49.38689 (walk)"
+  },
+  {
+   "sev": "low",
+   "route": "ev15",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 8.50279,49.39120 on trip 8.49624,49.39613 → 8.36950,49.69826 (walk)"
+  },
+  {
+   "sev": "low",
+   "route": "ev15",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 7.32246,50.48921 on trip 7.21605,50.65667 → 7.36341,50.45235 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev15",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 7.32248,50.48922 on trip 7.36342,50.46027 → 7.19541,50.65130 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "expired item",
+   "detail": "jsdi-7425691 ended 2026-12-04"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "expired item",
+   "detail": "jsdi-7417226 ended 2026-12-06"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 12.86602,50.23015 on trip 12.80593,50.19617 → 12.88281,50.22204 (bike)"
+   "detail": "turns back at 18.22240,49.83404 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 12.86598,50.23018 on trip 12.87251,50.22573 → 12.83056,50.20068 (bike)"
+   "detail": "turns back at 18.28410,49.87308 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.28407,49.87306 on trip 18.26230,49.85726 → 18.41039,49.94723 (bike)"
+   "detail": "turns back at 18.32190,49.88565 on trip 18.22022,49.78912 → 18.50907,49.92200 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.32193,49.88566 on trip 18.26230,49.85726 → 18.41039,49.94723 (bike)"
+   "detail": "turns back at 18.32193,49.88566 on trip 18.51443,49.93100 → 18.20849,49.78674 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.32192,49.88569 on trip 18.41393,49.94446 → 18.26037,49.86521 (bike)"
+   "detail": "turns back at 18.28418,49.87305 on trip 18.51443,49.93100 → 18.20849,49.78674 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.28421,49.87304 on trip 18.41393,49.94446 → 18.26037,49.86521 (bike)"
+   "detail": "turns back at 18.22239,49.83402 on trip 18.51443,49.93100 → 18.20849,49.78674 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36216,49.75709 on trip 0.34910,49.74878 → 0.37341,49.76437 (walk)"
+   "detail": "145 m out and back at 28.66928,50.26073 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36735,49.76701 on trip 0.37407,49.76652 → 0.35305,49.75020 (walk)"
+   "detail": "280 m out and back at 29.02689,50.25089 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.37447,49.76329 on trip 0.37407,49.76652 → 0.35305,49.75020 (walk)"
+   "detail": "turns back at 28.66540,50.25318 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36218,49.75707 on trip 0.37407,49.76652 → 0.35305,49.75020 (walk)"
+   "detail": "turns back at 28.66925,50.26074 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.22242,49.83408 on trip 18.22424,49.80994 → 18.49461,49.92834 (bike)"
+   "detail": "turns back at 28.83082,50.23967 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.28405,49.87305 on trip 18.22424,49.80994 → 18.49461,49.92834 (bike)"
+   "detail": "turns back at 28.83250,50.23636 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.32193,49.88565 on trip 18.22424,49.80994 → 18.49461,49.92834 (bike)"
+   "detail": "turns back at 29.02678,50.25095 on trip 28.58444,50.24666 → 29.02582,50.29454 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.32193,49.88565 on trip 18.49127,49.92811 → 18.21907,49.81706 (bike)"
+   "detail": "290 m out and back at 29.02687,50.25090 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.28417,49.87306 on trip 18.49127,49.92811 → 18.21907,49.81706 (bike)"
+   "detail": "145 m out and back at 28.66930,50.26075 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.22237,49.83410 on trip 18.49127,49.92811 → 18.21907,49.81706 (bike)"
+   "detail": "turns back at 29.02674,50.25094 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36214,49.75709 on trip 0.23511,49.71247 → 0.52333,49.79532 (bike)"
+   "detail": "turns back at 28.83220,50.23667 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.37447,49.76331 on trip 0.23511,49.71247 → 0.52333,49.79532 (bike)"
+   "detail": "turns back at 28.83079,50.23965 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36727,49.76698 on trip 0.23511,49.71247 → 0.52333,49.79532 (bike)"
+   "detail": "turns back at 28.66540,50.25314 on trip 29.01612,50.28792 → 28.58542,50.23759 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36731,49.76700 on trip 0.52203,49.78982 → 0.23583,49.71031 (bike)"
+   "detail": "turns back at 16.56651,49.19337 on trip 16.46144,49.25469 → 16.83933,49.13116 (walk)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 0.36220,49.75710 on trip 0.52203,49.78982 → 0.23583,49.71031 (bike)"
+   "detail": "turns back at 16.56651,49.19337 on trip 16.84491,49.12869 → 16.47027,49.26138 (walk)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "455 m out and back at 6.45701,51.24190 on trip 6.10637,51.35495 → 6.56041,51.22466 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 6.45685,51.24193 on trip 6.10637,51.35495 → 6.56041,51.22466 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 6.45126,51.24330 on trip 6.10637,51.35495 → 6.56041,51.22466 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "455 m out and back at 6.45117,51.24332 on trip 6.57728,51.22534 → 6.08845,51.35813 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 6.45130,51.24329 on trip 6.57728,51.22534 → 6.08845,51.35813 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 6.45692,51.24192 on trip 6.57728,51.22534 → 6.08845,51.35813 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 3.37566,51.35082 on trip 3.36393,51.36261 → 2.94405,51.24362 (walk)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.22242,49.83408 on trip 18.18809,49.77541 → 18.54670,49.92987 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.28405,49.87305 on trip 18.18809,49.77541 → 18.54670,49.92987 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.32193,49.88565 on trip 18.18809,49.77541 → 18.54670,49.92987 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.32192,49.88570 on trip 18.54159,49.93569 → 18.19892,49.77478 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.28411,49.87307 on trip 18.54159,49.93569 → 18.19892,49.77478 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 18.22238,49.83406 on trip 18.54159,49.93569 → 18.19892,49.77478 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev5",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 2.82188,50.42187 on trip 2.56613,50.45640 → 2.86388,50.46566 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev5",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 2.82185,50.42189 on trip 2.85401,50.45882 → 2.57981,50.45369 (bike)"
   },
   {
    "sev": "low",
    "route": "ev6",
    "what": "trip: there and back (ev)",
-   "detail": "135 m out and back at 13.47184,48.57624 on trip 13.10957,48.66568 → 13.68112,48.53128 (bike)"
+   "detail": "turns back at 1.32400,47.57459 on trip 1.23306,47.48274 → 1.56890,47.70116 (walk)"
   },
   {
    "sev": "low",
    "route": "ev6",
    "what": "trip: there and back (ev)",
-   "detail": "370 m out and back at 13.47185,48.57624 on trip 13.69025,48.52788 → 13.11632,48.66737 (bike)"
+   "detail": "turns back at 1.32311,47.57429 on trip 1.56456,47.69835 → 1.23099,47.48748 (walk)"
   },
   {
    "sev": "low",
    "route": "ev6",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 13.47202,48.57621 on trip 13.69025,48.52788 → 13.11632,48.66737 (bike)"
+   "detail": "1010 m out and back at 22.27472,44.60881 on trip 21.89594,44.64351 → 22.27809,44.61129 (walk)"
   },
   {
    "sev": "low",
    "route": "ev6",
    "what": "trip: there and back (ev)",
-   "detail": "1490 m out and back at 18.86547,47.81535 on trip 18.66910,47.79799 → 19.09910,47.81739 (walk)"
+   "detail": "turns back at 1.32400,47.57457 on trip 1.28758,47.52091 → 1.48564,47.66227 (bike)"
   },
   {
    "sev": "low",
    "route": "ev6",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 1.32399,47.57454 on trip 1.18093,47.47991 → 1.58758,47.73080 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev6",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 1.32311,47.57429 on trip 1.58292,47.71935 → 1.18371,47.48401 (bike)"
+   "detail": "turns back at 1.32309,47.57430 on trip 1.47627,47.65944 → 1.29294,47.52509 (bike)"
   },
   {
    "sev": "low",
    "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 14.31879,48.80622 on trip 14.44843,49.03576 → 14.37016,48.69247 (walk)"
+   "what": "expired item",
+   "detail": "jsdi-7428859 ended 2026-12-02"
   },
   {
    "sev": "low",
    "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 14.31885,48.80623 on trip 14.36605,48.68763 → 14.44517,49.03752 (walk)"
+   "what": "expired item",
+   "detail": "jsdi-7425691 ended 2026-12-04"
   },
   {
    "sev": "low",
    "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 14.31877,48.80621 on trip 14.45700,48.97597 → 14.36306,48.71382 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 14.31882,48.80622 on trip 14.35782,48.71445 → 14.46299,48.98895 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.91221,38.20365 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.89089,38.20685 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88876,38.20790 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88836,38.20812 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88911,38.20916 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88738,38.20949 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88767,38.21033 on trip 16.02596,38.25007 → 15.84238,38.18702 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88767,38.21030 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88909,38.20920 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88831,38.20817 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.88872,38.20794 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.89082,38.20688 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev7",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.91214,38.20363 on trip 15.85355,38.16919 → 16.03545,38.25075 (bike)"
+   "what": "expired item",
+   "detail": "jsdi-7413244 ended 2026-12-04"
   },
   {
    "sev": "low",
    "route": "ev9",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.69953,54.34888 on trip 18.66850,54.34845 → 18.94497,54.32187 (bike)"
+   "what": "expired item",
+   "detail": "jsdi-7428844 ended 2026-12-04"
   },
   {
    "sev": "low",
    "route": "ev9",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.69955,54.34886 on trip 18.94499,54.32388 → 18.67359,54.34189 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev9",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 15.64897,46.54520 on trip 15.65220,46.54547 → 15.60260,46.35998 (bike)"
+   "what": "expired item",
+   "detail": "jsdi-7428844 ended 2026-12-04"
   }
  ],
  "detours": [
@@ -660,17 +690,6 @@
    "straightLine": false
   },
   {
-   "route": "ev7",
-   "id": "jsdi-7413244",
-   "closed": 597,
-   "detour": 1501,
-   "plan": 6951,
-   "ratio": 1.05,
-   "signed": false,
-   "failed": 0,
-   "straightLine": false
-  },
-  {
    "route": "ev9",
    "id": "ev9-pl-glucholazy-river-2026",
    "closed": 1118,
@@ -775,14 +794,14 @@
    "route": "ev2",
    "travel": "bike",
    "from": [
-    13.197121266015403,
-    52.48175458673863
+    -6.509900948244477,
+    53.369136739455946
    ],
    "to": [
-    13.532325960949281,
-    52.47032253218551
+    -6.04638881790678,
+    53.35063869558699
    ],
-   "km": 30.6,
+   "km": 36.9,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
@@ -791,1420 +810,108 @@
    "route": "ev2",
    "travel": "bike",
    "from": [
-    13.51323475558637,
-    52.47128424883844
+    -6.070154949056379,
+    53.351341945274385
    ],
    "to": [
-    13.199004625035332,
-    52.474750124864244
-   ],
-   "km": 33.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    30.063232305862876,
-    54.45079066359422
-   ],
-   "to": [
-    30.893251082315874,
-    54.59235724404225
-   ],
-   "km": 60.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    30.90291920076347,
-    54.59812425779541
-   ],
-   "to": [
-    30.089853645436506,
-    54.45621166299034
-   ],
-   "km": 60,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "walk",
-   "from": [
-    -5.347794216741315,
-    53.331018572958904
-   ],
-   "to": [
-    -4.658788714336233,
-    53.30957903244985
-   ],
-   "km": 593,
-   "spurs": 4,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "walk",
-   "from": [
-    -4.651558313197955,
-    53.306736072688054
-   ],
-   "to": [
-    -5.358214289737867,
-    53.326622260365156
-   ],
-   "km": 593.8,
-   "spurs": 5,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    24.419053373604566,
-    52.544734741562976
-   ],
-   "to": [
-    24.52499652399974,
-    52.71628123408792
-   ],
-   "km": 25.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    24.509905587029774,
-    52.709132764217536
-   ],
-   "to": [
-    24.429538277185063,
-    52.54678099366903
-   ],
-   "km": 22.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    17.259537279968153,
-    52.456671981436685
-   ],
-   "to": [
-    17.293932057238035,
-    52.501128256627666
-   ],
-   "km": 9,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    17.29208579457284,
-    52.48848849572921
-   ],
-   "to": [
-    17.253133526195388,
-    52.4583537503844
-   ],
-   "km": 8.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "walk",
-   "from": [
-    -2.48008664962245,
-    51.464247777815096
-   ],
-   "to": [
-    -2.26291250763932,
-    51.3357223273003
-   ],
-   "km": 30.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "walk",
-   "from": [
-    -2.265833966764524,
-    51.34253097245692
-   ],
-   "to": [
-    -2.47918836727539,
-    51.46357471323228
-   ],
-   "km": 29.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    -4.464727980851394,
-    53.26078871218595
-   ],
-   "to": [
-    -4.20492656855078,
-    53.18041605939279
-   ],
-   "km": 42.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    -4.199983126735051,
-    53.18868162514613
-   ],
-   "to": [
-    -4.468550553128691,
-    53.26148691711259
-   ],
-   "km": 36.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    21.883675149004276,
-    52.61827924580269
-   ],
-   "to": [
-    21.936490388470396,
-    52.64593937343301
-   ],
-   "km": 4.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev2",
-   "travel": "bike",
-   "from": [
-    21.95601407001528,
-    52.65000007974562
-   ],
-   "to": [
-    21.87564373162758,
-    52.62501506602371
-   ],
-   "km": 8.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    15.191092876633796,
-    50.102262876633795
-   ],
-   "to": [
-    15.481149039666658,
-    49.869869420240434
-   ],
-   "km": 48,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    15.466740490332587,
-    49.86862646869176
-   ],
-   "to": [
-    15.185773746055741,
-    50.09997820062474
-   ],
-   "km": 46.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    12.805928069677964,
-    50.196165611636125
-   ],
-   "to": [
-    12.882811243116985,
-    50.22203619268666
-   ],
-   "km": 12.5,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    12.87251013938947,
-    50.225725220906206
-   ],
-   "to": [
-    12.830557770962423,
-    50.200684366465026
-   ],
-   "km": 11.7,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "walk",
-   "from": [
-    15.186067849516107,
-    50.10589179978754
-   ],
-   "to": [
-    15.473260655741313,
-    49.86371064574458
-   ],
-   "km": 47.6,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "walk",
-   "from": [
-    15.472536335481433,
-    49.85901099810506
-   ],
-   "to": [
-    15.179622515276076,
-    50.09102305000839
-   ],
-   "km": 46.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    2.339346693106927,
-    51.0151603678842
-   ],
-   "to": [
-    2.5864505356554637,
-    51.10038252885606
-   ],
-   "km": 28,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    2.592605390191581,
-    51.10727451735513
-   ],
-   "to": [
-    2.349595932220144,
-    51.00674309812906
-   ],
-   "km": 28.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    18.262301475487007,
-    49.8572558014065
-   ],
-   "to": [
-    18.4103899002755,
-    49.94723466693224
-   ],
-   "km": 25.4,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    18.413932070661076,
-    49.94445919862457
-   ],
-   "to": [
-    18.260365378927396,
-    49.865214891260145
-   ],
-   "km": 23.7,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "walk",
-   "from": [
-    0.3490979227058348,
-    49.748779524960696
-   ],
-   "to": [
-    0.3734057356764476,
-    49.76436974702526
-   ],
-   "km": 4.9,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "walk",
-   "from": [
-    0.3740735691713974,
-    49.76651797240752
-   ],
-   "to": [
-    0.3530480398025889,
-    49.750195823381404
-   ],
-   "km": 5.7,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    18.224241467952865,
-    49.80994160230916
-   ],
-   "to": [
-    18.49460995943793,
-    49.9283408234553
-   ],
-   "km": 40.6,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    18.491270966570916,
-    49.928108573755935
-   ],
-   "to": [
-    18.219069756487286,
-    49.8170584965437
-   ],
-   "km": 38.6,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    0.23510609850291145,
-    49.71246534305726
-   ],
-   "to": [
-    0.5233294204148505,
-    49.79532409688502
-   ],
-   "km": 35.8,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev4",
-   "travel": "bike",
-   "from": [
-    0.5220339700697123,
-    49.78981524023328
-   ],
-   "to": [
-    0.23582968362456896,
-    49.71031039022462
+    -6.518787303101727,
+    53.374130764785704
    ],
    "km": 37.1,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    5.93159617693299,
-    47.16584408704297
-   ],
-   "to": [
-    6.180209879574388,
-    47.28468302649096
-   ],
-   "km": 35,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    6.167348798139714,
-    47.29300430725311
-   ],
-   "to": [
-    5.92490666655723,
-    47.177660471242966
-   ],
-   "km": 39.5,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    28.758181101165814,
-    44.630073538709425
-   ],
-   "to": [
-    28.756290702937985,
-    44.52088705561039
-   ],
-   "km": 15.6,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev6",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    28.758847486685138,
-    44.517986906076494
+    32.32863399390926,
+    54.85016682561446
    ],
    "to": [
-    28.753492350116,
-    44.62841754608791
+    32.665555325119215,
+    54.924574146762076
    ],
-   "km": 16.1,
+   "km": 23.9,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev6",
+   "route": "ev2",
+   "travel": "bike",
+   "from": [
+    32.65372173229803,
+    54.923384755430064
+   ],
+   "to": [
+    32.30121200175338,
+    54.848097590013744
+   ],
+   "km": 24.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev2",
    "travel": "walk",
    "from": [
-    16.151542409371654,
-    48.33970026743043
+    23.8544333856136,
+    52.55165318861962
    ],
    "to": [
-    16.38943846171637,
-    48.25156929084708
+    24.062327829335555,
+    52.55564478410808
    ],
-   "km": 28.6,
+   "km": 19.3,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev6",
+   "route": "ev2",
    "travel": "walk",
    "from": [
-    16.38694384005026,
-    48.25409651563663
+    24.064106724655055,
+    52.54719697049327
    ],
    "to": [
-    16.166583609850967,
-    48.349392855249036
+    23.857719789235723,
+    52.555335096263555
    ],
-   "km": 29.3,
+   "km": 20.9,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev6",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    24.302079999517463,
-    43.67043163142832
+    15.740211941671536,
+    52.47509075111521
    ],
    "to": [
-    24.75230730224911,
-    43.631700345690895
+    16.094297049440687,
+    52.64981866182024
    ],
-   "km": 52.9,
+   "km": 48.3,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev6",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    24.74828427019675,
-    43.640439716811464
+    16.09203803552435,
+    52.65507965313452
    ],
    "to": [
-    24.30217583310405,
-    43.66326009702434
-   ],
-   "km": 52.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    13.10956869897252,
-    48.665678056123085
-   ],
-   "to": [
-    13.681118704205277,
-    48.53127971764972
-   ],
-   "km": 54.4,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    13.690245766619286,
-    48.52787669015001
-   ],
-   "to": [
-    13.116315357385153,
-    48.66737283074588
-   ],
-   "km": 61.4,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "walk",
-   "from": [
-    18.66909738459491,
-    47.79798872638381
-   ],
-   "to": [
-    19.099104729839148,
-    47.81738536856602
-   ],
-   "km": 61.2,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "walk",
-   "from": [
-    19.094476671421074,
-    47.79558714041064
-   ],
-   "to": [
-    18.672341672773097,
-    47.79520792735292
-   ],
-   "km": 67,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    1.180928009825585,
-    47.479912928124044
-   ],
-   "to": [
-    1.5875792660147647,
-    47.730803266800734
-   ],
-   "km": 49.7,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    1.5829184869161952,
-    47.719350153689604
-   ],
-   "to": [
-    1.1837132138613968,
-    47.48400597246924
-   ],
-   "km": 65.6,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    19.826208551025893,
-    45.23428013648139
-   ],
-   "to": [
-    20.23819161473768,
-    45.13862527745437
-   ],
-   "km": 45.5,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev6",
-   "travel": "bike",
-   "from": [
-    20.23271667170234,
-    45.1367701864185
-   ],
-   "to": [
-    19.81692576908469,
-    45.23079027487975
-   ],
-   "km": 45.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.394344530035122,
-    48.87811393385876
-   ],
-   "to": [
-    14.314440968382616,
-    48.817258110924506
-   ],
-   "km": 13.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.311865462959771,
-    48.816721712148514
-   ],
-   "to": [
-    14.399819988877043,
-    48.88160784376416
-   ],
-   "km": 14.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    12.366535533058691,
-    56.994502557962186
-   ],
-   "to": [
-    12.617537370410986,
-    56.80999031923837
-   ],
-   "km": 44.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    12.63642271594344,
-    56.79121563640952
-   ],
-   "to": [
-    12.372633741484647,
-    56.9914211452767
-   ],
-   "km": 48.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "walk",
-   "from": [
-    14.448431522748264,
-    49.0357626496821
-   ],
-   "to": [
-    14.370157756142925,
-    48.692468196327674
-   ],
-   "km": 63.2,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "walk",
-   "from": [
-    14.366054280916437,
-    48.68762615568774
-   ],
-   "to": [
-    14.445174142593325,
-    49.03752400283813
-   ],
-   "km": 59.9,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    23.40192469702128,
-    69.1494157294173
-   ],
-   "to": [
-    23.270291503078354,
-    68.79789096413975
-   ],
-   "km": 51,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    23.304010574851002,
-    68.79300842968566
-   ],
-   "to": [
-    23.39769487496712,
-    69.14194027038405
-   ],
-   "km": 52.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.207237764025715,
-    50.7705813219543
-   ],
-   "to": [
-    14.134292559526903,
-    50.53168179313427
-   ],
-   "km": 50.9,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.121576440428953,
-    50.53838846255473
-   ],
-   "to": [
-    14.207566458197185,
-    50.77620791686116
-   ],
-   "km": 50.6,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "walk",
-   "from": [
-    11.69157220235329,
-    46.80729570365588
-   ],
-   "to": [
-    11.563037034325527,
-    46.646371797293554
-   ],
-   "km": 39.5,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "walk",
-   "from": [
-    11.585334202911836,
-    46.64901745324689
-   ],
-   "to": [
-    11.684542573299671,
-    46.806517031400325
-   ],
-   "km": 31.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.457000875233074,
-    48.97597126773012
-   ],
-   "to": [
-    14.363060801695633,
-    48.71382354724788
-   ],
-   "km": 46.1,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    14.357816942502623,
-    48.714446369577814
-   ],
-   "to": [
-    14.46298730175215,
-    48.98895256739314
-   ],
-   "km": 46.4,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    16.02596381705056,
-    38.25006818606041
-   ],
-   "to": [
-    15.842381111073285,
-    38.1870205395048
-   ],
-   "km": 34.4,
-   "spurs": 7,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev7",
-   "travel": "bike",
-   "from": [
-    15.853553614369307,
-    38.16918781519351
-   ],
-   "to": [
-    16.035448614460492,
-    38.25074831744258
-   ],
-   "km": 39.9,
-   "spurs": 6,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.77823241400817,
-    48.746252341470125
-   ],
-   "to": [
-    16.793606017604883,
-    48.637147243855004
-   ],
-   "km": 39.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.795021485611073,
-    48.64455044728352
-   ],
-   "to": [
-    16.78128047860368,
-    48.75145583959561
-   ],
-   "km": 38,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    18.66850203632251,
-    54.348453903494686
-   ],
-   "to": [
-    18.94497423514512,
-    54.321871302117195
-   ],
-   "km": 22.7,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    18.944990728512337,
-    54.32387982772487
-   ],
-   "to": [
-    18.67359430542331,
-    54.34189041558845
-   ],
-   "km": 23.2,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "walk",
-   "from": [
-    17.35158843058879,
-    50.362516484930275
-   ],
-   "to": [
-    17.16467771179365,
-    50.236530564570536
-   ],
-   "km": 31.5,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "walk",
-   "from": [
-    17.16118342148454,
-    50.22814657851546
-   ],
-   "to": [
-    17.352497972904278,
-    50.35547097574488
-   ],
-   "km": 30.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    15.65220126120298,
-    46.54546889699995
-   ],
-   "to": [
-    15.60259741413089,
-    46.35998409066937
-   ],
-   "km": 33.6,
-   "spurs": 1,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    15.595924905021748,
-    46.36329182682576
-   ],
-   "to": [
-    15.64574537550002,
-    46.5344868775001
-   ],
-   "km": 32,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.930410146464272,
-    49.773674586423404
-   ],
-   "to": [
-    17.216336969088317,
-    49.61653918541033
-   ],
-   "km": 38.7,
-   "spurs": 2,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    17.227685362721594,
-    49.61716733423514
-   ],
-   "to": [
-    16.940169645324335,
-    49.77853753147523
-   ],
-   "km": 40.1,
-   "spurs": 0,
-   "overlap": 60,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "walk",
-   "from": [
-    16.55002738026151,
-    48.81412994740634
-   ],
-   "to": [
-    16.7039931227084,
-    48.75958702783452
-   ],
-   "km": 14.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "walk",
-   "from": [
-    16.712124717456202,
-    48.75012922663774
-   ],
-   "to": [
-    16.55678986194998,
-    48.81178306065583
-   ],
-   "km": 16.6,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.656469513995315,
-    49.227439705078005
-   ],
-   "to": [
-    16.5724528820162,
-    48.8986358856614
-   ],
-   "km": 51.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.576656209630983,
-    48.89924908804121
-   ],
-   "to": [
-    16.675489535019754,
-    49.230143037842176
-   ],
-   "km": 53.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.661047674537944,
-    50.579003171035964
-   ],
-   "to": [
-    16.90089472881454,
-    50.543822971964744
-   ],
-   "km": 23.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev9",
-   "travel": "bike",
-   "from": [
-    16.88770250058192,
-    50.54109534193904
-   ],
-   "to": [
-    16.670915026633303,
-    50.57694841772375
-   ],
-   "km": 24.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    14.639215659598198,
-    48.575581290736636
-   ],
-   "to": [
-    14.790504398738413,
-    48.78418923937547
-   ],
-   "km": 56.9,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    14.801335495565663,
-    48.77469472407583
-   ],
-   "to": [
-    14.631683500206119,
-    48.58915694524602
-   ],
-   "km": 63,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    24.809134420035484,
-    41.49137013365993
-   ],
-   "to": [
-    25.00787560563058,
-    41.440022422522325
-   ],
-   "km": 29.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    25.018566479370236,
-    41.439737503986
-   ],
-   "to": [
-    24.80627340522793,
-    41.49320755093854
-   ],
-   "km": 31.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "walk",
-   "from": [
-    14.71080387141783,
-    48.702701934156025
-   ],
-   "to": [
-    14.985976276643317,
-    48.776545102151324
-   ],
-   "km": 40.6,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "walk",
-   "from": [
-    14.992325166401384,
-    48.78005857013724
-   ],
-   "to": [
-    14.719400260983157,
-    48.71343629024102
-   ],
-   "km": 41.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    30.211688244043337,
-    59.84869916348365
-   ],
-   "to": [
-    29.703098716087347,
-    59.79701707293384
-   ],
-   "km": 36.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    29.680730831315575,
-    59.790066047131425
-   ],
-   "to": [
-    30.242380702859812,
-    59.85061885820979
-   ],
-   "km": 40.9,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    14.69149144419939,
-    48.67685592856837
-   ],
-   "to": [
-    15.005453953857277,
-    48.81630972404472
-   ],
-   "km": 50.5,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    15.005781988590838,
-    48.81649424358235
-   ],
-   "to": [
-    14.678961231667971,
-    48.68527932343744
+    15.727508036903243,
+    52.466031967834454
    ],
    "km": 49.2,
    "spurs": 0,
@@ -2212,335 +919,127 @@
    "failed": 0
   },
   {
-   "route": "ev13",
+   "route": "ev2",
+   "travel": "bike",
+   "from": [
+    -6.3409028710714725,
+    53.37637818459269
+   ],
+   "to": [
+    -5.574843554009955,
+    53.33668547546276
+   ],
+   "km": 55,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev2",
+   "travel": "bike",
+   "from": [
+    -5.58774624299006,
+    53.34437519165556
+   ],
+   "to": [
+    -6.336198472120905,
+    53.37525006925231
+   ],
+   "km": 53.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev2",
    "travel": "walk",
    "from": [
-    15.477706053160787,
-    48.960615514043816
+    1.8257909933795895,
+    51.95113639997271
    ],
    "to": [
-    15.720532064116313,
-    48.865876007095515
+    2.3194390884960194,
+    51.95911292590699
    ],
-   "km": 42,
+   "km": 29.8,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev13",
+   "route": "ev2",
    "travel": "walk",
    "from": [
-    15.724939532805724,
-    48.86428735019454
+    2.327252631109625,
+    51.951387046668216
    ],
    "to": [
-    15.485892884243002,
-    48.96361686376992
+    1.815784269096538,
+    51.95373800611205
    ],
-   "km": 41.6,
+   "km": 38.9,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev13",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    14.69514683459053,
-    48.70338632469183
+    32.21240890985451,
+    54.83128583355196
    ],
    "to": [
-    14.989110930213545,
-    48.7872290823555
+    32.657068746796135,
+    54.91566471001975
    ],
-   "km": 42.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    14.992564177004507,
-    48.78710575222723
-   ],
-   "to": [
-    14.687508905560138,
-    48.703252560335514
-   ],
-   "km": 42.6,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    24.289461019113098,
-    58.32917724290136
-   ],
-   "to": [
-    24.586873914478296,
-    58.318195080040255
-   ],
-   "km": 34,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev13",
-   "travel": "bike",
-   "from": [
-    24.594761317991143,
-    58.32099252091584
-   ],
-   "to": [
-    24.285872541292363,
-    58.33407290945418
-   ],
-   "km": 32.6,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    15.860668336610631,
-    46.95987955700007
-   ],
-   "to": [
-    15.684014732962838,
-    47.09844237726661
-   ],
-   "km": 28.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    15.692524833034776,
-    47.098570265331226
-   ],
-   "to": [
-    15.859965919832929,
-    46.96402313658652
-   ],
-   "km": 27.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    18.969913485758845,
-    47.43976811574978
-   ],
-   "to": [
-    18.671323080581057,
-    47.2925529321725
-   ],
-   "km": 45.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    18.66827629865459,
-    47.29244419180073
-   ],
-   "to": [
-    18.98167634178999,
-    47.444364125558835
-   ],
-   "km": 48.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "walk",
-   "from": [
-    17.523368306622583,
-    46.80453228368528
-   ],
-   "to": [
-    17.109532051803143,
-    46.902858370946284
-   ],
-   "km": 55.5,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "walk",
-   "from": [
-    17.108938728968667,
-    46.890145971244344
-   ],
-   "to": [
-    17.512578056635135,
-    46.79813408842437
-   ],
-   "km": 52.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    14.750452318779923,
-    47.42865108305687
-   ],
-   "to": [
-    14.713095676116236,
-    47.43284797363635
-   ],
-   "km": 10.2,
-   "spurs": 4,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    14.707053998643344,
-    47.43113745650433
-   ],
-   "to": [
-    14.754969297931517,
-    47.429419852196105
-   ],
-   "km": 4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    18.32755575572545,
-    47.094891677809585
-   ],
-   "to": [
-    17.89349782225316,
-    46.951075525906035
-   ],
-   "km": 73,
+   "km": 34.3,
    "spurs": 1,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev14",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    17.900845116034844,
-    46.95614683231522
+    32.647983631441804,
+    54.92285509030194
    ],
    "to": [
-    18.34647905806009,
-    47.093807045209154
+    32.22182751791867,
+    54.83598025442567
    ],
-   "km": 54,
+   "km": 28.8,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev14",
-   "travel": "walk",
-   "from": [
-    14.158000408604336,
-    47.54166105496951
-   ],
-   "to": [
-    13.618483380372096,
-    47.38259651325967
-   ],
-   "km": 59.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "walk",
-   "from": [
-    13.637340394372895,
-    47.38743459114466
-   ],
-   "to": [
-    14.161266018051096,
-    47.55088310370492
-   ],
-   "km": 54,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    15.871961565316312,
-    46.958109823701335
+    21.116935623470805,
+    52.2943982955416
    ],
    "to": [
-    15.74497311110519,
-    47.05899329974784
+    21.657013208530408,
+    52.52640113360396
    ],
-   "km": 20.4,
-   "spurs": 0,
+   "km": 47.9,
+   "spurs": 1,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev14",
+   "route": "ev2",
    "travel": "bike",
    "from": [
-    15.737834668916706,
-    47.063004320958115
+    21.670521093735392,
+    52.535587183135654
    ],
    "to": [
-    15.868000785533042,
-    46.966062719845645
-   ],
-   "km": 21.1,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev14",
-   "travel": "bike",
-   "from": [
-    19.697697115956792,
-    47.711212223411025
-   ],
-   "to": [
-    19.386112039585477,
-    47.590731011684426
+    21.11102586074965,
+    52.29187359033047
    ],
    "km": 49.5,
    "spurs": 0,
@@ -2548,143 +1047,15 @@
    "failed": 0
   },
   {
-   "route": "ev14",
+   "route": "ev4",
    "travel": "bike",
    "from": [
-    19.396515418337795,
-    47.57998720999737
+    18.220219694548554,
+    49.78912231280959
    ],
    "to": [
-    19.681812172204804,
-    47.70322432791872
-   ],
-   "km": 49.2,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    8.606303247686036,
-    47.663752922260834
-   ],
-   "to": [
-    8.88110036739761,
-    47.64427173016198
-   ],
-   "km": 27.8,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    8.870042669656712,
-    47.64693666292911
-   ],
-   "to": [
-    8.60162948005667,
-    47.659162172512985
-   ],
-   "km": 27.5,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    4.298914017466145,
-    51.89906665727361
-   ],
-   "to": [
-    4.4616053736358285,
-    51.913471616349405
-   ],
-   "km": 17.3,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    4.466018319017928,
-    51.90754056414739
-   ],
-   "to": [
-    4.271924694924551,
-    51.90053924050367
-   ],
-   "km": 23.4,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "walk",
-   "from": [
-    8.347490728659555,
-    49.23624169725996
-   ],
-   "to": [
-    8.37392267690262,
-    49.167121564310364
-   ],
-   "km": 26,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "walk",
-   "from": [
-    8.368153088779351,
-    49.17591194401186
-   ],
-   "to": [
-    8.363053994143634,
-    49.24678371062169
-   ],
-   "km": 9.7,
-   "spurs": 0,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    7.683683147663928,
-    48.39190758807875
-   ],
-   "to": [
-    7.536743604701865,
-    48.03412956920264
-   ],
-   "km": 46.7,
-   "spurs": 3,
-   "overlap": 0,
-   "failed": 0
-  },
-  {
-   "route": "ev15",
-   "travel": "bike",
-   "from": [
-    7.538567961237409,
-    48.02474490938309
-   ],
-   "to": [
-    7.686220534315072,
-    48.39264043742945
+    18.5090710979236,
+    49.92200460445519
    ],
    "km": 47.6,
    "spurs": 3,
@@ -2692,111 +1063,847 @@
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev4",
    "travel": "bike",
    "from": [
-    7.531171551248911,
-    48.16241693333271
+    18.514431399021905,
+    49.930997230330355
    ],
    "to": [
-    7.54212627915308,
-    47.94002649663498
+    18.20848626540567,
+    49.7867426024149
    ],
-   "km": 32.2,
-   "spurs": 2,
+   "km": 49.8,
+   "spurs": 3,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev4",
    "travel": "bike",
    "from": [
-    7.546232292067839,
-    47.9519559674986
+    28.584439188253874,
+    50.246657598830666
    ],
    "to": [
-    7.534952376785368,
-    48.15682269270126
+    29.025824281410124,
+    50.29454000853171
    ],
-   "km": 31.1,
-   "spurs": 2,
+   "km": 45.1,
+   "spurs": 7,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    29.016116804563293,
+    50.28792064764756
+   ],
+   "to": [
+    28.58542095309765,
+    50.23759017128442
+   ],
+   "km": 42.3,
+   "spurs": 6,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
    "travel": "walk",
    "from": [
-    7.59565830435377,
-    50.30146430142042
+    16.46144112651529,
+    49.2546923743506
    ],
    "to": [
-    7.588257733616666,
-    50.24049658479697
+    16.839331679718306,
+    49.131163481553095
    ],
-   "km": 61.6,
+   "km": 42.8,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "walk",
+   "from": [
+    16.844909991268,
+    49.12869496431571
+   ],
+   "to": [
+    16.47026992157027,
+    49.261375025444124
+   ],
+   "km": 44.3,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    6.106366950583934,
+    51.35495331565002
+   ],
+   "to": [
+    6.560413231147225,
+    51.22466347767441
+   ],
+   "km": 50.8,
+   "spurs": 4,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    6.57728117991527,
+    51.22534322631142
+   ],
+   "to": [
+    6.088445115589188,
+    51.35813186872138
+   ],
+   "km": 54.7,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    16.566540106108015,
+    49.18851003536934
+   ],
+   "to": [
+    16.68061970180548,
+    49.15075301540451
+   ],
+   "km": 15.1,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    16.663996616211733,
+    49.14827202807945
+   ],
+   "to": [
+    16.566205905709456,
+    49.18177742472022
+   ],
+   "km": 13.3,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev4",
    "travel": "walk",
    "from": [
-    7.598296335411019,
-    50.232276558036816
+    2.9425064542219093,
+    51.23927856422556
    ],
    "to": [
-    7.5944677611115585,
-    50.30306244482675
+    3.343871093028985,
+    51.35833717159442
    ],
-   "km": 15.5,
+   "km": 37.6,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
-   "travel": "bike",
+   "route": "ev4",
+   "travel": "walk",
    "from": [
-    4.918066393547142,
-    51.80338240430191
+    3.3639304644202803,
+    51.36261028952553
    ],
    "to": [
-    5.080299049255666,
-    51.87494249726296
+    2.944053737154491,
+    51.24361766611213
+   ],
+   "km": 44.8,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    18.188086615383742,
+    49.77540859907953
+   ],
+   "to": [
+    18.54669911924859,
+    49.92987421188814
+   ],
+   "km": 54.7,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    18.5415859168006,
+    49.93569227644546
+   ],
+   "to": [
+    18.19892184667133,
+    49.77478254026811
+   ],
+   "km": 51.3,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    21.634281001551987,
+    50.190129691290466
+   ],
+   "to": [
+    21.844559314407444,
+    50.12583648485037
+   ],
+   "km": 32.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev4",
+   "travel": "bike",
+   "from": [
+    21.861865446036457,
+    50.12129598398278
+   ],
+   "to": [
+    21.63244830506784,
+    50.19333499815613
+   ],
+   "km": 32.3,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    16.219108972430234,
+    48.34680677591391
+   ],
+   "to": [
+    16.37029229460196,
+    48.2774082326894
+   ],
+   "km": 23.3,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    16.359525975986013,
+    48.27978740531541
+   ],
+   "to": [
+    16.21142909357956,
+    48.35880283940516
+   ],
+   "km": 29.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    20.045857987430175,
+    45.12457510144913
+   ],
+   "to": [
+    20.105449630924866,
+    45.13756282443919
+   ],
+   "km": 6.3,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    20.098645774851803,
+    45.14486938817625
+   ],
+   "to": [
+    20.04797044323486,
+    45.13802393980059
+   ],
+   "km": 6.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "walk",
+   "from": [
+    1.2330646617392835,
+    47.482740168462186
+   ],
+   "to": [
+    1.5688986088330006,
+    47.701159076301565
+   ],
+   "km": 41.8,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "walk",
+   "from": [
+    1.5645605714477584,
+    47.698349722200106
+   ],
+   "to": [
+    1.2309926754805547,
+    47.48748111394666
+   ],
+   "km": 41.2,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    14.696576238889142,
+    48.16837985638708
+   ],
+   "to": [
+    15.086031209521732,
+    48.17565359409099
+   ],
+   "km": 40.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    15.081359041118267,
+    48.17351918622944
+   ],
+   "to": [
+    14.671558102022386,
+    48.16316551420731
+   ],
+   "km": 43.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    16.049466734002134,
+    48.32437824858593
+   ],
+   "to": [
+    16.48706645808523,
+    48.17995197562148
+   ],
+   "km": 49.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    16.496438465843646,
+    48.17469928177001
+   ],
+   "to": [
+    16.03679929142673,
+    48.33333904960529
+   ],
+   "km": 50.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "walk",
+   "from": [
+    21.89594403423595,
+    44.643514862273015
+   ],
+   "to": [
+    22.278093669816435,
+    44.6112851193435
+   ],
+   "km": 62.9,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "walk",
+   "from": [
+    22.280982319118383,
+    44.59614835627164
+   ],
+   "to": [
+    21.908909776036836,
+    44.640289760092685
+   ],
+   "km": 63.1,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    1.2875819349859872,
+    47.52090915442521
+   ],
+   "to": [
+    1.485642332775407,
+    47.66227432292525
    ],
    "km": 26.3,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    1.4762712199575525,
+    47.65944065959605
+   ],
+   "to": [
+    1.2929359099555566,
+    47.52509152289392
+   ],
+   "km": 25.3,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev6",
+   "travel": "bike",
+   "from": [
+    3.362293396969675,
+    46.82631654839486
+   ],
+   "to": [
+    3.7230616800529175,
+    46.70337466859568
+   ],
+   "km": 50.4,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev6",
    "travel": "bike",
    "from": [
-    5.072956550952742,
-    51.873157571747704
+    3.710089693820165,
+    46.708131362180815
    ],
    "to": [
-    4.916435405940813,
-    51.80022720627826
+    3.3533525793382783,
+    46.81854564913503
    ],
-   "km": 26.1,
+   "km": 44.5,
    "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
   {
-   "route": "ev15",
+   "route": "ev7",
    "travel": "bike",
    "from": [
-    5.342971249569364,
-    51.97245656148323
+    14.331776439106001,
+    49.23163234103885
    ],
    "to": [
-    5.7156429209428685,
-    51.98014548166651
+    14.430847340800142,
+    49.16810218072978
+   ],
+   "km": 17.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    14.421331701800428,
+    49.17373070562457
+   ],
+   "to": [
+    14.334918159055569,
+    49.22712224903883
+   ],
+   "km": 17.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.31209783217061,
+    55.244330488513434
+   ],
+   "to": [
+    12.153567678731601,
+    54.99586912377369
+   ],
+   "km": 54.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.170466027528178,
+    54.99131367942112
+   ],
+   "to": [
+    12.281216095799053,
+    55.24391891347829
+   ],
+   "km": 82,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "walk",
+   "from": [
+    13.491954520098624,
+    51.14586652596497
+   ],
+   "to": [
+    13.80771134592273,
+    51.05394473583693
+   ],
+   "km": 29.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "walk",
+   "from": [
+    13.81670573994938,
+    51.04727214414736
+   ],
+   "to": [
+    13.480225827781894,
+    51.14530381658952
+   ],
+   "km": 32.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.834253561521324,
+    58.428150268900524
+   ],
+   "to": [
+    12.730298194797598,
+    58.39560979892489
+   ],
+   "km": 13.3,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.737178198712423,
+    58.388272573781215
+   ],
+   "to": [
+    12.831554235460525,
+    58.417719181205086
+   ],
+   "km": 12,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    13.403384807249003,
+    51.217066580558175
+   ],
+   "to": [
+    13.872260611292173,
+    50.96873540040245
+   ],
+   "km": 53.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    13.885029671142686,
+    50.973811790519306
+   ],
+   "to": [
+    13.391751093815161,
+    51.21706217838709
+   ],
+   "km": 54.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "walk",
+   "from": [
+    14.35079260197928,
+    59.10969293011591
+   ],
+   "to": [
+    14.079526250814283,
+    58.984477499214265
+   ],
+   "km": 31.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "walk",
+   "from": [
+    14.087612500231062,
+    58.986702607515895
+   ],
+   "to": [
+    14.360135161657857,
+    59.11229975981146
+   ],
+   "km": 30.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    13.394854705351076,
+    51.23799387824053
+   ],
+   "to": [
+    13.900998368052635,
+    50.960783117544395
+   ],
+   "km": 59.3,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    13.902262440937232,
+    50.96066547379929
+   ],
+   "to": [
+    13.41033919682402,
+    51.245518684659544
+   ],
+   "km": 59,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.563231846997363,
+    41.81410981716187
+   ],
+   "to": [
+    12.799265997471455,
+    41.693785883105186
+   ],
+   "km": 30.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev7",
+   "travel": "bike",
+   "from": [
+    12.805537238804702,
+    41.686874926370244
+   ],
+   "to": [
+    12.562013537622885,
+    41.81519440033488
+   ],
+   "km": 33.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    16.927444427105396,
+    49.86354312526475
+   ],
+   "to": [
+    17.23606008675294,
+    49.55560558943095
+   ],
+   "km": 60.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.24595958446136,
+    49.55038477664047
+   ],
+   "to": [
+    16.9396699875693,
+    49.85543635657056
+   ],
+   "km": 59.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.043247195483584,
+    50.16749552649358
+   ],
+   "to": [
+    16.927771355260077,
+    49.90001051317946
+   ],
+   "km": 43.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    16.926584154889124,
+    49.90114703067278
+   ],
+   "to": [
+    17.05212145906732,
+    50.17811310155437
+   ],
+   "km": 44.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "walk",
+   "from": [
+    17.254099844796166,
+    50.43262685857677
+   ],
+   "to": [
+    17.131066364839395,
+    50.225443336572866
+   ],
+   "km": 47.3,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "walk",
+   "from": [
+    17.131090648711087,
+    50.22543676564288
+   ],
+   "to": [
+    17.25632911895967,
+    50.432914645414826
    ],
    "km": 47.1,
    "spurs": 0,
@@ -2804,18 +1911,1186 @@
    "failed": 0
   },
   {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    16.8250623219014,
+    52.212024922565824
+   ],
+   "to": [
+    16.81736903350545,
+    52.062510083135926
+   ],
+   "km": 20.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    16.844057368348732,
+    52.0598192216337
+   ],
+   "to": [
+    16.826367122358867,
+    52.206672992431486
+   ],
+   "km": 22.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.33967197692802,
+    50.30871886746776
+   ],
+   "to": [
+    17.24200742703595,
+    50.268646305826024
+   ],
+   "km": 12.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.265303569818442,
+    50.27151189937972
+   ],
+   "to": [
+    17.339166551517195,
+    50.30725916558195
+   ],
+   "km": 8.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "walk",
+   "from": [
+    16.75192999301386,
+    48.619905388017855
+   ],
+   "to": [
+    16.446136754389098,
+    48.46638497527531
+   ],
+   "km": 39.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "walk",
+   "from": [
+    16.45297012539092,
+    48.464904719711775
+   ],
+   "to": [
+    16.751631242847566,
+    48.60905153622263
+   ],
+   "km": 38.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.039547205071514,
+    49.698361905181926
+   ],
+   "to": [
+    17.10811176288257,
+    49.699910542631635
+   ],
+   "km": 9.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.10160108925394,
+    49.692152973527264
+   ],
+   "to": [
+    17.025332461953724,
+    49.706709726931145
+   ],
+   "km": 8.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    17.07025269594043,
+    51.12790793612426
+   ],
+   "to": [
+    16.78732385864283,
+    51.05142821425901
+   ],
+   "km": 27.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev9",
+   "travel": "bike",
+   "from": [
+    16.8035490664557,
+    51.058917235327975
+   ],
+   "to": [
+    17.06759737727835,
+    51.13051636480068
+   ],
+   "km": 26.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.720721922467279,
+    48.7528492441789
+   ],
+   "to": [
+    14.940348448357915,
+    48.76464024427547
+   ],
+   "km": 27.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.93264496436647,
+    48.769035676867446
+   ],
+   "to": [
+    14.733393063219296,
+    48.75699514208816
+   ],
+   "km": 25.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    10.787263609661695,
+    53.5119675460251
+   ],
+   "to": [
+    10.699912946166123,
+    53.382100052603754
+   ],
+   "km": 43.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    10.71522693862436,
+    53.373374174914034
+   ],
+   "to": [
+    10.757470142676713,
+    53.508508982670776
+   ],
+   "km": 45.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "walk",
+   "from": [
+    14.705950389089093,
+    48.71098714481204
+   ],
+   "to": [
+    14.99965956504045,
+    48.77464367263536
+   ],
+   "km": 39.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "walk",
+   "from": [
+    15.00249453102625,
+    48.77919926094521
+   ],
+   "to": [
+    14.703184587050718,
+    48.70961173514537
+   ],
+   "km": 40.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    21.262627247580628,
+    56.922272751830015
+   ],
+   "to": [
+    21.078050929952934,
+    56.791642658970254
+   ],
+   "km": 23.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    21.07243427979296,
+    56.78189801451773
+   ],
+   "to": [
+    21.27646148336743,
+    56.92307568034031
+   ],
+   "km": 24.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.746945343041101,
+    48.746278522455285
+   ],
+   "to": [
+    14.88169649217005,
+    48.789970015972536
+   ],
+   "km": 19.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.877453944497905,
+    48.78299341377046
+   ],
+   "to": [
+    14.76676623618248,
+    48.73809537671239
+   ],
+   "km": 16.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "walk",
+   "from": [
+    18.471568651236897,
+    54.67072941814422
+   ],
+   "to": [
+    17.944749063389967,
+    54.81311410028479
+   ],
+   "km": 57.9,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "walk",
+   "from": [
+    17.95669156053455,
+    54.817032321383834
+   ],
+   "to": [
+    18.45648696190131,
+    54.66078457540735
+   ],
+   "km": 57.3,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.702854923626665,
+    48.61726949216464
+   ],
+   "to": [
+    14.736289204189466,
+    48.74469706040371
+   ],
+   "km": 30.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    14.72696032572689,
+    48.737193153110084
+   ],
+   "to": [
+    14.699129358486534,
+    48.607094499001626
+   ],
+   "km": 25,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    10.241168992673277,
+    51.491856859417446
+   ],
+   "to": [
+    9.927701848960808,
+    51.33466757606584
+   ],
+   "km": 51.4,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev13",
+   "travel": "bike",
+   "from": [
+    9.917717802370722,
+    51.33776330431179
+   ],
+   "to": [
+    10.253386823675061,
+    51.4853648921832
+   ],
+   "km": 49.2,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    21.559241875240037,
+    47.47379571709202
+   ],
+   "to": [
+    21.515063419737995,
+    47.462415394866184
+   ],
+   "km": 8.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    21.52462638153212,
+    47.46032070231287
+   ],
+   "to": [
+    21.561425370539123,
+    47.488529752079884
+   ],
+   "km": 5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    13.459123611156885,
+    47.38088836697375
+   ],
+   "to": [
+    13.227894888184823,
+    47.4053807158341
+   ],
+   "km": 30.6,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    13.220795808116339,
+    47.40731716014879
+   ],
+   "to": [
+    13.456965620302574,
+    47.3793310113943
+   ],
+   "km": 28.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "walk",
+   "from": [
+    20.551993326131488,
+    47.89242983862094
+   ],
+   "to": [
+    20.309074142653056,
+    47.8601544633782
+   ],
+   "km": 35.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "walk",
+   "from": [
+    20.322369333017022,
+    47.869461039397905
+   ],
+   "to": [
+    20.547420455433954,
+    47.87979045546279
+   ],
+   "km": 32.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    18.756815994742585,
+    47.44828512095296
+   ],
+   "to": [
+    18.413746846507834,
+    47.18232481551168
+   ],
+   "km": 54.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    18.422990870083986,
+    47.19139060181057
+   ],
+   "to": [
+    18.749474198803334,
+    47.44390942237371
+   ],
+   "km": 52.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    17.3152495823573,
+    46.7483670943295
+   ],
+   "to": [
+    17.08018562074253,
+    46.981892036372905
+   ],
+   "km": 169.7,
+   "spurs": 10,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    17.082612900581,
+    46.98407549816795
+   ],
+   "to": [
+    17.315066904020327,
+    46.75456550129975
+   ],
+   "km": 44.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "walk",
+   "from": [
+    15.324872254411723,
+    47.13615446536762
+   ],
+   "to": [
+    15.300440595492352,
+    47.38876151962498
+   ],
+   "km": 45.6,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "walk",
+   "from": [
+    15.305834652545801,
+    47.38567256853168
+   ],
+   "to": [
+    15.331073085339183,
+    47.134198445072315
+   ],
+   "km": 47.5,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    15.988032534566212,
+    46.95057524472061
+   ],
+   "to": [
+    15.676294974797829,
+    47.099296823873544
+   ],
+   "km": 42.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    15.682354844657118,
+    47.099210042234155
+   ],
+   "to": [
+    15.974128653653446,
+    46.948303678053236
+   ],
+   "km": 40,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    18.139064791126806,
+    47.02695852391894
+   ],
+   "to": [
+    18.069063391244015,
+    47.041714359369344
+   ],
+   "km": 5.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev14",
+   "travel": "bike",
+   "from": [
+    18.056157854190516,
+    47.04939971374545
+   ],
+   "to": [
+    18.142134132741162,
+    47.02343434430966
+   ],
+   "km": 7.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
    "route": "ev15",
    "travel": "bike",
    "from": [
-    5.714969694351858,
-    51.97553996366533
+    8.42530398461539,
+    49.76904679947209
    ],
    "to": [
-    5.345032714419959,
-    51.976080845358695
+    8.455586885382152,
+    49.719455225467925
    ],
-   "km": 45.3,
+   "km": 13.1,
    "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    8.458958449332506,
+    49.71186878237312
+   ],
+   "to": [
+    8.444050017357565,
+    49.76797817189593
+   ],
+   "km": 12.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    9.143680861586576,
+    47.66190532774145
+   ],
+   "to": [
+    9.429279063561495,
+    47.518444590117255
+   ],
+   "km": 32.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    9.434528600236026,
+    47.50924361126794
+   ],
+   "to": [
+    9.132140207162795,
+    47.65619830933843
+   ],
+   "km": 34.2,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "walk",
+   "from": [
+    8.475378296335762,
+    49.39026269856526
+   ],
+   "to": [
+    8.400900330315984,
+    49.25659251481602
+   ],
+   "km": 25.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "walk",
+   "from": [
+    8.395780094157075,
+    49.25577822759249
+   ],
+   "to": [
+    8.48658242725652,
+    49.38460107764554
+   ],
+   "km": 23.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    8.432799101394565,
+    49.61640985337938
+   ],
+   "to": [
+    8.432304691020015,
+    49.29638986783095
+   ],
+   "km": 58.6,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    8.438624835852432,
+    49.29597747468449
+   ],
+   "to": [
+    8.439226117437189,
+    49.615553179564444
+   ],
+   "km": 57.2,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.705367602457066,
+    48.44213719045678
+   ],
+   "to": [
+    7.544406856573349,
+    47.97630528367726
+   ],
+   "km": 61.5,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.546643141432437,
+    47.97361949963735
+   ],
+   "to": [
+    7.702234413297791,
+    48.43407533490671
+   ],
+   "km": 60.3,
+   "spurs": 3,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "walk",
+   "from": [
+    8.355416748000259,
+    49.693868935171295
+   ],
+   "to": [
+    8.49310898074163,
+    49.386894430794484
+   ],
+   "km": 69.8,
+   "spurs": 2,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "walk",
+   "from": [
+    8.496238832633171,
+    49.396129005393675
+   ],
+   "to": [
+    8.369502134080834,
+    49.69825785752189
+   ],
+   "km": 56.1,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.216046954123326,
+    50.65666885830995
+   ],
+   "to": [
+    7.363411468852714,
+    50.45234691752824
+   ],
+   "km": 33.1,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.363416889854261,
+    50.46027463633751
+   ],
+   "to": [
+    7.195411438078235,
+    50.6512987682835
+   ],
+   "km": 32.2,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.718319164701093,
+    48.49444562188199
+   ],
+   "to": [
+    7.664052944403548,
+    48.32732454925548
+   ],
+   "km": 21.7,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev15",
+   "travel": "bike",
+   "from": [
+    7.661709268806706,
+    48.334119447679136
+   ],
+   "to": [
+    7.713405300844582,
+    48.49103094271489
+   ],
+   "km": 18.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    16.066549894981563,
+    40.90755772357507
+   ],
+   "to": [
+    16.315111869970632,
+    40.839494895216234
+   ],
+   "km": 25.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    16.320298569395664,
+    40.84006105469485
+   ],
+   "to": [
+    16.061398817294382,
+    40.910434787711885
+   ],
+   "km": 26.5,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    7.108585946044585,
+    49.023623791597515
+   ],
+   "to": [
+    7.047131697783106,
+    49.00549918787738
+   ],
+   "km": 9.6,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    7.025584567953547,
+    49.01697102679208
+   ],
+   "to": [
+    7.1000204396923525,
+    49.0383065932627
+   ],
+   "km": 9.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "walk",
+   "from": [
+    3.9856523654189155,
+    50.7849248241125
+   ],
+   "to": [
+    4.240762193667954,
+    50.78010567883631
+   ],
+   "km": 30.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "walk",
+   "from": [
+    4.240863616300634,
+    50.77605808369533
+   ],
+   "to": [
+    3.9892177650891543,
+    50.77888537753529
+   ],
+   "km": 29.6,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    9.994751077001759,
+    44.92887697392774
+   ],
+   "to": [
+    10.099265743474968,
+    44.67592097735403
+   ],
+   "km": 44,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    10.09994301692438,
+    44.67530609525549
+   ],
+   "to": [
+    9.99435154097986,
+    44.93029966437307
+   ],
+   "km": 44.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    3.912313907863584,
+    50.79655031100921
+   ],
+   "to": [
+    4.184599217727712,
+    50.79685984537677
+   ],
+   "km": 32.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    4.198851188150735,
+    50.80115182006726
+   ],
+   "to": [
+    3.903608586131291,
+    50.791269275683845
+   ],
+   "km": 35.8,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "walk",
+   "from": [
+    4.7592997763249905,
+    50.59122363156668
+   ],
+   "to": [
+    5.001137367965687,
+    50.276047182864836
+   ],
+   "km": 58.4,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "walk",
+   "from": [
+    4.983205456832688,
+    50.28202481035501
+   ],
+   "to": [
+    4.759817499464996,
+    50.590533334046675
+   ],
+   "km": 57.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    5.2153655082486345,
+    50.20910678737563
+   ],
+   "to": [
+    5.283981539556024,
+    50.203255857171946
+   ],
+   "km": 8.1,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    5.2979844978172155,
+    50.20740659680845
+   ],
+   "to": [
+    5.208160792712332,
+    50.21353095103135
+   ],
+   "km": 9.9,
+   "spurs": 0,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    2.5661299722650446,
+    50.45640249061224
+   ],
+   "to": [
+    2.8638825465072184,
+    50.46565820318035
+   ],
+   "km": 37.2,
+   "spurs": 1,
+   "overlap": 0,
+   "failed": 0
+  },
+  {
+   "route": "ev5",
+   "travel": "bike",
+   "from": [
+    2.8540106361901034,
+    50.4588156205007
+   ],
+   "to": [
+    2.579806325171745,
+    50.453692484034995
+   ],
+   "km": 34.8,
+   "spurs": 1,
    "overlap": 0,
    "failed": 0
   }

@@ -70,13 +70,21 @@ routes:
   name: EuroVelo 11 · East Europe Route
   osm: relation[route=bicycle][network=icn][ref="EV11"]
   status: failed
-  error: 'Build 2026-11-30 gave only Norway + Finland (Honningsvåg – Mäntsälä, 1866 km, 0 gaps) of the official 6,950 km (en.eurovelo.com/ev11); EE, LV, LT, PL, SK, HU, RS, MK, GR missing. The OSM query seems to pick only the NO/FI relation, the other countries are under superroute 2766981 (OSM wiki EV11). Data removed from the app until fixed.'
+  error: Build 2026-11-30 gave only Norway + Finland (Honningsvåg – Mäntsälä, 1866 km, 0 gaps) of the official 6,950 km (en.eurovelo.com/ev11); EE, LV, LT, PL, SK, HU, RS, MK, GR missing. The OSM query
+    seems to pick only the NO/FI relation, the other countries are under superroute 2766981 (OSM wiki EV11). Data removed from the app until fixed.
 - id: ev5
   kind: ev
   num: 5
   name: EuroVelo 5 · Via Romea Francigena
   osm: relation[route=bicycle][network=icn][ref="EV5"]
-  status: build
+  status: live
+  built:
+    date: '2026-12-07'
+    km: 3182
+    gaps: 27
+    gap_km: 62.3
+    turns: 6940
+    stages: 28
 - id: ev10
   kind: ev
   num: 10
