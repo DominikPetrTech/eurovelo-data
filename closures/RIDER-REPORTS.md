@@ -5,6 +5,7 @@ Do aplikace se nic nedostane samo. Každé hlášení zkontroluje týdenní úlo
 a jen ověřená uzavírka se zapíše do `closures/manual.json`.
 
 ## Načtení
+Klíč posílej v hlavičce `X-Review-Key: <KLÍČ>` (nezůstane v logu serveru); `?key=` funguje taky.
 - Seznam nových hlášení: `GET https://www.nexisrail.cz/eurovelo/report.php?key=<KLÍČ>&status=new`
 - Fotka: `GET …/report.php?key=<KLÍČ>&photo=<id>` (ulož si ji a prohlédni ji přes Read)
 - Po rozhodnutí: `GET …/report.php?key=<KLÍČ>&done=<id>&verdict=added|rejected|duplicate&why=<krátce proč>`
