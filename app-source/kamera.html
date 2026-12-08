@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EuroVelo Nav – Kamera</title>
+<style>
+  :root { --acc:#00e5a0; --bg:#0b0f14; --tx:#fff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--tx);
+    font-family:-apple-system,system-ui,sans-serif; overflow:hidden; }
+  video,canvas { position:fixed; inset:0; width:100%; height:100%; object-fit:cover; }
+  #hud { position:fixed; left:0; right:0; top:0; padding:calc(env(safe-area-inset-top) + 10px) 14px 10px;
+    background:linear-gradient(#000c,#0000); display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
+  .big { font-size:34px; font-weight:700; line-height:1; }
+  .sm { font-size:13px; opacity:.85; }
+  #status { position:fixed; left:14px; right:14px; bottom:calc(env(safe-area-inset-bottom) + 92px);
+    text-align:center; font-size:16px; text-shadow:0 1px 3px #000; }
+  #bar { position:fixed; left:0; right:0; bottom:0; padding:12px 14px calc(env(safe-area-inset-bottom) + 12px);
+    display:flex; gap:10px; background:linear-gradient(#0000,#000c); }
+  button { border:0; border-radius:14px; padding:14px 16px; font-size:16px; font-weight:600; background:#ffffff22; color:#fff; }
+  #mic { flex:1; background:var(--acc); color:#000; }
+  #mic.on { background:#ff4d4d; color:#fff; }
+  #start { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:16px; background:var(--bg); padding:24px; text-align:center; z-index:10; }
+  #start button { background:var(--acc); color:#000; font-size:18px; padding:16px 28px; }
+  #panel { position:fixed; left:12px; right:12px; bottom:calc(env(safe-area-inset-bottom) + 80px); background:#000d;
+    border-radius:16px; padding:14px; display:none; z-index:5; }
+  #panel label { display:block; font-size:13px; margin:10px 0 2px; }
+  #panel input[type=range] { width:100%; }
+  #panel input[type=text] { width:100%; padding:10px; border-radius:10px; border:0; font-size:16px; }
+  #slow { display:none; position:fixed; top:40%; left:50%; transform:translateX(-50%); background:#ffb020; color:#000;
+    padding:8px 14px; border-radius:10px; font-weight:700; }
+</style>
+</head>
+<body>
+<video id="cam" autoplay playsinline muted></video>
+<canvas id="ov"></canvas>
+
+<div id="hud">
+  <div><div class="big" id="dist">–</div><div class="sm" id="dest">Bez cíle</div><div class="sm" id="lane"></div></div>
+  <div style="text-align:right"><div class="big" id="spd">0</div><div class="sm">km/h</div></div>
+</div>
+<div id="slow">Pod 5 km/h – asistence by se vypnula</div>
+<div id="status">Řekni třeba „naveď mě do Głuchołaz“</div>
+
+<div id="panel">
+  <input type="text" id="txt" placeholder="Cíl ručně (např. Głuchołazy)">
+  <label>Korekce kompasu: <span id="vOff">0</span>°</label>
+  <input type="range" id="off" min="-60" max="60" value="0">
+  <label>Výška kamery: <span id="vH">1.1</span> m</label>
+  <input type="range" id="h" min="0.6" max="1.6" step="0.05" value="1.1">
+  <label>Zorný úhel kamery: <span id="vF">55</span>°</label>
+  <input type="range" id="fov" min="35" max="90" value="55">
+</div>
+
+<div id="bar">
+  <button id="mic">🎤 Mluv</button>
+  <button id="closure" title="Nahlásit uzavírku">🚧</button>
+  <button id="set">⚙︎</button>
+</div>
+
+<div id="start">
+  <div class="big">EuroVelo Nav – Kamera</div>
+  <div class="sm">Prototyp AR navigace pro kolo. Mobil upevni na řídítka na výšku, zadní kamerou dopředu.</div>
+  <button id="go">Spustit</button>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const S = { lat:null, lon:null, speed:0, gpsHead:null, compass:null, beta:90,
+  route:[], near:0, destName:null, off:0, camH:1.1, fov:55 };
+
+// ---------- Start: kamera, GPS, senzory ----------
+$('go').onclick = async () => {
+  try {
+    if (typeof DeviceOrientationEvent !== 'undefined' && DeviceOrientationEvent.requestPermission)
+      await DeviceOrientationEvent.requestPermission();
+  } catch(e) {}
+  try {
+    const st = await navigator.mediaDevices.getUserMedia({ video:{ facingMode:'environment' }, audio:false });
+    $('cam').srcObject = st;
+  } catch(e) { say('Nepodařilo se zapnout kameru: ' + e.message, false); }
+  navigator.geolocation.watchPosition(onPos, e => status('GPS: ' + e.message),
+    { enableHighAccuracy:true, maximumAge:0, timeout:15000 });
+  const ev = 'ondeviceorientationabsolute' in window ? 'deviceorientationabsolute' : 'deviceorientation';
+  window.addEventListener(ev, onOri);
+  $('start').style.display = 'none';
+  setTimeout(() => loadShared(true), 1500);   // počkej na první polohu z GPS
+  try { await navigator.wakeLock?.request('screen'); } catch(e) {}
+  requestAnimationFrame(draw);
+};
+
+function onPos(p) {
+  S.lat = p.coords.latitude; S.lon = p.coords.longitude;
+  S.speed = Math.max(0, (p.coords.speed || 0) * 3.6);
+  if (p.coords.heading != null && !isNaN(p.coords.heading) && S.speed > 7) S.gpsHead = p.coords.heading;
+  $('spd').textContent = Math.round(S.speed);
+  $('slow').style.display = (S.route.length && S.speed > 0.5 && S.speed < 5) ? 'block' : 'none';
+  updateProgress();
+  laneCheck();
+}
+function onOri(e) {
+  if (e.webkitCompassHeading != null) S.compass = e.webkitCompassHeading;       // iOS
+  else if (e.absolute && e.alpha != null) S.compass = (360 - e.alpha) % 360;    // Android
+  if (e.beta != null) S.beta = e.beta;
+}
+function heading() {
+  // Za jízdy je směr z GPS spolehlivější než kompas v mobilu.
+  const h = (S.speed > 7 && S.gpsHead != null) ? S.gpsHead : (S.compass ?? 0);
+  return (h + S.off + 360) % 360;
+}
+
+// ---------- Hlas ----------
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec = null;
+$('mic').onclick = () => {
+  if (!SR) { status('Tento prohlížeč neumí rozpoznávání řeči – zadej cíl v ⚙︎'); return; }
+  if (rec) { rec.stop(); return; }
+  rec = new SR(); rec.lang = 'cs-CZ'; rec.interimResults = false;
+  rec.onresult = e => handleCommand(e.results[0][0].transcript);
+  rec.onerror = e => status('Mikrofon: ' + e.error);
+  rec.onend = () => { rec = null; $('mic').classList.remove('on'); };
+  $('mic').classList.add('on'); status('Poslouchám…'); rec.start();
+};
+$('txt').addEventListener('keydown', e => { if (e.key === 'Enter') { handleCommand('naveď mě do ' + e.target.value); e.target.blur(); } });
+
+// Častá zkomolení názvů z rozpoznávání řeči
+const ALIAS = { 'glucholas':'Głuchołazy', 'glucholaz':'Głuchołazy', 'glucholazy':'Głuchołazy',
+  'gluchołazy':'Głuchołazy', 'nysa':'Nysa', 'nisa':'Nysa' };
+
+function handleCommand(t) {
+  const s = t.trim();
+  status('„' + s + '“');
+  if (S.awaitYes) {
+    S.awaitYes = false;
+    if (/^(ano|jo|jasně|klidně|pošli|určitě)/i.test(s)) { sendStays(); return; }
+    if (/^(ne|nechci|není třeba)/i.test(s)) { say('Dobře, tak šťastnou cestu.'); return; }
+  }
+  if (/uzav[ií]rk|zákaz vjezdu|nedá se projet|neprůjezdn/i.test(s)) { reportClosure(s); return; }
+  if (/zruš|stop|ukonči/i.test(s)) { S.route = []; S.destName = null; clearShared(); $('dest').textContent = 'Bez cíle'; $('dist').textContent = '–'; say('Navigace zrušena.'); return; }
+  const m = s.match(/(?:do|na|ke?|směr(?:em)?)\s+(.+)$/i);
+  let place = (m ? m[1] : s).replace(/[.?!]$/, '').trim();
+  const key = place.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
+  for (const k in ALIAS) if (key.startsWith(k)) place = ALIAS[k];
+  navigateTo(place);
+}
+
+// ---------- Napojení na EuroVelo Nav ----------
+// Trasu, etapy i ubytování plánuje EuroVelo Nav. Tento systém jen převezme hotovou trasu
+// a vykreslí ji do kamery. Obě stránky běží na stejné subdoméně, takže sdílí localStorage.
+const EVNAV_URL = './';                 // adresa EuroVelo Nav (uprav, pokud je jinde)
+const ROUTE_KEY = 'evnav.activeRoute';  // sem EuroVelo Nav uloží aktivní trasu
+
+function navigateTo(place) {
+  say('Plánuju trasu do ' + place + ' v EuroVelo Nav.');
+  const back = location.href.split('?')[0];
+  setTimeout(() => {
+    location.href = EVNAV_URL + '?dest=' + encodeURIComponent(place) + '&kamera=' + encodeURIComponent(back);
+  }, 1500);
+}
+
+// Formát: { dest:"Głuchołazy", coords:[[lon,lat],...], summary:"text, který asistent přečte" }
+function loadShared(speak) {
+  let d = null;
+  try { d = JSON.parse(localStorage.getItem(ROUTE_KEY) || 'null'); } catch(e) {}
+  if (!d || !Array.isArray(d.coords) || d.coords.length < 2) return false;
+  S.route = densify(d.coords.map(c => ({ lat:c[1], lon:c[0] })), 3);
+  S.near = 0;
+  S.destName = d.dest || 'cíl';
+  $('dest').textContent = S.destName;
+  updateProgress();
+  S.stays = d.stays || [];
+  if (speak) {
+    say(d.summary || ('Trasa do ' + S.destName + ' převzata z EuroVelo Nav.'));
+    if (d.ask && S.stays.length) {   // po dočtení otázky poslouchej odpověď
+      S.awaitYes = true;
+      const wait = Math.min(20000, 3000 + (d.summary || '').length * 60);
+      setTimeout(() => { if (S.awaitYes && !rec) $('mic').click(); }, wait);
+    }
+  }
+  return true;
+}
+// Odkazy na ubytování připravila EuroVelo Nav (včetně affiliate odkazů Bookingu); tady se jen pošlou.
+function sendStays() {
+  const body = 'Cesta do ' + S.destName + ' – ubytování po etapách:\n\n' +
+    S.stays.map(s => `Noc ${s.night}: ${s.place}${s.stay ? ' (' + s.stay + ')' : ''}\n${s.url}`).join('\n\n') +
+    '\n\nEuroVelo Nav by NEXIS Rail';
+  say('Otevírám e-mail s odkazy, stačí ho odeslat.');
+  setTimeout(() => { location.href = 'mailto:?subject=' + encodeURIComponent('Ubytování na cestu do ' + S.destName) + '&body=' + encodeURIComponent(body); }, 1500);
+}
+function clearShared() { try { localStorage.removeItem(ROUTE_KEY); } catch(e) {} }
+window.addEventListener('storage', e => { if (e.key === ROUTE_KEY) loadShared(true); });
+window.addEventListener('message', e => {           // i když je kamera vložená v EuroVelo Nav jako iframe
+  if (e.origin !== location.origin || !e.data || e.data.type !== 'evnav-route') return;
+  try { localStorage.setItem(ROUTE_KEY, JSON.stringify(e.data.route)); } catch(_) {}
+  loadShared(true);
+});
+
+// ---------- Držet se vpravo (podle mapových dat OSM) ----------
+// Typ cesty, jednosměrnost a šířku bere z OpenStreetMap, kde jsou zapsané i dopravní značky
+// (jednosměrná cyklostezka = oneway=yes). Čtení značek přímo z kamery přijde s rozpoznávacím modelem.
+S.keepRight = 0; S.laneAt = null; S.laneBusy = false;
+const ROAD_W = { motorway:10, trunk:8, primary:7, secondary:6.5, tertiary:6, unclassified:5, residential:5.5,
+  living_street:4.5, service:4, track:3, cycleway:2.5, path:2, footway:2, bridleway:2 };
+async function laneCheck() {
+  if (!S.route.length || S.laneBusy || S.lat == null) return;
+  const me = { lat:S.lat, lon:S.lon };
+  if (S.laneAt && dist(me, S.laneAt) < 80) return;          // nový dotaz zhruba každých 80 m
+  S.laneBusy = true; S.laneAt = me;
+  try {
+    const q = `[out:json][timeout:10];way(around:15,${S.lat},${S.lon})[highway];out tags geom;`;
+    const j = await fetch('https://overpass-api.de/api/interpreter', { method:'POST', body:'data=' + encodeURIComponent(q) }).then(r => r.json());
+    const best = wayAlongRoute(j.elements || [], me);
+    S.way = best ? { id:best.id, tags:best.tags } : null;
+    S.nearWays = (j.elements || []).map(w => ({ id:w.id, highway:w.tags.highway, name:w.tags.name || '' }));
+    applyLane(best ? best.tags : null);
+  } catch(e) { /* bez dat zůstane poslední nastavení */ }
+  S.laneBusy = false;
+}
+// Vedle sebe může vést silnice i cyklostezka: vyber cestu, která jde stejným směrem jako trasa
+// a leží nejblíž čáře trasy (ne jen nejblíž telefonu).
+function routeBearing(i) {
+  const a = S.route[Math.max(0, i - 2)], b = S.route[Math.min(S.route.length - 1, i + 5)];
+  return Math.atan2(rad(b.lon - a.lon) * Math.cos(rad(a.lat)), rad(b.lat - a.lat));
+}
+function wayAlongRoute(ways, me) {
+  const rb = routeBearing(S.near), rp = S.route[S.near] || me;
+  let best = null, bs = Infinity;
+  for (const w of ways) {
+    const g = w.geometry || [];
+    for (let k = 1; k < g.length; k++) {
+      const m = { lat:(g[k-1].lat + g[k].lat) / 2, lon:(g[k-1].lon + g[k].lon) / 2 };
+      const wb = Math.atan2(rad(g[k].lon - g[k-1].lon) * Math.cos(rad(m.lat)), rad(g[k].lat - g[k-1].lat));
+      let da = Math.abs(Math.atan2(Math.sin(wb - rb), Math.cos(wb - rb)));
+      da = Math.min(da, Math.PI - da);                    // na směru jízdy po cestě nezáleží
+      if (da > rad(35)) continue;
+      const s = Math.min(dist(rp, g[k-1]), dist(rp, g[k]), dist(rp, m)) + da * 10;
+      if (s < bs) { bs = s; best = w; }
+    }
+  }
+  return best;
+}
+function applyLane(t) {
+  if (!t) { S.keepRight = 0; $('lane').textContent = ''; return; }
+  const hw = t.highway, bikeWay = hw === 'cycleway' || ((hw === 'path' || hw === 'footway') && /designated|yes/.test(t.bicycle || ''));
+  const oneway = /^(yes|1|true)$/.test(t['oneway:bicycle'] || t.oneway || '');
+  const w = parseFloat(t.width) || ROAD_W[hw] || 4;
+  let off, txt;
+  if (bikeWay) { off = oneway ? 0 : w / 4; txt = oneway ? 'Jednosměrná cyklostezka' : 'Obousměrná stezka · vpravo'; }
+  else { off = Math.max(0, w / 2 - 0.8); txt = (oneway ? 'Jednosměrná silnice' : 'Silnice') + ' · drž se vpravo'; }
+  S.keepRight = off;
+  $('lane').textContent = txt;
+}
+
+// ---------- Uzavírky: nahlášení + objížďka ----------
+// Jezdec řekne „je tu uzavírka“ nebo ťukne na 🚧. Kamera uloží snímek, polohu a směr, pošle je
+// do EuroVelo Nav ke kontrole (report.php) a hned přeplánuje objížďku. Do aplikace se uzavírka
+// dostane až po vašem ověření ze snímku.
+const REPORT_URL = 'report.php';
+let device = 'x';
+try { device = localStorage.getItem('evnav.device') || (localStorage.setItem('evnav.device', crypto.randomUUID()), localStorage.getItem('evnav.device')); } catch(e) {}
+$('closure').onclick = () => reportClosure('tlačítko');
+
+function snapshot() {
+  const v = $('cam'); if (!v.videoWidth) return Promise.resolve(null);
+  const c = document.createElement('canvas'), k = Math.min(1, 1280 / v.videoWidth);
+  c.width = v.videoWidth * k; c.height = v.videoHeight * k;
+  c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+  return new Promise(r => c.toBlob(r, 'image/jpeg', 0.8));
+}
+
+async function reportClosure(said) {
+  if (S.lat == null) { say('Nemám polohu, uzavírku nejde nahlásit.'); return; }
+  const at = { lat:S.lat, lon:S.lon }, head = heading();
+  say('Hlásím uzavírku a hledám objížďku.', false);
+  // 1) hlášení ke kontrole
+  const fd = new FormData();
+  fd.append('lat', at.lat.toFixed(6)); fd.append('lon', at.lon.toFixed(6)); fd.append('heading', Math.round(head));
+  fd.append('speed', S.speed.toFixed(1)); fd.append('note', said.slice(0, 200)); fd.append('device', device);
+  fd.append('dest', S.destName || '');
+  // na čem jezdec jede a co vede vedle – podle toho se ověří, že zavřené je opravdu tohle (ne vedlejší silnice)
+  fd.append('way', JSON.stringify(S.way || null));
+  fd.append('near_ways', JSON.stringify(S.nearWays || []));
+  fd.append('route_bearing', Math.round((routeBearing(S.near) * 180 / Math.PI + 360) % 360));
+  const photo = await snapshot(); if (photo) fd.append('photo', photo, 'uzavirka.jpg');
+  let sent = false;
+  try { sent = (await fetch(REPORT_URL, { method:'POST', body:fd })).ok; } catch(e) {}
+  // 2) objížďka
+  const msg = await detour(at);
+  say((sent ? 'Uzavírka nahlášena ke kontrole. ' : 'Hlášení se nepodařilo odeslat. ') + msg);
+}
+
+async function detour(at) {
+  if (!S.route.length) return '';
+  // zavřený úsek: ~10 až 60 m před tebou po trase
+  // Zakáže se jen úzký pruh (±4 m) podél vlastní trasy ~10–40 m před tebou, takže souběžná
+  // cyklostezka nebo silnice vedle zůstane průjezdná.
+  const seg = S.route.slice(Math.min(S.route.length - 1, S.near + 3), Math.min(S.route.length, S.near + 14));
+  if (seg.length < 2) return 'Uzavírka je až v cíli.';
+  const mLat = 1 / 111320, mLon = 1 / (111320 * Math.cos(rad(at.lat))), half = 4;
+  const side = (s) => seg.map((p, i) => {
+    const q = seg[Math.min(seg.length - 1, i + 1)], o = seg[Math.max(0, i - 1)];
+    const ex = (q.lon - o.lon) / mLon, ey = (q.lat - o.lat) / mLat, L = Math.hypot(ex, ey) || 1;
+    return [p.lon + s * half * (ey / L) * mLon, p.lat - s * half * (ex / L) * mLat];
+  });
+  const ring = side(1).concat(side(-1).reverse()); ring.push(ring[0]);
+  S.avoid = (S.avoid || []).concat([ring]);
+  // vrať se na trasu ~1,5 km dál (nebo v cíli)
+  const k = Math.min(S.route.length - 1, S.near + 500), to = S.route[k];
+  try {
+    const { valhallaRoute } = await import('./js/services.js');   // stejný router jako EuroVelo Nav
+    const r = await valhallaRoute([at.lon, at.lat], [to.lon, to.lat], { avoid:S.avoid, lang:'cs' });
+    const det = densify(r.coords.map(c => ({ lat:c[1], lon:c[0] })), 3);
+    const len = det.length * 3, orig = (k - S.near) * 3;
+    S.route = det.concat(S.route.slice(k + 1)); S.near = 0;
+    updateProgress();
+    return `Objížďka vede jinudy, je o ${Math.max(0, Math.round((len - orig) / 10) * 10)} metrů delší.`;
+  } catch(e) {
+    console.error(e);
+    return 'Objížďku jsem nenašel, otoč se a zkus jinou cestu.';
+  }
+}
+
+// ---------- Geometrie ----------
+const R = 6371000, rad = d => d * Math.PI / 180;
+function dist(a, b) {
+  const x = rad(b.lon - a.lon) * Math.cos(rad((a.lat + b.lat) / 2)), y = rad(b.lat - a.lat);
+  return Math.hypot(x, y) * R;
+}
+function densify(pts, step) {
+  const out = [pts[0]];
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i-1], b = pts[i], d = dist(a, b), n = Math.max(1, Math.floor(d / step));
+    for (let k = 1; k <= n; k++) out.push({ lat:a.lat + (b.lat-a.lat)*k/n, lon:a.lon + (b.lon-a.lon)*k/n });
+  }
+  return out;
+}
+function updateProgress() {
+  if (!S.route.length || S.lat == null) return;
+  const me = { lat:S.lat, lon:S.lon };
+  let best = S.near, bd = Infinity;
+  const from = Math.max(0, S.near - 50), to = Math.min(S.route.length, S.near + 400);
+  for (let i = from; i < to; i++) { const d = dist(me, S.route[i]); if (d < bd) { bd = d; best = i; } }
+  if (bd > 60) { // mimo okno – projdi celou trasu
+    for (let i = 0; i < S.route.length; i++) { const d = dist(me, S.route[i]); if (d < bd) { bd = d; best = i; } }
+  }
+  S.near = best;
+  const left = (S.route.length - best) * 3;
+  $('dist').textContent = left > 1000 ? (left/1000).toFixed(1).replace('.', ',') + ' km' : Math.round(left) + ' m';
+  if (left < 25 && S.destName) { say('Jsi v cíli.'); S.route = []; }
+  else if (bd > 40) status('Jsi ' + Math.round(bd) + ' m mimo trasu');
+}
+
+// ---------- Vykreslení trasy do obrazu ----------
+const cv = $('ov'), ctx = cv.getContext('2d');
+function draw() {
+  const W = cv.width = innerWidth * devicePixelRatio, H = cv.height = innerHeight * devicePixelRatio;
+  ctx.clearRect(0, 0, W, H);
+  if (S.route.length && S.lat != null) {
+    const head = rad(heading());
+    const tilt = rad(90 - S.beta);                 // kladné = kamera skloněná dolů
+    const F = (W / 2) / Math.tan(rad(S.fov / 2));  // ohnisko v pixelech
+    const cx = W / 2, cy = H / 2, lat0 = rad(S.lat);
+    const pts = [];
+    for (let i = S.near; i < Math.min(S.route.length, S.near + 40); i++) {   // ~120 m dopředu
+      const p = S.route[i], q = S.route[Math.min(S.route.length - 1, i + 1)], o = S.route[Math.max(0, i - 1)];
+      let dx = rad(p.lon - S.lon) * Math.cos(lat0) * R, dy = rad(p.lat - S.lat) * R;
+      if (S.keepRight) {   // posun doprava kolmo na směr trasy (OSM vede čáru středem silnice/stezky)
+        const ex = rad(q.lon - o.lon) * Math.cos(lat0) * R, ey = rad(q.lat - o.lat) * R, L = Math.hypot(ex, ey) || 1;
+        dx += S.keepRight * ey / L; dy -= S.keepRight * ex / L;
+      }
+      const fwd = dx * Math.sin(head) + dy * Math.cos(head);
+      const right = dx * Math.cos(head) - dy * Math.sin(head);
+      if (fwd < 1.5) continue;
+      const depth = fwd * Math.cos(tilt) + S.camH * Math.sin(tilt);
+      if (depth < 0.5) continue;
+      const ang = Math.atan2(S.camH, fwd) - tilt;
+      pts.push({ x: cx + F * right / depth, y: cy + F * Math.tan(ang), w: Math.max(4, F * 1.2 / depth) });
+    }
+    if (pts.length > 1) {
+      ctx.lineCap = ctx.lineJoin = 'round';
+      for (let i = 1; i < pts.length; i++) {
+        const a = pts[i-1], b = pts[i];
+        ctx.strokeStyle = `rgba(0,229,160,${0.85 - i / pts.length * 0.6})`;
+        ctx.lineWidth = (a.w + b.w) / 2;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+    } else {
+      // trasa mimo záběr – šipka, kam se otočit
+      const t = S.route[Math.min(S.route.length - 1, S.near + 10)];
+      const brg = Math.atan2(rad(t.lon - S.lon) * Math.cos(lat0), rad(t.lat - S.lat));
+      let rel = brg - head; rel = Math.atan2(Math.sin(rel), Math.cos(rel));
+      ctx.save(); ctx.translate(cx, H * 0.62); ctx.rotate(rel);
+      ctx.fillStyle = '#00e5a0'; ctx.beginPath();
+      ctx.moveTo(0, -70); ctx.lineTo(45, 20); ctx.lineTo(0, 0); ctx.lineTo(-45, 20); ctx.closePath(); ctx.fill();
+      ctx.restore();
+    }
+  }
+  requestAnimationFrame(draw);
+}
+
+// ---------- UI ----------
+$('set').onclick = () => { const p = $('panel'); p.style.display = p.style.display === 'block' ? 'none' : 'block'; };
+$('off').oninput = e => { S.off = +e.target.value; $('vOff').textContent = S.off; };
+$('h').oninput = e => { S.camH = +e.target.value; $('vH').textContent = S.camH; };
+$('fov').oninput = e => { S.fov = +e.target.value; $('vF').textContent = S.fov; };
+function status(t) { $('status').textContent = t; }
+function say(t, speak = true) {
+  status(t);
+  if (speak && 'speechSynthesis' in window) {
+    const u = new SpeechSynthesisUtterance(t); u.lang = 'cs-CZ'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
+}
+</script>
+</body>
+</html>

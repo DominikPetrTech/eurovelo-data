@@ -36,6 +36,7 @@ const I18N = {
     tripHint: "Zadejte datum odjezdu: doplním dny, odkazy na rezervaci na konkrétní noc a vyřadím zavřené kempy.",
     tripHintDate: "Doporučení podle polohy u trasy a sezóny. Volná místa neověřujeme, rezervujte předem.",
     nearTown: "u trasy", stayLoading: "Hledám ubytování…", stayNone: "Ubytování v okolí nenalezeno", stayErr: "Ubytování se nepodařilo načíst",
+    camera: "Kamera", camPlanning: "Plánuju trasu pro kameru…",
     more: "další možnosti", web: "web", booking: "Booking", call: "volat", bikeOk: "pro cyklisty", fromRoute: "od trasy",
     kind_hotel: "hotel", kind_guest_house: "penzion", kind_hostel: "hostel", kind_camp_site: "kemp", kind_motel: "motel",
     kind_apartment: "apartmán", kind_alpine_hut: "chata", kind_chalet: "chata", kind_wilderness_hut: "útulna",
@@ -62,6 +63,7 @@ const I18N = {
     tripHint: "Enter a start date to see the days, booking links for each night, and skip closed campsites.",
     tripHintDate: "Picked by distance from the route and season. Availability isn't checked, so book ahead.",
     nearTown: "on route", stayLoading: "Finding a place to stay…", stayNone: "Nothing to stay at found nearby", stayErr: "Couldn't load places to stay",
+    camera: "Camera", camPlanning: "Planning the route for the camera…",
     more: "more options", web: "website", booking: "Booking", call: "call", bikeOk: "bike friendly", fromRoute: "from route",
     kind_hotel: "hotel", kind_guest_house: "guesthouse", kind_hostel: "hostel", kind_camp_site: "campsite", kind_motel: "motel",
     kind_apartment: "apartment", kind_alpine_hut: "hut", kind_chalet: "chalet", kind_wilderness_hut: "shelter",
@@ -858,6 +860,7 @@ async function boot() {
   $("btn-change").onclick = () => { clearTrip(); S.plan = null; map.getSource("plan").setData(emptyFC()); showPanel("search"); $("q").focus(); };
   $("btn-go").onclick = () => startRide(false);
   $("btn-sim").onclick = () => startRide(true);
+  $("btn-cam").onclick = () => sendToCamera("kamera.html", false);
   $("btn-stop").onclick = () => stopRide(false);
   $("btn-lang").onclick = () => { S.lang = S.lang === "cs" ? "en" : "cs"; save("lang", S.lang); applyLang(); renderChips(); if (S.mode === "preview" && S.dest) doPlan(); };
   $("btn-voice").onclick = () => { S.voice = !S.voice; save("voice", S.voice ? "1" : "0"); applyLang(); if (!S.voice) speechSynthesis?.cancel(); };
@@ -871,13 +874,60 @@ async function boot() {
   setupInstall();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) navigator.serviceWorker.register("sw.js").catch(() => {});
   // ask for location quietly; the app works without it (tap the map to set start)
+  const camReq = cameraRequest();
+  if (camReq) toast(t("camPlanning"), 60000);
   locate().then(async (ok) => {
     if (!ok) return;
+    if (camReq) return planForCamera(camReq);
     if (!saved) { const n = nearestRoute(S.start); if (n.dist < 50000) await loadRoute(n.meta.id); }
     renderChips();
     // near the route? show your surroundings; far away? keep the whole route in view
     if (S.route.ev.project(S.start).dist < 30000) map.easeTo({ center: S.start, zoom: 11, duration: 800 });
   });
+}
+
+// ---------------------------------------------------------------- camera (kamera.html)
+// The bike camera asks for a destination with ?dest=…&kamera=<its address>. The app plans the trip
+// as usual (EuroVelo routes, closures, nights, places to stay), then hands the result back through
+// localStorage (same origin) and returns to the camera, which draws the route and reads the summary.
+const CAM_KEY = "evnav.activeRoute";
+function cameraRequest() {
+  const q = new URLSearchParams(location.search), dest = q.get("dest"), back = q.get("kamera");
+  if (!dest || !back) return null;
+  try { const u = new URL(back, location.href); if (u.origin !== location.origin) return null; return { dest, back: u.href }; }
+  catch { return null; }
+}
+async function planForCamera(req) {
+  let hit = localPlaces(req.dest)[0];
+  if (!hit) { try { hit = (await searchPlaces(req.dest, S.start, S.lang))[0]; } catch {} }
+  if (!hit) { hideToast(); speak(`Místo ${req.dest} jsem nenašel.`); return sendToCamera(req.back, true); }
+  S.dest = hit.lonlat; S.destName = hit.name; S.destSub = hit.label || "";
+  placeDest(hit.lonlat);
+  if (!(await doPlan())) return;
+  // wait until the nights have their places to stay (Overpass, one night after another)
+  const t0 = Date.now();
+  while (Date.now() - t0 < 90000 && (S.plan.nights || []).some((n) => n.loading || !(n.stays || n.failed))) await new Promise((r) => setTimeout(r, 500));
+  sendToCamera(req.back, false);
+}
+function sendToCamera(back, empty) {
+  const p = S.plan;
+  if (!empty && p) {
+    const nights = p.nights || [], days = nights.length + 1, km = Math.round(p.length / 1000);
+    const start = S.tripDate || new Date(Date.now() + 86400000);
+    const at = (n) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + n - 1);
+    const stays = nights.map((n) => ({ night: n.n, place: n.name || `km ${Math.round(n.d / 1000)}`, stay: n.stay?.tags?.name || null,
+      url: bookingUrl(n.name || n.stay?.tags?.name || S.destName, at(n.n), S.lang, S.route?.id) }));
+    const names = nights.map((n) => n.name).filter(Boolean);
+    const pick = names.length <= 4 ? names : [0, 1, 2, 3].map((i) => names[Math.round(i * (names.length - 1) / 3)]);
+    const dny = days === 1 ? "den" : days < 5 ? "dny" : "dní";
+    const summary = nights.length
+      ? `Naplánoval jsem trasu do ${S.destName}, ${km} kilometrů. Pojedeš ${days} ${dny}, spát budeš ${nights.length}krát` +
+        (pick.length ? `, třeba v místech ${pick.join(", ")}` : "") + `. Doporučuji si zarezervovat ubytování. Chceš, abych ti poslal odkazy na ubytování na e-mail?`
+      : `Vedu tě do ${S.destName}, ${km} kilometrů.`;
+    const data = { dest: S.destName, coords: p.coords, summary, ask: nights.length > 0, stays, planned: new Date().toISOString() };
+    try { localStorage.setItem(CAM_KEY, JSON.stringify(data)); } catch { toast("Trasu se nepodařilo předat kameře.", 4000); return; }
+  }
+  location.href = back;
 }
 
 // ---------------------------------------------------------------- bike / on foot
