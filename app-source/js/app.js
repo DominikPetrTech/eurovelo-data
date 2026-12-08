@@ -897,20 +897,47 @@ function cameraRequest() {
   try { const u = new URL(back, location.href); if (u.origin !== location.origin) return null; return { dest, back: u.href }; }
   catch { return null; }
 }
+// A spoken destination comes declined ("do Brna", "do Jeseníku", "do Olomouce"): try the word as said,
+// then with the case ending cut off (stems of 4+ letters), and prefer a result whose name starts with the stem.
+function cameraStems(q) {
+  const w = q.trim(), out = [w];
+  for (const cut of [1, 2]) if (fold(w).length - cut >= 3) out.push(w.slice(0, -cut));
+  return out;
+}
+async function findCameraPlace(q) {
+  const f = fold(q.trim()), near = (name) => Math.abs(fold(name).length - f.length) <= 2;
+  const variants = cameraStems(q);
+  // bundled towns on the routes first; a cut-off stem only counts for a name of about the same length
+  // ("Brna" → Brno, but "Vídně" must not become Vidnava)
+  for (const [i, v] of variants.entries()) { const h = localPlaces(v).find((p) => i === 0 || near(p.name)); if (h) return h; }
+  const stem = f.slice(0, Math.max(3, f.length - 2));
+  const pick = (res) => res.filter((r) => fold(r.name).startsWith(stem))
+    .sort((a, b) => Math.abs(fold(a.name).length - f.length) - Math.abs(fold(b.name).length - f.length))[0];
+  let first = null;
+  for (const v of variants) {
+    let res = [];
+    try { res = await searchPlaces(v, S.start, S.lang); } catch {}
+    const good = pick(res);
+    if (good) return good;
+    first ||= res[0] || null;
+  }
+  return first;
+}
 async function planForCamera(req) {
-  let hit = localPlaces(req.dest)[0];
-  if (!hit) { try { hit = (await searchPlaces(req.dest, S.start, S.lang))[0]; } catch {} }
-  if (!hit) { hideToast(); speak(`Místo ${req.dest} jsem nenašel.`); return sendToCamera(req.back, true); }
+  const hit = await findCameraPlace(req.dest);
+  if (!hit) { hideToast(); return sendToCamera(req.back, true, "notfound", req.dest); }
   S.dest = hit.lonlat; S.destName = hit.name; S.destSub = hit.label || "";
   placeDest(hit.lonlat);
-  if (!(await doPlan())) return;
+  if (!(await doPlan())) return sendToCamera(req.back, true, "noplan", hit.name);
   // wait until the nights have their places to stay (Overpass, one night after another)
   const t0 = Date.now();
   while (Date.now() - t0 < 90000 && (S.plan.nights || []).some((n) => n.loading || !(n.stays || n.failed))) await new Promise((r) => setTimeout(r, 500));
   sendToCamera(req.back, false);
 }
-function sendToCamera(back, empty) {
+function sendToCamera(back, empty, error, dest) {
   const p = S.plan;
+  // tell the camera what went wrong, so it never falls back to an older route
+  if (error) { try { localStorage.setItem(CAM_KEY, JSON.stringify({ error, dest, planned: new Date().toISOString() })); } catch {} }
   if (!empty && p) {
     const nights = p.nights || [], days = nights.length + 1, km = Math.round(p.length / 1000);
     const start = S.tripDate || new Date(Date.now() + 86400000);

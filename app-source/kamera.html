@@ -139,7 +139,7 @@ function handleCommand(t) {
   }
   if (/uzav[ií]rk|zákaz vjezdu|nedá se projet|neprůjezdn/i.test(s)) { reportClosure(s); return; }
   if (/zruš|stop|ukonči/i.test(s)) { S.route = []; S.destName = null; clearShared(); $('dest').textContent = 'Bez cíle'; $('dist').textContent = '–'; say('Navigace zrušena.'); return; }
-  const m = s.match(/(?:do|na|ke?|směr(?:em)?)\s+(.+)$/i);
+  const m = s.match(/(?:^|\s)(?:do|na|ke?|směr(?:em)?)\s+(.+)$/i);
   let place = (m ? m[1] : s).replace(/[.?!]$/, '').trim();
   const key = place.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
   for (const k in ALIAS) if (key.startsWith(k)) place = ALIAS[k];
@@ -153,7 +153,8 @@ const EVNAV_URL = './';                 // adresa EuroVelo Nav (uprav, pokud je 
 const ROUTE_KEY = 'evnav.activeRoute';  // sem EuroVelo Nav uloží aktivní trasu
 
 function navigateTo(place) {
-  say('Plánuju trasu do ' + place + ' v EuroVelo Nav.');
+  clearShared();                        // stará trasa už neplatí, ať se po návratu nenačte znovu
+  say('Plánuju trasu, cíl ' + place + '.');
   const back = location.href.split('?')[0];
   setTimeout(() => {
     location.href = EVNAV_URL + '?dest=' + encodeURIComponent(place) + '&kamera=' + encodeURIComponent(back);
@@ -164,6 +165,12 @@ function navigateTo(place) {
 function loadShared(speak) {
   let d = null;
   try { d = JSON.parse(localStorage.getItem(ROUTE_KEY) || 'null'); } catch(e) {}
+  if (d && d.error) {                   // EuroVelo Nav cíl nenašla nebo trasu nenaplánovala
+    clearShared(); S.route = []; S.destName = null; $('dest').textContent = 'Bez cíle';
+    if (speak) say(d.error === 'notfound' ? 'Místo ' + (d.dest || '') + ' jsem nenašel. Zkus to říct jinak, třeba jen název obce.'
+                                          : 'Trasu do cíle ' + (d.dest || '') + ' se nepodařilo naplánovat.');
+    return false;
+  }
   if (!d || !Array.isArray(d.coords) || d.coords.length < 2) return false;
   S.route = densify(d.coords.map(c => ({ lat:c[1], lon:c[0] })), 3);
   S.near = 0;
