@@ -12,7 +12,10 @@ $MAX_PHOTO = 2500000;              // bytes
 $MAX_PER_HOUR = 30;                // reports per IP
 
 if (!is_dir($DIR)) { @mkdir($DIR, 0755, true); }
-if (!file_exists("$DIR/.htaccess")) { @file_put_contents("$DIR/.htaccess", "Require all denied\nDeny from all\n"); }
+if (!file_exists("$DIR/.htaccess")) {
+  // works on Apache 2.4 (mod_authz_core) and 2.2 alike; mixing both directives can give a 500
+  @file_put_contents("$DIR/.htaccess", "<IfModule mod_authz_core.c>\n  Require all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\n  Order allow,deny\n  Deny from all\n</IfModule>\n");
+}
 header('Cache-Control: no-store');
 
 function out($code, $data) { http_response_code($code); header('Content-Type: application/json; charset=utf-8'); echo json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES); exit; }
@@ -53,7 +56,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   out(200, ['ok' => true, 'id' => $id]);
 }
 
-if (!keyOk($_GET['key'] ?? null)) out(403, ['error' => 'key']);
+// the key may come as ?key=… or as an X-Review-Key header (keeps it out of server access logs)
+if (!keyOk($_SERVER['HTTP_X_REVIEW_KEY'] ?? ($_GET['key'] ?? null))) out(403, ['error' => 'key']);
 
 if (isset($_GET['photo'])) {
   $id = $_GET['photo'];

@@ -172,7 +172,7 @@ function loadShared(speak) {
   updateProgress();
   S.stays = d.stays || [];
   if (speak) {
-    say(d.summary || ('Trasa do ' + S.destName + ' převzata z EuroVelo Nav.'));
+    say(d.summary || ('Trasa převzata z EuroVelo Nav, cíl ' + S.destName + '.'));
     if (d.ask && S.stays.length) {   // po dočtení otázky poslouchej odpověď
       S.awaitYes = true;
       const wait = Math.min(20000, 3000 + (d.summary || '').length * 60);
@@ -183,11 +183,11 @@ function loadShared(speak) {
 }
 // Odkazy na ubytování připravila EuroVelo Nav (včetně affiliate odkazů Bookingu); tady se jen pošlou.
 function sendStays() {
-  const body = 'Cesta do ' + S.destName + ' – ubytování po etapách:\n\n' +
+  const body = 'Cíl ' + S.destName + ' – ubytování po etapách:\n\n' +
     S.stays.map(s => `Noc ${s.night}: ${s.place}${s.stay ? ' (' + s.stay + ')' : ''}\n${s.url}`).join('\n\n') +
     '\n\nEuroVelo Nav by NEXIS Rail';
   say('Otevírám e-mail s odkazy, stačí ho odeslat.');
-  setTimeout(() => { location.href = 'mailto:?subject=' + encodeURIComponent('Ubytování na cestu do ' + S.destName) + '&body=' + encodeURIComponent(body); }, 1500);
+  setTimeout(() => { location.href = 'mailto:?subject=' + encodeURIComponent('Ubytování na cestu – cíl ' + S.destName) + '&body=' + encodeURIComponent(body); }, 1500);
 }
 function clearShared() { try { localStorage.removeItem(ROUTE_KEY); } catch(e) {} }
 window.addEventListener('storage', e => { if (e.key === ROUTE_KEY) loadShared(true); });

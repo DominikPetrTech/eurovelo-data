@@ -921,9 +921,9 @@ function sendToCamera(back, empty) {
     const pick = names.length <= 4 ? names : [0, 1, 2, 3].map((i) => names[Math.round(i * (names.length - 1) / 3)]);
     const dny = days === 1 ? "den" : days < 5 ? "dny" : "dní";
     const summary = nights.length
-      ? `Naplánoval jsem trasu do ${S.destName}, ${km} kilometrů. Pojedeš ${days} ${dny}, spát budeš ${nights.length}krát` +
+      ? `Naplánoval jsem trasu, cíl ${S.destName}, ${km} kilometrů. Pojedeš ${days} ${dny}, spát budeš ${nights.length}krát` +
         (pick.length ? `, třeba v místech ${pick.join(", ")}` : "") + `. Doporučuji si zarezervovat ubytování. Chceš, abych ti poslal odkazy na ubytování na e-mail?`
-      : `Vedu tě do ${S.destName}, ${km} kilometrů.`;
+      : `Vedu tě, cíl ${S.destName}, ${km} kilometrů.`;
     const data = { dest: S.destName, coords: p.coords, summary, ask: nights.length > 0, stays, planned: new Date().toISOString() };
     try { localStorage.setItem(CAM_KEY, JSON.stringify(data)); } catch { toast("Trasu se nepodařilo předat kameře.", 4000); return; }
   }

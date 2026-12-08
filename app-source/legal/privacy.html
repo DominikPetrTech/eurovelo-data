@@ -11,7 +11,7 @@
 <main>
 <div class="brand"><a href="../">← EuroVelo Nav</a> · by NEXIS Rail</div>
 <h1>Zásady ochrany soukromí</h1>
-<p class="meta">Platné od 18. 11. 2026 · <a href="#en">English version below</a></p>
+<p class="meta">Platné od 8. 12. 2026 · <a href="#en">English version below</a></p>
 
 <div class="card">
 <p><b>Ve zkratce:</b> aplikace nemá účty, nepoužívá analytiku ani reklamní cookies a nic o vás neukládá na našem serveru. Vaše poloha zůstává v telefonu. Ven odchází jen to, co je nutné pro mapu, hledání a výpočet trasy, a to k poskytovatelům uvedeným níže.</p>
@@ -32,12 +32,17 @@
 <h3>Odkazy na Booking.com</h3>
 <p>U míst přespání jsou odkazy na Booking.com. Jsme jeho affiliate partner (přes síť CJ), takže za rezervaci přes odkaz můžeme dostat provizi; cenu to pro vás nemění. Dokud na odkaz neklepnete, nic se nikam neposílá. Po klepnutí jste na webu Booking.com a CJ, které mohou nastavit vlastní cookies k přiřazení rezervace; řídí se jejich zásadami (<a href="https://www.booking.com/content/privacy.html">Booking.com</a>, <a href="https://www.cj.com/legal/privacy">CJ</a>).</p>
 <h3>Co se ukládá ve vašem zařízení</h3>
-<p>Do úložiště prohlížeče (localStorage a Cache Storage) se ukládá: zvolený jazyk, režim (na kole / pěšky) a denní tempo, hlas zapnut/vypnut, naposledy použitá trasa, skrytí nabídky instalace, a pokud si je stáhnete, mapa a uložený výlet pro použití bez signálu. Tato data neopouštějí váš telefon a smažete je vymazáním dat webu v prohlížeči nebo odinstalováním aplikace. Nejde o sledovací cookies, proto aplikace nezobrazuje cookie lištu.</p>
+<p>Do úložiště prohlížeče (localStorage a Cache Storage) se ukládá: zvolený jazyk, režim (na kole / pěšky) a denní tempo, hlas zapnut/vypnut, naposledy použitá trasa, trasa předaná kameře, náhodný identifikátor zařízení pro hlášení uzavírek, skrytí nabídky instalace, a pokud si je stáhnete, mapa a uložený výlet pro použití bez signálu. Tato data neopouštějí váš telefon a smažete je vymazáním dat webu v prohlížeči nebo odinstalováním aplikace. Nejde o sledovací cookies, proto aplikace nezobrazuje cookie lištu.</p>
+<h3>Kamera na kole a hlášení uzavírek</h3>
+<p>Režim Kamera (kamera.html) používá zadní kameru telefonu, polohu a kompas. Obraz z kamery se zpracovává jen v telefonu a nikam se neposílá, kromě případu, kdy sami nahlásíte uzavírku. Během jízdy se zhruba každých 80 m pošle poloha službě Overpass (OpenStreetMap), aby kamera věděla, po jaké cestě jedete.</p>
+<p><b>Hlasové povely</b> rozpoznává prohlížeč. Chrome a Android k tomu posílají zvuk ze mikrofonu společnosti Google, Safari na iPhonu společnosti Apple, podle jejich zásad. Mikrofon se zapne jen po klepnutí na tlačítko mikrofonu, nebo krátce po otázce kamery (např. zda poslat odkazy na ubytování).</p>
+<p><b>Hlášení uzavírky</b> (povel „je tu uzavírka“ nebo tlačítko 🚧) odešle na náš server snímek z kamery, polohu, směr a rychlost jízdy, cestu z OpenStreetMap a cesty v okolí, větu, kterou jste řekli, cíl trasy a náhodný identifikátor zařízení (uložený ve vašem telefonu, neobsahuje nic o vás). Slouží jen k ověření uzavírky. Hlášení kontrolujeme s pomocí AI asistenta Claude (Anthropic); do aplikace se dostane jen ověřená uzavírka, a to bez fotky. Fotky nikdy nezveřejňujeme a server je po 90 dnech maže. Pokud na snímku omylem jste vy nebo vaše auto, napište nám a fotku smažeme hned.</p>
+<p><b>E-mail s ubytováním</b>: kamera otevře e-mail ve vaší poštovní aplikaci, odešlete ho sami; nic se neposílá přes náš server.</p>
 <h3>Serverové logy</h3>
 <p>Hostitel webu (Forpsi, INTERNET CZ, a.s.) běžně zaznamenává technické údaje o přístupech (IP adresa, čas, požadovaný soubor) pro provoz a bezpečnost serveru. Tyto logy aktivně nevyhodnocujeme.</p>
 
 <h2>3. Právní základ</h2>
-<p>Údaje zpracováváme, abychom vám poskytli službu, o kterou žádáte (čl. 6 odst. 1 písm. b) GDPR – navigace, hledání, plánování), a z oprávněného zájmu na bezpečném provozu webu (čl. 6 odst. 1 písm. f) GDPR – serverové logy). Přístup k poloze je navíc podmíněn vaším svolením v prohlížeči.</p>
+<p>Údaje zpracováváme, abychom vám poskytli službu, o kterou žádáte (čl. 6 odst. 1 písm. b) GDPR – navigace, hledání, plánování), a z oprávněného zájmu na bezpečném provozu webu a na aktuálních informacích o uzavírkách (čl. 6 odst. 1 písm. f) GDPR – serverové logy, hlášení uzavírek). Přístup k poloze je navíc podmíněn vaším svolením v prohlížeči.</p>
 
 <h2>4. Komu se data předávají</h2>
 <div class="wrap"><table>
@@ -48,12 +53,15 @@
 <tr><td>Mapové dlaždice</td><td>OpenFreeMap (openfreemap.org)</td><td>IP adresa, požadované dlaždice</td></tr>
 <tr><td>Data tras a uzavírek</td><td>GitHub, Inc., USA (GitHub Pages)</td><td>IP adresa</td></tr>
 <tr><td>Hosting webu</td><td>INTERNET CZ, a.s. (Forpsi), Česko</td><td>serverové logy</td></tr>
+<tr><td>Hlášení uzavírek (jen když nahlásíte)</td><td>INTERNET CZ, a.s. (Forpsi), Česko – uložení; Anthropic PBC, USA – kontrola AI asistentem</td><td>snímek, poloha, směr, cesta z OSM, řečená věta, identifikátor zařízení</td></tr>
+<tr><td>Rozpoznávání řeči (jen při hlasových povelech)</td><td>Google LLC, USA (Chrome, Android); Apple Inc., USA (Safari)</td><td>zvuk z mikrofonu</td></tr>
+<tr><td>Typ cesty při jízdě s kamerou (Overpass)</td><td>FOSSGIS e.V., Německo</td><td>poloha zhruba každých 80 m</td></tr>
 <tr><td>Booking.com / CJ (jen po klepnutí)</td><td>Booking.com B.V., Nizozemsko; Commission Junction LLC, USA</td><td>údaje podle jejich zásad</td></tr>
 </table></div>
-<p>Předání do USA (GitHub, CJ) probíhá v rámci EU–US Data Privacy Framework nebo standardních smluvních doložek těchto společností. Údaje neprodáváme a nepoužíváme k profilování ani reklamě.</p>
+<p>Předání do USA (GitHub, CJ, Anthropic, Google, Apple) probíhá v rámci EU–US Data Privacy Framework nebo standardních smluvních doložek těchto společností. Údaje neprodáváme a nepoužíváme k profilování ani reklamě.</p>
 
 <h2>5. Jak dlouho</h2>
-<p>Sami žádné osobní údaje neuchováváme. Data v zařízení zůstávají, dokud je nesmažete. U poskytovatelů výše platí jejich lhůty (typicky dny až týdny u technických logů).</p>
+<p>Hlášení uzavírek uchováváme, dokud je potřeba k ověření a evidenci uzavírky; fotky nejvýše 90 dní. Jiné osobní údaje sami neuchováváme. Data v zařízení zůstávají, dokud je nesmažete. U poskytovatelů výše platí jejich lhůty (typicky dny až týdny u technických logů).</p>
 
 <h2>6. Vaše práva</h2>
 <p>Máte právo na přístup, opravu, výmaz, omezení zpracování, přenositelnost a právo vznést námitku. Napište na <a href="mailto:d.petr@nexisrail.cz">d.petr@nexisrail.cz</a>. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
@@ -63,12 +71,13 @@
 
 <hr id="en">
 <h1>Privacy policy</h1>
-<p class="meta">Effective 18 November 2026</p>
+<p class="meta">Effective 8 December 2026</p>
 <div class="card"><p><b>In short:</b> no accounts, no analytics, no advertising cookies, nothing about you stored on our server. Your location stays on your phone; only what is needed for the map, search and routing is sent to the providers listed above.</p></div>
 <p><b>Controller:</b> Dominik Petr, Jeseník, Czech Republic (NEXIS Rail), <a href="mailto:d.petr@nexisrail.cz">d.petr@nexisrail.cz</a>.</p>
 <p><b>Location</b> is processed in your browser; when a route is calculated, the start and destination coordinates (and re-routing points while navigating) are sent to the Valhalla routing service. <b>Search</b> text and the approximate map centre go to Photon. For <b>multi-day trips</b>, the area around night stops is queried on Overpass (OpenStreetMap) for towns and places to stay. <b>Map tiles</b> come from OpenFreeMap and <b>route and closure data</b> from GitHub Pages, which see your IP address like any web server. <b>Booking.com links</b> are affiliate links (via CJ); we may earn a commission at no extra cost to you. Nothing is sent until you tap one; after that Booking.com and CJ may set their own cookies under their policies.</p>
-<p><b>On your device</b> the app stores your language, travel mode (bike / on foot) and daily pace, voice setting, last route, a dismissed install prompt and, if you download them, offline map tiles and a saved trip. These never leave your phone; clear site data or uninstall the app to remove them. No tracking cookies are used, so there is no cookie banner. The web host (Forpsi, INTERNET CZ, a.s.) keeps routine server logs.</p>
-<p><b>Legal basis:</b> providing the service you request (Art. 6(1)(b) GDPR) and legitimate interest in running the site securely (Art. 6(1)(f)). Transfers to the USA (GitHub, CJ) rely on the EU–US Data Privacy Framework or standard contractual clauses. We do not sell data or use it for profiling or ads.</p>
+<p><b>Bike camera.</b> The camera image is processed on your phone only and is never uploaded, except when you report a closure. While riding, your position is sent to Overpass (OpenStreetMap) about every 80 m to tell which path you are on. Voice commands are recognised by your browser: Chrome/Android send the audio to Google, Safari to Apple. A <b>closure report</b> sends a camera snapshot, position, heading and speed, the OSM path and nearby paths, what you said, the destination and a random device ID to our server (Forpsi) for review; we review reports with the help of the AI assistant Claude (Anthropic). Only a verified closure, without the photo, goes into the app. Photos are never published and are deleted after 90 days; ask us and we delete one at once. The accommodation e-mail is opened in your own mail app and sent by you.</p>
+<p><b>On your device</b> the app stores your language, travel mode (bike / on foot) and daily pace, voice setting, last route, a dismissed install prompt, the route handed to the camera, a random device ID for closure reports and, if you download them, offline map tiles and a saved trip. These never leave your phone; clear site data or uninstall the app to remove them. No tracking cookies are used, so there is no cookie banner. The web host (Forpsi, INTERNET CZ, a.s.) keeps routine server logs.</p>
+<p><b>Legal basis:</b> providing the service you request (Art. 6(1)(b) GDPR) and legitimate interest in running the site securely and in up-to-date closure information (Art. 6(1)(f)). Transfers to the USA (GitHub, CJ, Anthropic, Google, Apple) rely on the EU–US Data Privacy Framework or standard contractual clauses. We do not sell data or use it for profiling or ads.</p>
 <p><b>Your rights:</b> access, rectification, erasure, restriction, portability and objection – write to <a href="mailto:d.petr@nexisrail.cz">d.petr@nexisrail.cz</a>. You may complain to the Czech Office for Personal Data Protection (<a href="https://uoou.gov.cz">uoou.gov.cz</a>) or your local authority.</p>
 <p class="meta"><a href="terms.html">Podmínky užití / Terms of use</a> · <a href="licenses.html">Licence a zdroje dat / Data sources</a></p>
 </main>
