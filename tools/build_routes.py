@@ -10,7 +10,8 @@ A routes.yml entry:
       long: EuroVelo 8              # used in spoken instructions
       osm: 'relation[route=bicycle][network=icn][ref="EV8"]'   # Overpass selector of the top relation(s)
       status: build                 # build = (re)build now; live = built, leave alone; planned = later
-Bundles that came from official GPX files (source: gpx) are never rebuilt here.
+Entries with source: gpx are built from the official EuroVelo.com GPX instead (tools/gpx_routes.py),
+only when the weekly review sets them to status: build after tools/gpx_routes.py --check reported a change.
 """
 import heapq
 import json
@@ -108,7 +109,7 @@ def components(adj):
     return comp, cid
 
 
-def link_pieces(adj, gaps):
+def link_pieces(adj, gaps, max_m=None):
     """Pieces of the relation that don't touch get joined by 'gap' edges between their loose ends."""
     comp, n = components(adj)
     log(f"graph: {len(adj)} nodes in {n} pieces")
@@ -118,7 +119,7 @@ def link_pieces(adj, gaps):
     pts = np.array([[u[0] * math.cos(math.radians(u[1])) * 111.32, u[1] * 110.54] for u in ends])  # km
     tree = cKDTree(pts)
     k = min(16, len(ends))
-    dists, idxs = tree.query(pts, k=k, distance_upper_bound=GAP_LINK_M / 1000)
+    dists, idxs = tree.query(pts, k=k, distance_upper_bound=(max_m or GAP_LINK_M) / 1000)
     best = {}
     for i in range(len(ends)):
         for dd, j in zip(np.atleast_1d(dists[i]), np.atleast_1d(idxs[i])):
@@ -247,9 +248,16 @@ def build(entry):
     log(f"  {len(rels)} relations, {len(ways)} ways")
     if not ways:
         raise RuntimeError("relation has no ways")
+    return build_from(entry, rels, ways, entry.get("start"), entry.get("end"),
+                      f"Route from OpenStreetMap relations (© OpenStreetMap contributors, ODbL), downloaded {time.strftime('%Y-%m-%d')}.",
+                      {"source": "osm", "osm": entry["osm"]})
+
+
+def build_from(entry, rels, ways, start, end, attribution, extra, gap_m=None):
+    """Bundle from pieces of track: ways = {id: {"geom": [(lon, lat)…], "rels": {stage id}}}, rels = {stage id: tags}."""
     adj, edge_rel = build_graph(ways)
     gap_edges = set()
-    link_pieces(adj, gap_edges)
+    link_pieces(adj, gap_edges, gap_m)
     # the biggest connected piece after linking
     comp, n = components(adj)
     if n > 1:
@@ -259,13 +267,13 @@ def build(entry):
         big = max(sizes, key=sizes.get)
         adj = {u: {v: w for v, w in nb.items() if comp[v] == big} for u, nb in adj.items() if comp[u] == big}
     log(f"graph: {len(adj)} nodes, {len(gap_edges) // 2} gap links")
-    path = main_path(adj, entry.get("start"), entry.get("end"))
+    path = main_path(adj, start, end)
     log(f"main path: {len(path)} nodes")
     # gaps along the path and the sub-relation (stage) of each step
     gaps_out, stages = [], []
     run = 0.0
     for a, b in zip(path, path[1:]):
-        if (a, b) in gap_edges:
+        if (a, b) in gap_edges and hav(a, b) >= 50:  # pieces that nearly touch are not a gap
             gaps_out.append({"a": [round(a[0], 5), round(a[1], 5)], "b": [round(b[0], 5), round(b[1], 5)], "m": round(hav(a, b))})
         else:
             rid = edge_rel.get((a, b))
@@ -297,10 +305,10 @@ def build(entry):
     bundle = {
         "format": 2, "id": entry["id"], "name": entry["name"], "generated": time.strftime("%Y-%m-%d"),
         "length_m": round(length, 1),
-        "attribution": f"Route from OpenStreetMap relations (© OpenStreetMap contributors, ODbL), downloaded {time.strftime('%Y-%m-%d')}.",
+        "attribution": attribution,
         "bbox": [round(min(xs), 4), round(min(ys), 4), round(max(xs), 4), round(max(ys), 4)],
         "line": encode(line), "turns": turns, "stages": st_out, "gaps": gaps_out, "closures": [],
-        "source": "osm", "osm": entry["osm"],
+        **extra,
     }
     ele = elevation(line, length)
     if ele:
@@ -374,7 +382,7 @@ def junctions(lines, step=60, near_m=30, every=30000):
     return out
 
 
-def write_routes_json(cfg):
+def write_routes_json(cfg, fresh=()):
     path = ROOT / "data" / "routes.json"
     old = {r["id"]: r for r in json.loads(path.read_text())["routes"]} if path.exists() else {}
     routes, lines = [], {}
@@ -387,6 +395,8 @@ def write_routes_json(cfg):
         b = json.loads(f.read_text())
         e = next((x for x in cfg if x["id"] == rid), {})
         o = old.get(rid, {})
+        if rid in fresh:  # rebuilt line: look up its towns and countries again
+            o = {k: v for k, v in o.items() if k not in ("places", "countries")}
         line = decode(b["line"])
         from shapely.geometry import LineString
         outline = [list(p) for p in LineString(line).simplify(0.01).coords]
@@ -413,26 +423,30 @@ def write_routes_json(cfg):
 
 def main():
     cfg = yaml.safe_load((ROOT / "routes.yml").read_text())["routes"]
-    changed = False
+    changed, fresh = False, set()
     for e in cfg:
-        if e.get("status") != "build" or e.get("source") == "gpx":
+        if e.get("status") != "build":
             continue
-        print(f"building {e['id']} from {e['osm']}")
+        print(f"building {e['id']} from {'the official EuroVelo GPX' if e.get('source') == 'gpx' else e['osm']}")
         try:
-            b = build(e)
+            if e.get("source") == "gpx":  # official track from EuroVelo.com (tools/gpx_routes.py)
+                from gpx_routes import build_gpx
+                b = build_gpx(e)
+            else:
+                b = build(e)
         except Exception as ex:  # noqa: BLE001
             log(f"  FAILED: {ex}")
             e["status"] = "failed"; e["error"] = str(ex)[:300]
             changed = True
             continue
         (ROOT / "data" / f"{e['id']}.json").write_text(json.dumps(b, ensure_ascii=False, separators=(",", ":")))
-        e["status"] = "live"
+        e["status"] = "live"; e.pop("error", None); fresh.add(e["id"])
         e["built"] = {"date": time.strftime("%Y-%m-%d"), "km": round(b["length_m"] / 1000), "gaps": len(b["gaps"]),
                       "gap_km": round(sum(g["m"] for g in b["gaps"]) / 1000, 1), "turns": len(b["turns"]), "stages": len(b["stages"])}
         print(f"  {e['built']}")
         changed = True
     if changed or "--routes-json" in sys.argv:
-        write_routes_json(cfg)
+        write_routes_json(cfg, fresh)
         doc = yaml.safe_load((ROOT / "routes.yml").read_text())
         doc["routes"] = cfg
         (ROOT / "routes.yml").write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=200))

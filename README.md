@@ -39,3 +39,14 @@ active closures, both directions, starts 100–1000 m off the route, every third
 closure. Findings on `ev` spans are low (route data); on planner spans high. The weekly Claude task reads it and fixes what it can.
 
 `app-source/` is the app's source (what is uploaded to nexisrail.cz/eurovelo) kept here as a backup and for the checks.
+
+## Official EuroVelo GPX updates
+
+`tools/gpx_routes.py --check` (every Action run) downloads the official GPX of each `source: gpx` route from
+EuroVelo.com (`/route/get-gpx/<gpx_id>`, ODbL) and compares its tracks with last week's: added, removed or redrawn
+tracks are listed in `closures/gpx-check.md` and stay "pending" in `closures/gpx-status.json` until the route is
+rebuilt. The same report compares the app line with the official tracks (for information: variants and our own gap
+patches show up there). Nothing in the app changes by itself: setting `status: build` on a `source: gpx` entry makes
+`tools/build_routes.py` rebuild it from the official GPX (tracks joined across ferries up to 300 km, same start as
+the old bundle). A rebuild drops hand-made gap patches (e.g. EV9 Trieste, Mikulovice), so the weekly review asks
+Dominik first.

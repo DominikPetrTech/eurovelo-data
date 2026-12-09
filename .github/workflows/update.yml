@@ -34,6 +34,11 @@ jobs:
         timeout-minutes: 120
         env: { PYTHONUNBUFFERED: "1" }
         run: python tools/build_routes.py
+      - name: Watch the official EuroVelo GPX for changes (report only; rebuilds need status build in routes.yml)
+        continue-on-error: true
+        timeout-minutes: 20
+        env: { PYTHONUNBUFFERED: "1" }
+        run: python tools/gpx_routes.py --check
       - name: Update closures
         timeout-minutes: 150
         env:
