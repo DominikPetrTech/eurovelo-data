@@ -77,7 +77,8 @@ routes:
   status: live
   source: gpx
   gpx_id: 34
-  note: 'OSM relation 2766981 covers only Norway + Finland (build 2026-11-30 failed); built from the official EuroVelo GPX instead (test 2026-12-09: 6848 km of 6950, Helsinki–Tallinn ferry as a gap). Live since 2026-12-14: 6848 km (official 6,950 km). The official GPX itself has a 40.2 km gap at 20.8891,50.0145 (Poland, Tarnów area) – not checked on a map yet.'
+  note: 'OSM relation 2766981 covers only Norway + Finland (build 2026-11-30 failed); built from the official EuroVelo GPX instead (test 2026-12-09: 6848 km of 6950, Helsinki–Tallinn ferry as a gap). Live
+    since 2026-12-14: 6848 km (official 6,950 km). The official GPX itself has a 40.2 km gap at 20.8891,50.0145 (Poland, Tarnów area) – not checked on a map yet.'
   built:
     date: '2026-12-14'
     km: 6848
@@ -105,7 +106,14 @@ routes:
   num: 10
   name: EuroVelo 10 · Baltic Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV10"]
-  status: build
+  status: live
+  built:
+    date: '2026-12-14'
+    km: 3772
+    gaps: 12
+    gap_km: 2.2
+    turns: 4593
+    stages: 24
 - id: ev17
   kind: ev
   num: 17
