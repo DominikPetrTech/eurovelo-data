@@ -253,22 +253,59 @@ def build(entry):
                       {"source": "osm", "osm": entry["osm"]})
 
 
-def build_from(entry, rels, ways, start, end, attribution, extra, gap_m=None):
-    """Bundle from pieces of track: ways = {id: {"geom": [(lon, lat)…], "rels": {stage id}}}, rels = {stage id: tags}."""
-    adj, edge_rel = build_graph(ways)
-    gap_edges = set()
-    link_pieces(adj, gap_edges, gap_m)
-    # the biggest connected piece after linking
-    comp, n = components(adj)
-    if n > 1:
-        sizes = {}
-        for u, c in comp.items():
-            sizes[c] = sizes.get(c, 0) + 1
-        big = max(sizes, key=sizes.get)
-        adj = {u: {v: w for v, w in nb.items() if comp[v] == big} for u, nb in adj.items() if comp[u] == big}
-    log(f"graph: {len(adj)} nodes, {len(gap_edges) // 2} gap links")
-    path = main_path(adj, start, end)
-    log(f"main path: {len(path)} nodes")
+def ordered_path(ordered):
+    """Path that follows the given tracks in order (a loop route such as EV10, where the shortest path between two
+    ends would cut across the sea); a jump between one track's end and the next track's start is a gap."""
+    path, edge_rel, gap_edges = [], {}, set()
+    ordered = [(rid, [tuple(p) for p in pts]) for rid, pts in ordered if pts]
+    # Some tracks are drawn against the route direction (EV10 Køge – Rødvig – Stege): pick each track's direction so
+    # that the jumps between consecutive tracks are as short as possible in total (2-state dynamic programming).
+    ends = [((pts[0], pts[-1]), (pts[-1], pts[0])) for _, pts in ordered]  # (start, end) forward / reversed
+    cost, back = [0.0, 0.0], []
+    for i in range(1, len(ends)):
+        c, b = [], []
+        for o in (0, 1):
+            opts = [cost[p] + hav(ends[i - 1][p][1], ends[i][o][0]) for p in (0, 1)]
+            p = 0 if opts[0] <= opts[1] else 1
+            c.append(opts[p]); b.append(p)
+        cost = c; back.append(b)
+    o = 0 if cost[0] <= cost[1] else 1
+    orient = [o]
+    for b in reversed(back):
+        o = b[o]; orient.append(o)
+    orient.reverse()
+    for (rid, pts), o in zip(ordered, orient):
+        if o:
+            pts = pts[::-1]
+        if path and path[-1] != pts[0]:
+            gap_edges.add((path[-1], pts[0]))
+        for a, b in zip(pts, pts[1:]):
+            edge_rel.setdefault((a, b), rid)
+        path += pts if not path or path[-1] != pts[0] else pts[1:]
+    return path, edge_rel, gap_edges
+
+
+def build_from(entry, rels, ways, start, end, attribution, extra, gap_m=None, ordered=None):
+    """Bundle from pieces of track: ways = {id: {"geom": [(lon, lat)…], "rels": {stage id}}}, rels = {stage id: tags}.
+    ordered = [(stage id, [(lon, lat)…]), …]: follow these tracks in this order instead of the shortest path."""
+    if ordered:
+        path, edge_rel, gap_edges = ordered_path(ordered)
+        log(f"ordered path: {len(ordered)} tracks, {len(path)} nodes")
+    else:
+        adj, edge_rel = build_graph(ways)
+        gap_edges = set()
+        link_pieces(adj, gap_edges, gap_m)
+        # the biggest connected piece after linking
+        comp, n = components(adj)
+        if n > 1:
+            sizes = {}
+            for u, c in comp.items():
+                sizes[c] = sizes.get(c, 0) + 1
+            big = max(sizes, key=sizes.get)
+            adj = {u: {v: w for v, w in nb.items() if comp[v] == big} for u, nb in adj.items() if comp[u] == big}
+        log(f"graph: {len(adj)} nodes, {len(gap_edges) // 2} gap links")
+        path = main_path(adj, start, end)
+        log(f"main path: {len(path)} nodes")
     # gaps along the path and the sub-relation (stage) of each step
     gaps_out, stages = [], []
     run = 0.0

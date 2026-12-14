@@ -105,17 +105,11 @@ routes:
   kind: ev
   num: 10
   name: EuroVelo 10 · Baltic Sea Cycle Route
-  osm: relation[route=bicycle][network=icn][ref="EV10"]
-  status: failed
-  error: 'Built 2026-12-14 from OSM: only 3772 km (RU–FI–SE, Virojoki – Torsås) of the official 8,800 km (en.eurovelo.com/ev10) – the OSM relation lacks Estonia, Latvia, Lithuania, Poland, Germany and Denmark.
-    Bundle removed from the app; candidate for source: gpx like EV11.'
-  built:
-    date: '2026-12-14'
-    km: 3772
-    gaps: 12
-    gap_km: 2.2
-    turns: 4593
-    stages: 24
+  status: build
+  source: gpx
+  gpx_id: 33
+  gpx_order: true
+  note: 'OSM relation covers only RU/FI/SE (build 2026-12-14: 3772 of 8,800 km, failed). Built from the official EuroVelo GPX instead; the route is a loop (Stockholm – Finland – St Petersburg – Baltics – Kaliningrad – Poland – Germany – Denmark – southern Sweden – Stockholm), so gpx_order follows the GPX tracks in file order instead of the shortest path between two ends.'
 - id: ev17
   kind: ev
   num: 17

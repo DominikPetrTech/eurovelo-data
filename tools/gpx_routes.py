@@ -251,7 +251,9 @@ def build_gpx(entry):
     b = build_from(entry, rels, ways, start, end,
                    f"Contains information from EuroVelo GPX tracks downloaded from www.eurovelo.com on {day}, "
                    f"which is made available here under the Open Database License (ODbL).",
-                   {"source": "gpx", "gpx": url}, gap_m=GPX_GAP_M)
+                   {"source": "gpx", "gpx": url}, gap_m=GPX_GAP_M,
+                   # gpx_order: true (routes.yml) = follow the GPX tracks in file order (loop routes such as EV10)
+                   ordered=[(i, ways[i]["geom"]) for i in range(len(tracks))] if entry.get("gpx_order") else None)
     st = json.loads((ROOT / "closures" / "gpx-status.json").read_text()) if (ROOT / "closures" / "gpx-status.json").exists() else {}
     if entry["id"] in st:
         st[entry["id"]].update({"sha": fingerprint(tracks), "rebuilt": day, "rebuild_suggested": False, "changed_since_last_check": False,
