@@ -74,10 +74,17 @@ routes:
   kind: ev
   num: 11
   name: EuroVelo 11 · East Europe Route
-  status: build
+  status: live
   source: gpx
   gpx_id: 34
   note: 'OSM relation 2766981 covers only Norway + Finland (build 2026-11-30 failed); built from the official EuroVelo GPX instead (test 2026-12-09: 6848 km of 6950, Helsinki–Tallinn ferry as a gap).'
+  built:
+    date: '2026-12-14'
+    km: 6848
+    gaps: 17
+    gap_km: 134.1
+    turns: 5137
+    stages: 131
 - id: ev5
   kind: ev
   num: 5
@@ -98,7 +105,8 @@ routes:
   num: 10
   name: EuroVelo 10 · Baltic Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV10"]
-  status: build
+  status: failed
+  error: 'overpass failed: https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)'
 - id: ev17
   kind: ev
   num: 17

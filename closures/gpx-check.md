@@ -1,4 +1,4 @@
-# Official EuroVelo GPX vs the app — 2026-12-09
+# Official EuroVelo GPX vs the app — 2026-12-14
 
 Each week the official GPX of every source: gpx route is downloaded and its tracks compared with the previous week. A rebuild is suggested when tracks were added, removed or redrawn (pending until the route is rebuilt). The comparison with the app line (more than 200 m apart, sampled every 250 m; ferries don't count) is for information.
 
@@ -72,4 +72,15 @@ Each week the official GPX of every source: gpx route is downloaded and its trac
   - official, not in the app: 51.0 km from 58.59168,22.71736 to 58.46242,22.23724
   - app line, not official: 2.2 km from 55.28621,20.97583 to 55.3,21.00184
   - app line, not official: 0.8 km from 59.37239,28.21472 to 59.37493,28.20245
+
+## ev11: no change in the official GPX
+- official 6914 km in 135 tracks (variants included), app 6848 km (built 2026-12-14); file unchanged since 2026-12-14 (watched since 2026-12-14)
+- for information (variants make the first number big): official track not in the app 166.2 km; app line away from every official track 0.5 km
+  - official, not in the app: 63.0 km from 50.04783,20.21325 to 50.01213,20.88195
+  - official, not in the app: 45.6 km from 50.33727,20.66051 to 50.19139,20.29709
+  - official, not in the app: 31.3 km from 50.19139,20.29709 to 50.05379,20.04565
+  - official, not in the app: 16.4 km from 50.0535,20.04567 to 50.04783,20.21325
+  - official, not in the app: 5.5 km from 66.44646,25.56541 to 66.44632,25.56511
+  - official, not in the app: 2.6 km from 64.17198,27.54822 to 64.17241,27.54998
+  - app line, not official: 0.5 km from 46.16976,20.14785 to 46.1677,20.14208
 

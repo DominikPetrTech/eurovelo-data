@@ -2,7 +2,7 @@
  "ev2": {
   "url": "https://en.eurovelo.com/route/get-gpx/25",
   "sha": "3767dbb6a00cdda3",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -1342,7 +1342,7 @@
  "ev4": {
   "url": "https://en.eurovelo.com/route/get-gpx/27",
   "sha": "8aab7f366e9991d9",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -3435,7 +3435,7 @@
  "ev6": {
   "url": "https://en.eurovelo.com/route/get-gpx/29",
   "sha": "c5161d4c6afab28e",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -6291,7 +6291,7 @@
  "ev7": {
   "url": "https://en.eurovelo.com/route/get-gpx/30",
   "sha": "9a58029ae2bb01ca",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -8700,7 +8700,7 @@
  "ev9": {
   "url": "https://en.eurovelo.com/route/get-gpx/32",
   "sha": "eaf5fa72e1c21537",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -9698,7 +9698,7 @@
  "ev13": {
   "url": "https://en.eurovelo.com/route/get-gpx/1",
   "sha": "895a15c7eea63bff",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "sha_since": "2026-12-09",
   "baseline": "2026-12-09",
   "changed_since_last_check": false,
@@ -13166,6 +13166,2152 @@
      "b": [
       28.03027,
       41.98353
+     ]
+    }
+   ]
+  }
+ },
+ "ev11": {
+  "url": "https://en.eurovelo.com/route/get-gpx/34",
+  "sha": "6650c39bcb218fd8",
+  "checked": "2026-12-14",
+  "sha_since": "2026-12-14",
+  "baseline": "2026-12-14",
+  "changed_since_last_check": false,
+  "pending_changes": [],
+  "rebuild_suggested": false,
+  "tracks": 135,
+  "app_km": 6848,
+  "gpx_km": 6914,
+  "app_generated": "2026-12-14",
+  "official_not_in_app_km": 166.2,
+  "app_not_official_km": 0.5,
+  "official_not_in_app": [
+   [
+    63.0,
+    [
+     20.21325,
+     50.04783
+    ],
+    [
+     20.88195,
+     50.01213
+    ]
+   ],
+   [
+    45.6,
+    [
+     20.66051,
+     50.33727
+    ],
+    [
+     20.29709,
+     50.19139
+    ]
+   ],
+   [
+    31.3,
+    [
+     20.29709,
+     50.19139
+    ],
+    [
+     20.04565,
+     50.05379
+    ]
+   ],
+   [
+    16.4,
+    [
+     20.04567,
+     50.0535
+    ],
+    [
+     20.21325,
+     50.04783
+    ]
+   ],
+   [
+    5.5,
+    [
+     25.56541,
+     66.44646
+    ],
+    [
+     25.56511,
+     66.44632
+    ]
+   ],
+   [
+    2.6,
+    [
+     27.54822,
+     64.17198
+    ],
+    [
+     27.54998,
+     64.17241
+    ]
+   ],
+   [
+    0.9,
+    [
+     25.70328,
+     61.7967
+    ],
+    [
+     25.69343,
+     61.8027
+    ]
+   ],
+   [
+    0.9,
+    [
+     25.69343,
+     61.8027
+    ],
+    [
+     25.70328,
+     61.7967
+    ]
+   ]
+  ],
+  "app_not_official": [
+   [
+    0.5,
+    [
+     20.14785,
+     46.16976
+    ],
+    [
+     20.14208,
+     46.1677
+    ]
+   ]
+  ],
+  "track_index": {
+   "001: Nordkapp – Honningsvåg (Developed + Not Signed)": [
+    {
+     "key": "ac4e52630469",
+     "km": 31.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.78332,
+      71.16942
+     ],
+     "b": [
+      25.96589,
+      71.00178
+     ]
+    }
+   ],
+   "002: Honningsvåg – Repvåg (Developed + Not Signed)": [
+    {
+     "key": "860e7f4d0e81",
+     "km": 51.5,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.96589,
+      71.00178
+     ],
+     "b": [
+      25.61358,
+      70.73919
+     ]
+    }
+   ],
+   "003: Repvåg – Olderfjord (Developed + Not Signed)": [
+    {
+     "key": "f36c4f1adca0",
+     "km": 44.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.61371,
+      70.73915
+     ],
+     "b": [
+      25.07136,
+      70.47384
+     ]
+    }
+   ],
+   "004: Olderfjord – Lakselv (Developed + Signed)": [
+    {
+     "key": "bf5e084c627c",
+     "km": 63.1,
+     "desc": "Developed + Signed",
+     "a": [
+      25.07145,
+      70.47375
+     ],
+     "b": [
+      24.96602,
+      70.05121
+     ]
+    }
+   ],
+   "005: Lakselv – Karasjok (Developed + Signed)": [
+    {
+     "key": "ad9205d83d7b",
+     "km": 74.1,
+     "desc": "Developed + Signed",
+     "a": [
+      24.96602,
+      70.05121
+     ],
+     "b": [
+      25.51073,
+      69.47167
+     ]
+    }
+   ],
+   "006: Karasjok – Karigasniemi (Developed + Signed)": [
+    {
+     "key": "e5720f9656dc",
+     "km": 17.9,
+     "desc": "Developed + Signed",
+     "a": [
+      25.51073,
+      69.47167
+     ],
+     "b": [
+      25.84358,
+      69.39833
+     ]
+    }
+   ],
+   "007: Karigasniemi – Inari (Undeveloped / Unknown)": [
+    {
+     "key": "6a7c26949784",
+     "km": 98.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.84203,
+      69.39825
+     ],
+     "b": [
+      27.01236,
+      68.91043
+     ]
+    }
+   ],
+   "008: Inari – Ivalo (Partially Developed + Not Signed)": [
+    {
+     "key": "b51b313932a0",
+     "km": 39.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      27.01256,
+      68.9102
+     ],
+     "b": [
+      27.53904,
+      68.65943
+     ]
+    }
+   ],
+   "009: Ivalo – Saariselkä (Partially Developed + Not Signed)": [
+    {
+     "key": "0ecd45c4682d",
+     "km": 30.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      27.53904,
+      68.65943
+     ],
+     "b": [
+      27.40878,
+      68.42329
+     ]
+    }
+   ],
+   "010: Saariselkä – Vuotso (Partially Developed + Not Signed)": [
+    {
+     "key": "6f0fce4d283d",
+     "km": 41.2,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      27.40878,
+      68.42329
+     ],
+     "b": [
+      27.12504,
+      68.10423
+     ]
+    }
+   ],
+   "011: Vuotso – Peurasuvanto (Partially Developed + Not Signed)": [
+    {
+     "key": "eade37cf8ff7",
+     "km": 36.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      27.12504,
+      68.10423
+     ],
+     "b": [
+      26.72137,
+      67.84056
+     ]
+    }
+   ],
+   "012: Peurasuvanto – Sodankyla (Partially Developed + Not Signed)": [
+    {
+     "key": "948c03269f2d",
+     "km": 52.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.72137,
+      67.84056
+     ],
+     "b": [
+      26.59984,
+      67.41578
+     ]
+    }
+   ],
+   "013: Sodankyla – Aska (Developed + Not Signed)": [
+    {
+     "key": "471947a8e8ee",
+     "km": 17.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      26.59982,
+      67.41579
+     ],
+     "b": [
+      26.68651,
+      67.27699
+     ]
+    }
+   ],
+   "014: Aska – Kemi (Undeveloped / Unknown)": [
+    {
+     "key": "8b1443e75610",
+     "km": 249.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      26.68636,
+      67.2768
+     ],
+     "b": [
+      24.56678,
+      65.72911
+     ]
+    }
+   ],
+   "015: Kemi – Kuivaniemi (Undeveloped / Unknown)": [
+    {
+     "key": "a0a75ce549c8",
+     "km": 47.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.57657,
+      65.73254
+     ],
+     "b": [
+      25.18519,
+      65.58084
+     ]
+    }
+   ],
+   "016: Kuivaniemi – Oulu (Undeveloped / Unknown)": [
+    {
+     "key": "babc2f576f89",
+     "km": 74.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.18519,
+      65.58084
+     ],
+     "b": [
+      25.45954,
+      65.01158
+     ]
+    }
+   ],
+   "017: Oulu – Muhos (Undeveloped / Unknown)": [
+    {
+     "key": "5d5dcb293e7a",
+     "km": 39.2,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.46414,
+      65.0146
+     ],
+     "b": [
+      26.0097,
+      64.80487
+     ]
+    }
+   ],
+   "018: Muhos – Vaala (Undeveloped / Unknown)": [
+    {
+     "key": "328ae8d0d035",
+     "km": 57.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      26.0097,
+      64.80487
+     ],
+     "b": [
+      26.87734,
+      64.56729
+     ]
+    }
+   ],
+   "019: Vaala – Paltamo (Undeveloped / Unknown)": [
+    {
+     "key": "a0e4c86cafab",
+     "km": 53.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      26.87734,
+      64.56729
+     ],
+     "b": [
+      27.83796,
+      64.40364
+     ]
+    }
+   ],
+   "020: Paltamo – Kajaani (Undeveloped / Unknown)": [
+    {
+     "key": "47246168af59",
+     "km": 36.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.83796,
+      64.40364
+     ],
+     "b": [
+      27.73494,
+      64.22515
+     ]
+    }
+   ],
+   "021: Kajaani – Sukeva (Undeveloped / Unknown)": [
+    {
+     "key": "8d3050db8a88",
+     "km": 54.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.73494,
+      64.22515
+     ],
+     "b": [
+      27.43271,
+      63.87878
+     ]
+    }
+   ],
+   "022: Sukeva – Lapinlahti (Undeveloped / Unknown)": [
+    {
+     "key": "ac5dc6d5cd57",
+     "km": 64.2,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.43271,
+      63.87878
+     ],
+     "b": [
+      27.40692,
+      63.36627
+     ]
+    }
+   ],
+   "023: Lapinlahti – Kuopio (Undeveloped / Unknown)": [
+    {
+     "key": "21cde033ceab",
+     "km": 77.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.40692,
+      63.36627
+     ],
+     "b": [
+      27.68151,
+      62.92988
+     ]
+    }
+   ],
+   "024: Kuopio – Suonenjoki (Undeveloped / Unknown)": [
+    {
+     "key": "c975fbc0aa60",
+     "km": 73.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.68151,
+      62.92988
+     ],
+     "b": [
+      27.07593,
+      62.64765
+     ]
+    }
+   ],
+   "025: Suonenjoki – Kivisalmi (Undeveloped / Unknown)": [
+    {
+     "key": "aa3c14e9cb0d",
+     "km": 36.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.07593,
+      62.64765
+     ],
+     "b": [
+      26.56934,
+      62.66587
+     ]
+    }
+   ],
+   "026: Kivisalmi – Jyväskylä (Developed + Not Signed)": [
+    {
+     "key": "1f184ef377f5",
+     "km": 84.5,
+     "desc": "Developed + Not Signed",
+     "a": [
+      26.56949,
+      62.66586
+     ],
+     "b": [
+      25.7645,
+      62.2427
+     ]
+    }
+   ],
+   "027: Jyväskylä – Luhanka (Developed + Not Signed)": [
+    {
+     "key": "be9ac6c9f08c",
+     "km": 70.9,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.7645,
+      62.2427
+     ],
+     "b": [
+      25.70328,
+      61.7967
+     ]
+    }
+   ],
+   "028: Luhanka – Sysmä (Developed + Not Signed)": [
+    {
+     "key": "21a4d9fc3653",
+     "km": 46.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.70328,
+      61.7967
+     ],
+     "b": [
+      25.67886,
+      61.50162
+     ]
+    }
+   ],
+   "029: Sysmä – Lahti (Developed + Not Signed)": [
+    {
+     "key": "641fb3839c6f",
+     "km": 80.9,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.67886,
+      61.50162
+     ],
+     "b": [
+      25.66106,
+      60.98259
+     ]
+    }
+   ],
+   "030: Lahti – Mäntsälä (Developed + Not Signed)": [
+    {
+     "key": "d052d7fb47a9",
+     "km": 66.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      25.66106,
+      60.98259
+     ],
+     "b": [
+      25.31353,
+      60.63409
+     ]
+    }
+   ],
+   "031: Mäntsälä – Helsinki (Undeveloped / Unknown)": [
+    {
+     "key": "298e5a8e1b7d",
+     "km": 63.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.31374,
+      60.63436
+     ],
+     "b": [
+      24.94154,
+      60.16826
+     ]
+    }
+   ],
+   "032: Tallinn – Haavakannu (Developed + Signed)": [
+    {
+     "key": "5d80db866102",
+     "km": 42.1,
+     "desc": "Developed + Signed",
+     "a": [
+      25.29453,
+      59.46916
+     ],
+     "b": [
+      24.73716,
+      59.44075
+     ]
+    }
+   ],
+   "033: Haavakannu – Loksa (Developed + Signed)": [
+    {
+     "key": "7dc7d89fa5d1",
+     "km": 48.7,
+     "desc": "Developed + Signed",
+     "a": [
+      25.72143,
+      59.58121
+     ],
+     "b": [
+      25.29453,
+      59.46916
+     ]
+    }
+   ],
+   "034: Loksa – Vosu (Developed + Signed)": [
+    {
+     "key": "116b458fc4af",
+     "km": 44.3,
+     "desc": "Developed + Signed",
+     "a": [
+      25.97055,
+      59.57596
+     ],
+     "b": [
+      25.72143,
+      59.58121
+     ]
+    }
+   ],
+   "035: Vosu – Karula (Developed + Signed)": [
+    {
+     "key": "47ca1c3c1870",
+     "km": 28.1,
+     "desc": "Developed + Signed",
+     "a": [
+      26.23301,
+      59.53848
+     ],
+     "b": [
+      25.97055,
+      59.57596
+     ]
+    }
+   ],
+   "036: Karula – Rakvere (Developed + Signed)": [
+    {
+     "key": "a82ebe4afbca",
+     "km": 27.6,
+     "desc": "Developed + Signed",
+     "a": [
+      26.23301,
+      59.53848
+     ],
+     "b": [
+      26.36148,
+      59.3477
+     ]
+    }
+   ],
+   "037: Rakvere – Simuna alevik (Developed + Signed)": [
+    {
+     "key": "21acbbb94d07",
+     "km": 53.8,
+     "desc": "Developed + Signed",
+     "a": [
+      26.36148,
+      59.3477
+     ],
+     "b": [
+      26.4008,
+      59.04525
+     ]
+    }
+   ],
+   "038: Simuna alevik – Jõgeva Parish (Developed + Signed)": [
+    {
+     "key": "2cee80c4d51a",
+     "km": 46.8,
+     "desc": "Developed + Signed",
+     "a": [
+      26.4008,
+      59.04525
+     ],
+     "b": [
+      26.36323,
+      58.74488
+     ]
+    }
+   ],
+   "039: Jõgeva Parish – Tartu (Developed + Signed)": [
+    {
+     "key": "f74a5e432901",
+     "km": 67.4,
+     "desc": "Developed + Signed",
+     "a": [
+      26.36323,
+      58.74488
+     ],
+     "b": [
+      26.72304,
+      58.37419
+     ]
+    }
+   ],
+   "040: Tartu – Otepää (Developed + Signed)": [
+    {
+     "key": "d2c6cf5391f4",
+     "km": 52.8,
+     "desc": "Developed + Signed",
+     "a": [
+      26.72304,
+      58.37419
+     ],
+     "b": [
+      26.49553,
+      58.05879
+     ]
+    }
+   ],
+   "041: Otepää – Valga (Developed + Signed)": [
+    {
+     "key": "fb992b78a815",
+     "km": 74.6,
+     "desc": "Developed + Signed",
+     "a": [
+      26.49553,
+      58.05879
+     ],
+     "b": [
+      26.02563,
+      57.77464
+     ]
+    }
+   ],
+   "042: Valga – Smiltene (Developed + Signed)": [
+    {
+     "key": "6c7cbfd78c85",
+     "km": 45.6,
+     "desc": "Developed + Signed",
+     "a": [
+      26.04665,
+      57.77295
+     ],
+     "b": [
+      25.89878,
+      57.42677
+     ]
+    }
+   ],
+   "043: Smiltene – Cēsis (Developed + Signed)": [
+    {
+     "key": "bab2f12333a7",
+     "km": 46.8,
+     "desc": "Developed + Signed",
+     "a": [
+      25.89878,
+      57.42677
+     ],
+     "b": [
+      25.26599,
+      57.31136
+     ]
+    }
+   ],
+   "044: Cēsis – Sigulda (Developed + Signed)": [
+    {
+     "key": "58571d324d09",
+     "km": 40.0,
+     "desc": "Developed + Signed",
+     "a": [
+      25.26599,
+      57.31136
+     ],
+     "b": [
+      24.84687,
+      57.15173
+     ]
+    }
+   ],
+   "045: Sigulda – Vecpiebalga (Partially Developed + Not Signed)": [
+    {
+     "key": "543d82455501",
+     "km": 69.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      24.84687,
+      57.15173
+     ],
+     "b": [
+      25.8221,
+      57.05848
+     ]
+    }
+   ],
+   "046: Vecpiebalga – Madona (Partially Developed + Not Signed)": [
+    {
+     "key": "2442c7f43d68",
+     "km": 66.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      25.8221,
+      57.05848
+     ],
+     "b": [
+      26.21721,
+      56.84923
+     ]
+    }
+   ],
+   "047: Madona – Viļāni (Partially Developed + Not Signed)": [
+    {
+     "key": "85dec394ccdc",
+     "km": 88.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.21721,
+      56.84923
+     ],
+     "b": [
+      26.92192,
+      56.55244
+     ]
+    }
+   ],
+   "048: Viļāni – Rēzekne (Partially Developed + Not Signed)": [
+    {
+     "key": "0fc6cd82f46d",
+     "km": 31.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.92192,
+      56.55244
+     ],
+     "b": [
+      27.32794,
+      56.50014
+     ]
+    }
+   ],
+   "049: Rēzekne – Ludza (Developed + Signed)": [
+    {
+     "key": "8168deb38dea",
+     "km": 35.8,
+     "desc": "Developed + Signed",
+     "a": [
+      27.32794,
+      56.50014
+     ],
+     "b": [
+      27.72589,
+      56.54668
+     ]
+    }
+   ],
+   "050: Ludza – Dagda (Developed + Signed)": [
+    {
+     "key": "883adf6135eb",
+     "km": 67.4,
+     "desc": "Developed + Signed",
+     "a": [
+      27.72589,
+      56.54668
+     ],
+     "b": [
+      27.53732,
+      56.09442
+     ]
+    }
+   ],
+   "051: Dagda – Krāslava (Developed + Signed)": [
+    {
+     "key": "5f7562bab70e",
+     "km": 67.2,
+     "desc": "Developed + Signed",
+     "a": [
+      27.53732,
+      56.09442
+     ],
+     "b": [
+      27.1558,
+      55.8983
+     ]
+    }
+   ],
+   "052: Krāslava – Daugavpils (Developed + Signed)": [
+    {
+     "key": "9709c6c917ef",
+     "km": 56.1,
+     "desc": "Developed + Signed",
+     "a": [
+      27.1558,
+      55.8983
+     ],
+     "b": [
+      26.5134,
+      55.86736
+     ]
+    }
+   ],
+   "053: Daugavpils – Zarasai (Developed + Signed)": [
+    {
+     "key": "44b30d847046",
+     "km": 36.9,
+     "desc": "Developed + Signed",
+     "a": [
+      26.5134,
+      55.86736
+     ],
+     "b": [
+      26.30971,
+      55.74496
+     ]
+    }
+   ],
+   "054: Zarasai – Visaginas (Partially Developed + Not Signed)": [
+    {
+     "key": "89cac2de04ab",
+     "km": 39.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.30785,
+      55.74425
+     ],
+     "b": [
+      26.44071,
+      55.60098
+     ]
+    }
+   ],
+   "055: Visaginas – Ignalina (Partially Developed + Not Signed)": [
+    {
+     "key": "3f01701b6019",
+     "km": 47.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.44071,
+      55.60098
+     ],
+     "b": [
+      26.16088,
+      55.33792
+     ]
+    }
+   ],
+   "056: Ignalina – Labanoras (Partially Developed + Not Signed)": [
+    {
+     "key": "b0bb45678d6b",
+     "km": 43.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      26.16088,
+      55.33792
+     ],
+     "b": [
+      25.77371,
+      55.26729
+     ]
+    }
+   ],
+   "057: Labanoras – Suzionys (Undeveloped / Unknown)": [
+    {
+     "key": "7bd6dab333e3",
+     "km": 66.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.77371,
+      55.26729
+     ],
+     "b": [
+      25.50747,
+      54.99061
+     ]
+    }
+   ],
+   "058: Suzionys – Vilnius (Partially Developed + Not Signed)": [
+    {
+     "key": "d594d4242c38",
+     "km": 46.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      25.50747,
+      54.99061
+     ],
+     "b": [
+      25.28627,
+      54.68595
+     ]
+    }
+   ],
+   "059: Vilnius – Trakai (Partially Developed + Not Signed)": [
+    {
+     "key": "5218104d9eb7",
+     "km": 34.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      25.28627,
+      54.68595
+     ],
+     "b": [
+      24.93275,
+      54.64889
+     ]
+    }
+   ],
+   "060: Trakai – Pivasuinai (Undeveloped / Unknown)": [
+    {
+     "key": "cd0510aebcd5",
+     "km": 60.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.93275,
+      54.64889
+     ],
+     "b": [
+      24.37286,
+      54.46138
+     ]
+    }
+   ],
+   "061: Pivasuinai – Merkine (Undeveloped / Unknown)": [
+    {
+     "key": "43b0eb22d946",
+     "km": 52.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.37286,
+      54.46138
+     ],
+     "b": [
+      24.18599,
+      54.16301
+     ]
+    }
+   ],
+   "062: Merkine – Druskininkai (Undeveloped / Unknown)": [
+    {
+     "key": "49b424fda950",
+     "km": 28.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.18599,
+      54.16301
+     ],
+     "b": [
+      23.98537,
+      54.0178
+     ]
+    }
+   ],
+   "063: Druskininkai – Ogrodniki (Undeveloped / Unknown)": [
+    {
+     "key": "893fda529ff0",
+     "km": 52.9,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      23.98537,
+      54.0178
+     ],
+     "b": [
+      23.47543,
+      54.16356
+     ]
+    }
+   ],
+   "064: Ogrodniki – Stary Folwark (Undeveloped / Unknown)": [
+    {
+     "key": "96c11772e0fb",
+     "km": 43.0,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      23.47542,
+      54.16351
+     ],
+     "b": [
+      23.07544,
+      54.07616
+     ]
+    }
+   ],
+   "065: Stary Folwark – Augustow (Undeveloped / Unknown)": [
+    {
+     "key": "02776436a9b2",
+     "km": 48.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      23.07544,
+      54.07616
+     ],
+     "b": [
+      22.99107,
+      53.8405
+     ]
+    }
+   ],
+   "066: Augustow – Rajgród (Undeveloped / Unknown)": [
+    {
+     "key": "57cbe80f2af8",
+     "km": 52.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.99107,
+      53.8405
+     ],
+     "b": [
+      22.63736,
+      53.67263
+     ]
+    }
+   ],
+   "067: Rajgród – Witkowo (Undeveloped / Unknown)": [
+    {
+     "key": "f0b9f8d3b2cf",
+     "km": 68.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.63736,
+      53.67263
+     ],
+     "b": [
+      22.39796,
+      53.19816
+     ]
+    }
+   ],
+   "068: Witkowo – Łomża (Undeveloped / Unknown)": [
+    {
+     "key": "5bb3781f09fc",
+     "km": 30.6,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.39796,
+      53.19816
+     ],
+     "b": [
+      22.07708,
+      53.18119
+     ]
+    }
+   ],
+   "069: Łomża – Ostrołęka (Undeveloped / Unknown)": [
+    {
+     "key": "e40ed0d299a7",
+     "km": 50.0,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.07708,
+      53.18119
+     ],
+     "b": [
+      21.5648,
+      53.08461
+     ]
+    }
+   ],
+   "070: Ostrołęka – Pułtusk (Undeveloped / Unknown)": [
+    {
+     "key": "8072052c5dd7",
+     "km": 81.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.56474,
+      53.08486
+     ],
+     "b": [
+      21.09524,
+      52.69566
+     ]
+    }
+   ],
+   "071: Pułtusk – Zegrze (Undeveloped / Unknown)": [
+    {
+     "key": "35e286757195",
+     "km": 34.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.09311,
+      52.70283
+     ],
+     "b": [
+      21.01453,
+      52.45471
+     ]
+    }
+   ],
+   "072: Zegrze – Warsaw (Undeveloped / Unknown)": [
+    {
+     "key": "ce20b96670c3",
+     "km": 30.2,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.01453,
+      52.45471
+     ],
+     "b": [
+      21.02384,
+      52.24526
+     ]
+    }
+   ],
+   "073: Warsaw – Góra Kalwaria (Undeveloped / Unknown)": [
+    {
+     "key": "097d78e8fc4e",
+     "km": 36.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.02384,
+      52.24526
+     ],
+     "b": [
+      21.21978,
+      51.982
+     ]
+    }
+   ],
+   "074: Góra Kalwaria – Kozienice (Undeveloped / Unknown)": [
+    {
+     "key": "ddbe090a0145",
+     "km": 70.6,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.21978,
+      51.982
+     ],
+     "b": [
+      21.55115,
+      51.58549
+     ]
+    }
+   ],
+   "075: Kozienice – Radom (Undeveloped / Unknown)": [
+    {
+     "key": "e2a761abb605",
+     "km": 37.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.54824,
+      51.58284
+     ],
+     "b": [
+      21.15505,
+      51.39218
+     ]
+    }
+   ],
+   "076: Radom – Szydłowiec (Undeveloped / Unknown)": [
+    {
+     "key": "c77560453104",
+     "km": 31.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.15412,
+      51.39154
+     ],
+     "b": [
+      20.85298,
+      51.22732
+     ]
+    }
+   ],
+   "077: Szydłowiec – Stąporków (Undeveloped / Unknown)": [
+    {
+     "key": "5642541f3a94",
+     "km": 30.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.85298,
+      51.22732
+     ],
+     "b": [
+      20.55265,
+      51.13757
+     ]
+    }
+   ],
+   "078: Stąporków – Kielce (Undeveloped / Unknown)": [
+    {
+     "key": "f8ad2b9fd2e6",
+     "km": 53.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.55265,
+      51.13757
+     ],
+     "b": [
+      20.62188,
+      50.86843
+     ]
+    }
+   ],
+   "079: Kielce – Raków (Undeveloped / Unknown)": [
+    {
+     "key": "f214f90de717",
+     "km": 50.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.62188,
+      50.86843
+     ],
+     "b": [
+      21.03635,
+      50.67829
+     ]
+    }
+   ],
+   "080: Raków – Pińczów (Undeveloped / Unknown)": [
+    {
+     "key": "9114f808e3fd",
+     "km": 56.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.03635,
+      50.67829
+     ],
+     "b": [
+      20.52439,
+      50.51777
+     ]
+    }
+   ],
+   "081: Pińczów – Wislica (Undeveloped / Unknown)": [
+    {
+     "key": "dce695cdd569",
+     "km": 28.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.52444,
+      50.51781
+     ],
+     "b": [
+      20.67448,
+      50.34859
+     ]
+    }
+   ],
+   "082: Wislica – Proszowice (Developed + Not Signed)": [
+    {
+     "key": "d73e12ef136a",
+     "km": 45.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      20.66024,
+      50.33915
+     ],
+     "b": [
+      20.29709,
+      50.19139
+     ]
+    }
+   ],
+   "083: Proszowice – Krakow (Partially Developed + Not Signed)": [
+    {
+     "key": "475852388ddc",
+     "km": 31.3,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      20.29709,
+      50.19139
+     ],
+     "b": [
+      20.04565,
+      50.05379
+     ]
+    }
+   ],
+   "084: Krakow – Niepołomice (Developed + Not Signed)": [
+    {
+     "key": "d2018d4f580e",
+     "km": 16.4,
+     "desc": "Developed + Not Signed",
+     "a": [
+      20.04567,
+      50.0535
+     ],
+     "b": [
+      20.21325,
+      50.04783
+     ]
+    }
+   ],
+   "085: Niepołomice – Tarnów (Developed + Not Signed)": [
+    {
+     "key": "b70380bd881b",
+     "km": 63.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      20.21325,
+      50.04783
+     ],
+     "b": [
+      20.88949,
+      50.01447
+     ]
+    }
+   ],
+   "086: Tarnów – Czchów (Developed + Not Signed)": [
+    {
+     "key": "af4283eb952d",
+     "km": 38.2,
+     "desc": "Developed + Not Signed",
+     "a": [
+      20.88914,
+      50.01453
+     ],
+     "b": [
+      20.67841,
+      49.8112
+     ]
+    }
+   ],
+   "087: Czchów – Nowy Sącz (Undeveloped / Unknown)": [
+    {
+     "key": "a7595826c216",
+     "km": 34.9,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.67847,
+      49.81115
+     ],
+     "b": [
+      20.67916,
+      49.67351
+     ]
+    }
+   ],
+   "088: Nowy Sącz – Mníšek nad Popradom (Developed + Signed)": [
+    {
+     "key": "6e1c67d934f8",
+     "km": 32.1,
+     "desc": "Developed + Signed",
+     "a": [
+      20.68826,
+      49.6287
+     ],
+     "b": [
+      20.71786,
+      49.41534
+     ]
+    }
+   ],
+   "089: Mníšek nad Popradom – Muszyna (Developed + Signed)": [
+    {
+     "key": "1f45c1b89c2e",
+     "km": 24.8,
+     "desc": "Developed + Signed",
+     "a": [
+      20.71786,
+      49.41534
+     ],
+     "b": [
+      20.88031,
+      49.34221
+     ]
+    }
+   ],
+   "090: Muszyna – Zadný Kurčín (Developed + Signed)": [
+    {
+     "key": "942bc0d5d9f9",
+     "km": 5.7,
+     "desc": "Developed + Signed",
+     "a": [
+      20.88031,
+      49.34221
+     ],
+     "b": [
+      20.90707,
+      49.32823
+     ]
+    }
+   ],
+   "091: Zadný Kurčín – Lipany (Developed + Signed)": [
+    {
+     "key": "c64285e33f55",
+     "km": 67.4,
+     "desc": "Developed + Signed",
+     "a": [
+      20.89669,
+      49.32524
+     ],
+     "b": [
+      20.96041,
+      49.15091
+     ]
+    }
+   ],
+   "092: Lipany – Prešov (Developed + Signed)": [
+    {
+     "key": "df9f7875d004",
+     "km": 32.8,
+     "desc": "Developed + Signed",
+     "a": [
+      20.96041,
+      49.15091
+     ],
+     "b": [
+      21.23852,
+      48.98565
+     ]
+    }
+   ],
+   "093: Prešov – Košice (Undeveloped / Unknown)": [
+    {
+     "key": "d7cd083847e8",
+     "km": 38.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.23888,
+      48.9854
+     ],
+     "b": [
+      21.27379,
+      48.72258
+     ]
+    }
+   ],
+   "094: Košice – Trstené pri Hornáde (Partially Developed + Signed)": [
+    {
+     "key": "20fe395b41d8",
+     "km": 25.7,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.27379,
+      48.72258
+     ],
+     "b": [
+      21.33188,
+      48.55932
+     ]
+    }
+   ],
+   "095: Trstené pri Hornáde – Sátoraljaújhely (Developed + Signed)": [
+    {
+     "key": "6af292f0772e",
+     "km": 46.9,
+     "desc": "Developed + Signed",
+     "a": [
+      21.33329,
+      48.55953
+     ],
+     "b": [
+      21.65932,
+      48.39914
+     ]
+    }
+   ],
+   "096: Sátoraljaújhely – Tokaj (Developed + Signed)": [
+    {
+     "key": "425a674e5370",
+     "km": 49.8,
+     "desc": "Developed + Signed",
+     "a": [
+      21.65932,
+      48.39914
+     ],
+     "b": [
+      21.41023,
+      48.12632
+     ]
+    }
+   ],
+   "097: Tokaj – Tiszacsege (Developed + Signed)": [
+    {
+     "key": "f535249d9ccc",
+     "km": 85.3,
+     "desc": "Developed + Signed",
+     "a": [
+      21.41022,
+      48.1263
+     ],
+     "b": [
+      20.94997,
+      47.70842
+     ]
+    }
+   ],
+   "098: Tiszacsege – Tiszafüred (Developed + Signed)": [
+    {
+     "key": "420d64e790c2",
+     "km": 21.3,
+     "desc": "Developed + Signed",
+     "a": [
+      20.94997,
+      47.70842
+     ],
+     "b": [
+      20.74834,
+      47.62628
+     ]
+    }
+   ],
+   "099: Tiszafüred – Kisköre (Developed + Signed)": [
+    {
+     "key": "22a60ca68056",
+     "km": 32.5,
+     "desc": "Developed + Signed",
+     "a": [
+      20.74696,
+      47.62668
+     ],
+     "b": [
+      20.51345,
+      47.49318
+     ]
+    }
+   ],
+   "100: Kisköre – Szolnok (Developed + Signed)": [
+    {
+     "key": "415fe65ce1e5",
+     "km": 69.5,
+     "desc": "Developed + Signed",
+     "a": [
+      20.51304,
+      47.49309
+     ],
+     "b": [
+      20.203,
+      47.1517
+     ]
+    }
+   ],
+   "101: Szolnok – Csongrád (Developed + Signed)": [
+    {
+     "key": "5a62edd73d4e",
+     "km": 69.4,
+     "desc": "Developed + Signed",
+     "a": [
+      20.203,
+      47.1517
+     ],
+     "b": [
+      20.14536,
+      46.71902
+     ]
+    }
+   ],
+   "102: Csongrád – Szeged (Developed + Signed)": [
+    {
+     "key": "430d7afdb510",
+     "km": 66.4,
+     "desc": "Developed + Signed",
+     "a": [
+      20.14457,
+      46.71852
+     ],
+     "b": [
+      20.15807,
+      46.24943
+     ]
+    }
+   ],
+   "103: Szeged – Tiszasziget (Developed + Signed)": [
+    {
+     "key": "ebfc07dd0439",
+     "km": 15.4,
+     "desc": "Developed + Signed",
+     "a": [
+      20.15807,
+      46.24943
+     ],
+     "b": [
+      20.11571,
+      46.15828
+     ]
+    }
+   ],
+   "104: Tiszasziget – Horgos (Undeveloped / Unknown)": [
+    {
+     "key": "3397b42fcea6",
+     "km": 13.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.16227,
+      46.17492
+     ],
+     "b": [
+      19.98275,
+      46.17499
+     ]
+    }
+   ],
+   "105: Horgos – Senta (Partially Developed + Signed)": [
+    {
+     "key": "4818bea774ef",
+     "km": 37.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      19.98438,
+      46.17593
+     ],
+     "b": [
+      20.09401,
+      45.93154
+     ]
+    }
+   ],
+   "106: Senta – Novi Bečej (Partially Developed + Signed)": [
+    {
+     "key": "ba4798a7a64f",
+     "km": 51.7,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      20.09401,
+      45.93154
+     ],
+     "b": [
+      20.13694,
+      45.59221
+     ]
+    }
+   ],
+   "107: Novi Bečej – Zrenjanin (Partially Developed + Signed)": [
+    {
+     "key": "13cf4c93f80c",
+     "km": 41.7,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      20.13694,
+      45.59221
+     ],
+     "b": [
+      20.3897,
+      45.38002
+     ]
+    }
+   ],
+   "108: Zrenjanin – Belgrade (Partially Developed + Signed)": [
+    {
+     "key": "1c39ccb68db6",
+     "km": 99.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      20.3897,
+      45.38002
+     ],
+     "b": [
+      20.47404,
+      44.80915
+     ]
+    }
+   ],
+   "109: Belgrade – Smederevo (Partially Developed + Signed)": [
+    {
+     "key": "e82c06bf9f15",
+     "km": 62.4,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      20.47414,
+      44.80911
+     ],
+     "b": [
+      20.94874,
+      44.70096
+     ]
+    }
+   ],
+   "110: Smederevo – Požarevac (Partially Developed + Signed)": [
+    {
+     "key": "be9716b8da5f",
+     "km": 36.3,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      20.94874,
+      44.70096
+     ],
+     "b": [
+      21.18265,
+      44.59358
+     ]
+    }
+   ],
+   "111: Požarevac – Svilajnac (Developed + Signed)": [
+    {
+     "key": "41ad92e75ad5",
+     "km": 42.3,
+     "desc": "Developed + Signed",
+     "a": [
+      21.18265,
+      44.59358
+     ],
+     "b": [
+      21.19572,
+      44.23233
+     ]
+    }
+   ],
+   "112: Svilajnac – Paraćin (Developed + Signed)": [
+    {
+     "key": "c6aab8dc003d",
+     "km": 57.3,
+     "desc": "Developed + Signed",
+     "a": [
+      21.19572,
+      44.23233
+     ],
+     "b": [
+      21.41082,
+      43.86174
+     ]
+    }
+   ],
+   "113: Paraćin – Aleksinac (Developed + Signed)": [
+    {
+     "key": "e1ac119bb29e",
+     "km": 49.4,
+     "desc": "Developed + Signed",
+     "a": [
+      21.41082,
+      43.86174
+     ],
+     "b": [
+      21.70829,
+      43.54229
+     ]
+    }
+   ],
+   "114: Aleksinac – Nis (Developed + Signed)": [
+    {
+     "key": "01ab4ec62153",
+     "km": 32.7,
+     "desc": "Developed + Signed",
+     "a": [
+      21.70829,
+      43.54229
+     ],
+     "b": [
+      21.8954,
+      43.32189
+     ]
+    }
+   ],
+   "115: Nis – Leskovac (Developed + Signed)": [
+    {
+     "key": "f97d18fb11c2",
+     "km": 43.5,
+     "desc": "Developed + Signed",
+     "a": [
+      21.8954,
+      43.32189
+     ],
+     "b": [
+      21.94416,
+      42.99635
+     ]
+    }
+   ],
+   "116: Leskovac – Vladicin Han (Developed + Signed)": [
+    {
+     "key": "5987e1da588c",
+     "km": 43.8,
+     "desc": "Developed + Signed",
+     "a": [
+      21.94416,
+      42.99635
+     ],
+     "b": [
+      22.06274,
+      42.70667
+     ]
+    }
+   ],
+   "117: Vladicin Han – Vranje (Developed + Signed)": [
+    {
+     "key": "f8d63e66e037",
+     "km": 26.6,
+     "desc": "Developed + Signed",
+     "a": [
+      22.06274,
+      42.70667
+     ],
+     "b": [
+      21.89868,
+      42.55196
+     ]
+    }
+   ],
+   "118: Vranje – Selsko (Developed + Signed)": [
+    {
+     "key": "1fdc12a9bc17",
+     "km": 35.7,
+     "desc": "Developed + Signed",
+     "a": [
+      21.89868,
+      42.55196
+     ],
+     "b": [
+      21.88306,
+      42.31412
+     ]
+    }
+   ],
+   "119: Selsko – Mlado Nagorichane (Undeveloped / Unknown)": [
+    {
+     "key": "9ab3507cbe7d",
+     "km": 19.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.88265,
+      42.31335
+     ],
+     "b": [
+      21.81803,
+      42.17071
+     ]
+    }
+   ],
+   "120: Mlado Nagorichane – Skopje (Undeveloped / Unknown)": [
+    {
+     "key": "1e81d1803dd6",
+     "km": 51.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.81803,
+      42.17071
+     ],
+     "b": [
+      21.42987,
+      41.9924
+     ]
+    }
+   ],
+   "121: Skopje – Doirani (Undeveloped / Unknown)": [
+    {
+     "key": "b5fcaa474394",
+     "km": 187.9,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.42987,
+      41.9924
+     ],
+     "b": [
+      22.74801,
+      41.17098
+     ]
+    }
+   ],
+   "122: Doirani – Kilkis (Developed + Not Signed)": [
+    {
+     "key": "534a295f065c",
+     "km": 29.0,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.74971,
+      41.17165
+     ],
+     "b": [
+      22.87333,
+      40.99233
+     ]
+    }
+   ],
+   "123: Kilkis – Thessaloniki (Partially Developed + Not Signed)": [
+    {
+     "key": "0679bbccc3df",
+     "km": 59.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      22.87333,
+      40.99233
+     ],
+     "b": [
+      22.94641,
+      40.62808
+     ]
+    }
+   ],
+   "124: Thessaloniki – Nea Agathoupoli (Partially Developed + Not Signed)": [
+    {
+     "key": "6af3e60fcf50",
+     "km": 76.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      22.94641,
+      40.62808
+     ],
+     "b": [
+      22.58415,
+      40.45902
+     ]
+    }
+   ],
+   "125: Nea Agathoupoli – Olympiaki Akti (Developed + Not Signed)": [
+    {
+     "key": "512806cec0ea",
+     "km": 27.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.58415,
+      40.45902
+     ],
+     "b": [
+      22.58828,
+      40.24137
+     ]
+    }
+   ],
+   "126: Olympiaki Akti – Platamonas (Developed + Not Signed)": [
+    {
+     "key": "aa90522ee0d9",
+     "km": 51.4,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.58828,
+      40.24137
+     ],
+     "b": [
+      22.62086,
+      39.9821
+     ]
+    }
+   ],
+   "127: Platamonas – Larissa (Developed + Not Signed)": [
+    {
+     "key": "9743a81f63e3",
+     "km": 47.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.62086,
+      39.9821
+     ],
+     "b": [
+      22.41888,
+      39.63903
+     ]
+    }
+   ],
+   "128: Larissa – Almuros (Developed + Not Signed)": [
+    {
+     "key": "80bf1adec365",
+     "km": 68.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.41888,
+      39.63903
+     ],
+     "b": [
+      22.75832,
+      39.1866
+     ]
+    }
+   ],
+   "129: Almuros – Glyfa (Developed + Not Signed)": [
+    {
+     "key": "9df8751bb501",
+     "km": 38.6,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.75832,
+      39.1866
+     ],
+     "b": [
+      22.96901,
+      38.95244
+     ]
+    }
+   ],
+   "130: Glyfa – Lamia (Developed + Not Signed)": [
+    {
+     "key": "b9a7a9451e80",
+     "km": 58.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.96901,
+      38.95244
+     ],
+     "b": [
+      22.44046,
+      38.90047
+     ]
+    }
+   ],
+   "131: Lamia – Kamena Vourla (Developed + Not Signed)": [
+    {
+     "key": "e3b7fa1825b2",
+     "km": 40.5,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.44046,
+      38.90047
+     ],
+     "b": [
+      22.78902,
+      38.7801
+     ]
+    }
+   ],
+   "132: Kamena Vourla – Skala Atalantis (Developed + Not Signed)": [
+    {
+     "key": "890d37370a75",
+     "km": 37.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      22.78902,
+      38.7801
+     ],
+     "b": [
+      23.07415,
+      38.67178
+     ]
+    }
+   ],
+   "133: Skala Atalantis – Thiva (Developed + Not Signed)": [
+    {
+     "key": "0c71c6a5da8b",
+     "km": 82.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      23.07415,
+      38.67178
+     ],
+     "b": [
+      23.31472,
+      38.32449
+     ]
+    }
+   ],
+   "134: Thiva – Skala Oropou (Developed + Not Signed)": [
+    {
+     "key": "4134477d5048",
+     "km": 73.6,
+     "desc": "Developed + Not Signed",
+     "a": [
+      23.31472,
+      38.32449
+     ],
+     "b": [
+      23.78845,
+      38.32107
+     ]
+    }
+   ],
+   "135: Skala Oropou – Athens (Partially Developed + Not Signed)": [
+    {
+     "key": "065eb42373b7",
+     "km": 55.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      23.78845,
+      38.32107
+     ],
+     "b": [
+      23.72615,
+      37.97671
      ]
     }
    ]
