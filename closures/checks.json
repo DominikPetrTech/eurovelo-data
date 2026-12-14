@@ -63,12 +63,6 @@
   },
   {
    "sev": "high",
-   "route": "ev4",
-   "what": "trip: there and back (link)",
-   "detail": "turns back at 6.78035,51.20845 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike)"
-  },
-  {
-   "sev": "high",
    "route": "ev6",
    "what": "trip: there and back (detour)",
    "detail": "turns back at 1.34780,47.59539 on trip 1.10628,47.46323 → 1.62235,47.75282 (bike)"
@@ -78,12 +72,6 @@
    "route": "ev6",
    "what": "trip: there and back (detour)",
    "detail": "turns back at 1.34685,47.59464 on trip 1.62307,47.75535 → 1.10359,47.46461 (bike)"
-  },
-  {
-   "sev": "medium",
-   "route": "ev10",
-   "what": "long gap",
-   "detail": "273.1 km at 13.1405,54.3227"
   },
   {
    "sev": "medium",
@@ -162,36 +150,6 @@
    "route": "ev13",
    "what": "trip: there and back (ev)",
    "detail": "turns back at 24.40402,58.40426 on trip 24.59076,58.24337 → 24.22012,58.30345 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "420 m out and back at 13.78920,54.05514 on trip 14.18286,53.93942 → 13.75060,54.12064 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 13.78054,54.05473 on trip 14.18286,53.93942 → 13.75060,54.12064 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 13.78909,54.05514 on trip 14.18286,53.93942 → 13.75060,54.12064 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "450 m out and back at 13.78920,54.05515 on trip 13.75294,54.12644 → 14.17232,53.94595 (bike)"
-  },
-  {
-   "sev": "low",
-   "route": "ev13",
-   "what": "trip: there and back (ev)",
-   "detail": "turns back at 13.78910,54.05511 on trip 13.75294,54.12644 → 14.17232,53.94595 (bike)"
   },
   {
    "sev": "low",
@@ -371,13 +329,25 @@
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
+   "detail": "125 m out and back at 6.78025,51.20855 on trip 6.54654,51.22981 → 6.79247,51.18644 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
    "detail": "turns back at 6.73696,51.19820 on trip 6.54654,51.22981 → 6.79247,51.18644 (bike)"
   },
   {
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 6.73690,51.19819 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike)"
+   "detail": "125 m out and back at 6.78019,51.20855 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike)"
+  },
+  {
+   "sev": "low",
+   "route": "ev4",
+   "what": "trip: there and back (ev)",
+   "detail": "turns back at 6.73696,51.19819 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike)"
   },
   {
    "sev": "low",
@@ -1257,8 +1227,8 @@
     6.7924672472194265,
     51.1864392561229
    ],
-   "km": 23.9,
-   "spurs": 1,
+   "km": 24,
+   "spurs": 2,
    "overlap": 0,
    "failed": 0
   },
@@ -2153,8 +2123,8 @@
     13.750595491532525,
     54.120644192645976
    ],
-   "km": 49.5,
-   "spurs": 3,
+   "km": 49,
+   "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
@@ -2169,8 +2139,8 @@
     14.172321208790553,
     53.94595142003331
    ],
-   "km": 50.7,
-   "spurs": 2,
+   "km": 50.2,
+   "spurs": 0,
    "overlap": 0,
    "failed": 0
   },
