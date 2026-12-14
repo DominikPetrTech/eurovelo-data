@@ -306,6 +306,10 @@
    },
    "kind": "caution",
    "note": "one-way for a Christmas market, not a full closure"
+  },
+  "7449042": {
+   "skip": true,
+   "note": "D35 motorway: maintenance vehicle, left lane closed – motorway, not for cyclists (2026-12-14)"
   }
  }
 }
