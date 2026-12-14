@@ -105,11 +105,19 @@ routes:
   kind: ev
   num: 10
   name: EuroVelo 10 · Baltic Sea Cycle Route
-  status: build
+  status: live
   source: gpx
   gpx_id: 33
   gpx_order: true
-  note: 'OSM relation covers only RU/FI/SE (build 2026-12-14: 3772 of 8,800 km, failed). Built from the official EuroVelo GPX instead; the route is a loop (Stockholm – Finland – St Petersburg – Baltics – Kaliningrad – Poland – Germany – Denmark – southern Sweden – Stockholm), so gpx_order follows the GPX tracks in file order instead of the shortest path between two ends.'
+  note: 'OSM relation covers only RU/FI/SE (build 2026-12-14: 3772 of 8,800 km, failed). Built from the official EuroVelo GPX instead; the route is a loop (Stockholm – Finland – St Petersburg – Baltics
+    – Kaliningrad – Poland – Germany – Denmark – southern Sweden – Stockholm), so gpx_order follows the GPX tracks in file order instead of the shortest path between two ends.'
+  built:
+    date: '2026-12-14'
+    km: 9005
+    gaps: 27
+    gap_km: 261.2
+    turns: 10310
+    stages: 175
 - id: ev17
   kind: ev
   num: 17

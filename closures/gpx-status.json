@@ -15316,5 +15316,2684 @@
     }
    ]
   }
+ },
+ "ev10": {
+  "url": "https://en.eurovelo.com/route/get-gpx/33",
+  "sha": "58d4566de1b94c03",
+  "checked": "2026-12-14",
+  "sha_since": "2026-12-14",
+  "baseline": "2026-12-14",
+  "changed_since_last_check": false,
+  "pending_changes": [],
+  "rebuild_suggested": false,
+  "tracks": 175,
+  "app_km": 9005,
+  "gpx_km": 8752,
+  "app_generated": "2026-12-14",
+  "official_not_in_app_km": 0,
+  "app_not_official_km": 3.5,
+  "official_not_in_app": [],
+  "app_not_official": [
+   [
+    2.2,
+    [
+     20.97583,
+     55.28621
+    ],
+    [
+     21.00184,
+     55.3
+    ]
+   ],
+   [
+    0.8,
+    [
+     28.21473,
+     59.3724
+    ],
+    [
+     28.20247,
+     59.37496
+    ]
+   ],
+   [
+    0.5,
+    [
+     24.13332,
+     65.84169
+    ],
+    [
+     24.1443,
+     65.84185
+    ]
+   ]
+  ],
+  "track_index": {
+   "001: Stockholm – Åkersberga (Partially Developed + Not Signed)": [
+    {
+     "key": "ff5899cabecf",
+     "km": 41.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      18.0222,
+      59.32778
+     ],
+     "b": [
+      18.27205,
+      59.48368
+     ]
+    }
+   ],
+   "002: Åkersberga – Gavel (Partially Developed + Not Signed)": [
+    {
+     "key": "efcced1b2a12",
+     "km": 51.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      18.27205,
+      59.48368
+     ],
+     "b": [
+      18.27345,
+      59.85107
+     ]
+    }
+   ],
+   "003: Gavel – Österbybruk (Partially Developed + Not Signed)": [
+    {
+     "key": "c005d47bf878",
+     "km": 56.6,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      18.27353,
+      59.85112
+     ],
+     "b": [
+      17.89916,
+      60.19618
+     ]
+    }
+   ],
+   "004: Österbybruk – Marma (Partially Developed + Not Signed)": [
+    {
+     "key": "b4676e1178d2",
+     "km": 63.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.89806,
+      60.19599
+     ],
+     "b": [
+      17.43036,
+      60.49071
+     ]
+    }
+   ],
+   "005: Marma – Gävle (Partially Developed + Not Signed)": [
+    {
+     "key": "30d4763b14ce",
+     "km": 34.3,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.43036,
+      60.49071
+     ],
+     "b": [
+      17.16235,
+      60.6807
+     ]
+    }
+   ],
+   "006: Gävle – Bergby (Partially Developed + Not Signed)": [
+    {
+     "key": "4833dd55c9db",
+     "km": 48.6,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.16235,
+      60.6807
+     ],
+     "b": [
+      17.04195,
+      60.92903
+     ]
+    }
+   ],
+   "007: Bergby – Söderhamn (Partially Developed + Not Signed)": [
+    {
+     "key": "7abddbb06091",
+     "km": 51.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.04195,
+      60.92903
+     ],
+     "b": [
+      17.06603,
+      61.30361
+     ]
+    }
+   ],
+   "008: Söderhamn – Hudiksvall (Partially Developed + Not Signed)": [
+    {
+     "key": "6c6253470239",
+     "km": 67.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.06603,
+      61.30361
+     ],
+     "b": [
+      17.10007,
+      61.72814
+     ]
+    }
+   ],
+   "009: Hudiksvall – Harmånger (Partially Developed + Not Signed)": [
+    {
+     "key": "2d00ce1a8b5f",
+     "km": 35.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.10007,
+      61.72814
+     ],
+     "b": [
+      17.2333,
+      61.92711
+     ]
+    }
+   ],
+   "010: Harmånger – Armsjötorpet (Partially Developed + Not Signed)": [
+    {
+     "key": "021eb96a1e04",
+     "km": 42.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.2333,
+      61.92711
+     ],
+     "b": [
+      17.43369,
+      62.1553
+     ]
+    }
+   ],
+   "011: Armsjötorpet – Sundsvall (Partially Developed + Not Signed)": [
+    {
+     "key": "869b8e95eac6",
+     "km": 41.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.43369,
+      62.1553
+     ],
+     "b": [
+      17.31895,
+      62.38782
+     ]
+    }
+   ],
+   "012: Sundsvall – Bergeforsen (Developed + Not Signed)": [
+    {
+     "key": "c6481aa69da3",
+     "km": 24.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      17.31895,
+      62.38782
+     ],
+     "b": [
+      17.38689,
+      62.52536
+     ]
+    }
+   ],
+   "013: Bergeforsen – Härnösand (Partially Developed + Not Signed)": [
+    {
+     "key": "fc4d30796c2e",
+     "km": 40.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.38705,
+      62.52662
+     ],
+     "b": [
+      17.91285,
+      62.64267
+     ]
+    }
+   ],
+   "014: Härnösand – Ullånger (Partially Developed + Not Signed)": [
+    {
+     "key": "980099b54f87",
+     "km": 80.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.91285,
+      62.64267
+     ],
+     "b": [
+      18.18953,
+      63.01041
+     ]
+    }
+   ],
+   "015: Ullånger – Örnsköldsvik (Partially Developed + Not Signed)": [
+    {
+     "key": "4b89b0db1b50",
+     "km": 61.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      18.18953,
+      63.01041
+     ],
+     "b": [
+      18.71762,
+      63.28795
+     ]
+    }
+   ],
+   "016: Örnsköldsvik – Husum (Partially Developed + Not Signed)": [
+    {
+     "key": "b5fb8845b82d",
+     "km": 38.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      18.71762,
+      63.28795
+     ],
+     "b": [
+      19.13208,
+      63.3376
+     ]
+    }
+   ],
+   "017: Husum – Nordmaling (Partially Developed + Not Signed)": [
+    {
+     "key": "4f7f4a7618c5",
+     "km": 71.2,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      19.13208,
+      63.3376
+     ],
+     "b": [
+      19.50641,
+      63.56888
+     ]
+    }
+   ],
+   "018: Nordmaling – Umea (Partially Developed + Not Signed)": [
+    {
+     "key": "b787fe029a1d",
+     "km": 62.3,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      19.50641,
+      63.56888
+     ],
+     "b": [
+      20.2648,
+      63.82461
+     ]
+    }
+   ],
+   "019: Umea – Robertsfors (Partially Developed + Not Signed)": [
+    {
+     "key": "758d357a5a53",
+     "km": 76.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      20.2648,
+      63.82461
+     ],
+     "b": [
+      20.85261,
+      64.19188
+     ]
+    }
+   ],
+   "020: Robertsfors – Lövånger (Partially Developed + Not Signed)": [
+    {
+     "key": "30da2fc05aba",
+     "km": 55.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      20.85261,
+      64.19188
+     ],
+     "b": [
+      21.31738,
+      64.36893
+     ]
+    }
+   ],
+   "021: Lövånger – Skellefteå (Partially Developed + Not Signed)": [
+    {
+     "key": "643387f9c7eb",
+     "km": 71.3,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      21.31738,
+      64.36893
+     ],
+     "b": [
+      20.9594,
+      64.74827
+     ]
+    }
+   ],
+   "022: Skellefteå – Byske (Partially Developed + Not Signed)": [
+    {
+     "key": "8178f2aa30ad",
+     "km": 34.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      20.9594,
+      64.74827
+     ],
+     "b": [
+      21.20973,
+      64.95519
+     ]
+    }
+   ],
+   "023: Byske – Pitea (Partially Developed + Not Signed)": [
+    {
+     "key": "f786066822c7",
+     "km": 60.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      21.20973,
+      64.95519
+     ],
+     "b": [
+      21.46914,
+      65.3172
+     ]
+    }
+   ],
+   "024: Pitea – Lulea (Partially Developed + Not Signed)": [
+    {
+     "key": "57e91a69c987",
+     "km": 76.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      21.46914,
+      65.3172
+     ],
+     "b": [
+      22.14389,
+      65.58412
+     ]
+    }
+   ],
+   "025: Lulea – Töre (Partially Developed + Not Signed)": [
+    {
+     "key": "459d62f0b16f",
+     "km": 73.3,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      22.14389,
+      65.58412
+     ],
+     "b": [
+      22.64647,
+      65.91307
+     ]
+    }
+   ],
+   "026: Töre – Kalix (Partially Developed + Not Signed)": [
+    {
+     "key": "91b363ee966a",
+     "km": 31.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      22.64647,
+      65.91307
+     ],
+     "b": [
+      23.14324,
+      65.85398
+     ]
+    }
+   ],
+   "027: Kalix – Haparanda (Partially Developed + Not Signed)": [
+    {
+     "key": "a0e535e6adf6",
+     "km": 66.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      23.14324,
+      65.85398
+     ],
+     "b": [
+      24.12783,
+      65.84161
+     ]
+    }
+   ],
+   "028: Haparanda – Kemi (Undeveloped / Unknown)": [
+    {
+     "key": "d23f77791c37",
+     "km": 27.2,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.14958,
+      65.84193
+     ],
+     "b": [
+      24.57602,
+      65.73228
+     ]
+    }
+   ],
+   "029: Kemi – Kuivaniemi (Undeveloped / Unknown)": [
+    {
+     "key": "8107a9fdb183",
+     "km": 47.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.57657,
+      65.73254
+     ],
+     "b": [
+      25.18519,
+      65.58084
+     ]
+    }
+   ],
+   "030: Kuivaniemi – Oulu (Undeveloped / Unknown)": [
+    {
+     "key": "fdf2d128404f",
+     "km": 74.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.18519,
+      65.58084
+     ],
+     "b": [
+      25.45954,
+      65.01158
+     ]
+    }
+   ],
+   "031: Oulu – Liminka (Undeveloped / Unknown)": [
+    {
+     "key": "d5792cde2b9e",
+     "km": 26.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.45954,
+      65.01158
+     ],
+     "b": [
+      25.41055,
+      64.80867
+     ]
+    }
+   ],
+   "032: Liminka – Siikajoki (Undeveloped / Unknown)": [
+    {
+     "key": "aca8133dcfab",
+     "km": 41.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      25.41055,
+      64.80867
+     ],
+     "b": [
+      24.76685,
+      64.81558
+     ]
+    }
+   ],
+   "033: Siikajoki – Pyhäjoki (Undeveloped / Unknown)": [
+    {
+     "key": "3b35a7aa1f47",
+     "km": 54.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.76685,
+      64.81558
+     ],
+     "b": [
+      24.2596,
+      64.46543
+     ]
+    }
+   ],
+   "034: Pyhäjoki – Kalajoki (Undeveloped / Unknown)": [
+    {
+     "key": "ccae3de608c1",
+     "km": 52.2,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      24.2596,
+      64.46543
+     ],
+     "b": [
+      23.94914,
+      64.26011
+     ]
+    }
+   ],
+   "035: Kalajoki – Kokkola (Undeveloped / Unknown)": [
+    {
+     "key": "406b04b336ff",
+     "km": 89.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      23.94914,
+      64.26011
+     ],
+     "b": [
+      23.13346,
+      63.83868
+     ]
+    }
+   ],
+   "036: Kokkola – Pietarsaari (Undeveloped / Unknown)": [
+    {
+     "key": "fa0f0a1a0852",
+     "km": 37.1,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      23.13346,
+      63.83868
+     ],
+     "b": [
+      22.69659,
+      63.682
+     ]
+    }
+   ],
+   "037: Pietarsaari – Oravainen (Undeveloped / Unknown)": [
+    {
+     "key": "d0e7b85822c7",
+     "km": 61.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.69659,
+      63.682
+     ],
+     "b": [
+      22.37834,
+      63.30046
+     ]
+    }
+   ],
+   "038: Oravainen – Vaasa (Undeveloped / Unknown)": [
+    {
+     "key": "a4559d2097c5",
+     "km": 75.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      22.37834,
+      63.30046
+     ],
+     "b": [
+      21.60443,
+      63.10114
+     ]
+    }
+   ],
+   "039: Vaasa – Malax (Partially Developed + Signed)": [
+    {
+     "key": "ce10528bceaf",
+     "km": 27.8,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.60442,
+      63.10117
+     ],
+     "b": [
+      21.57088,
+      62.93735
+     ]
+    }
+   ],
+   "040: Malax – Närpes (Partially Developed + Signed)": [
+    {
+     "key": "c2a9af1d4b56",
+     "km": 79.2,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.57088,
+      62.93735
+     ],
+     "b": [
+      21.33711,
+      62.47282
+     ]
+    }
+   ],
+   "041: Närpes – Christinestad (Partially Developed + Signed)": [
+    {
+     "key": "7f08423d4d8c",
+     "km": 36.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.33711,
+      62.47282
+     ],
+     "b": [
+      21.37126,
+      62.27614
+     ]
+    }
+   ],
+   "042: Christinestad – Merikarvia (Partially Developed + Signed)": [
+    {
+     "key": "2dc8ae841806",
+     "km": 65.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.37126,
+      62.27614
+     ],
+     "b": [
+      21.50029,
+      61.8582
+     ]
+    }
+   ],
+   "043: Merikarvia – Yyteri (Partially Developed + Signed)": [
+    {
+     "key": "46dae8fe03b0",
+     "km": 48.3,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.50029,
+      61.8582
+     ],
+     "b": [
+      21.52046,
+      61.5696
+     ]
+    }
+   ],
+   "044: Yyteri – Pori (Developed + Signed)": [
+    {
+     "key": "563f387119e7",
+     "km": 21.3,
+     "desc": "Developed + Signed",
+     "a": [
+      21.52046,
+      61.5696
+     ],
+     "b": [
+      21.7995,
+      61.48996
+     ]
+    }
+   ],
+   "045: Pori – Eurajoki (Developed + Signed)": [
+    {
+     "key": "02e0cb9ad438",
+     "km": 57.5,
+     "desc": "Developed + Signed",
+     "a": [
+      21.7995,
+      61.48996
+     ],
+     "b": [
+      21.73033,
+      61.2018
+     ]
+    }
+   ],
+   "046: Eurajoki – Rauma (Developed + Signed)": [
+    {
+     "key": "912898584248",
+     "km": 25.6,
+     "desc": "Developed + Signed",
+     "a": [
+      21.73033,
+      61.2018
+     ],
+     "b": [
+      21.49601,
+      61.13327
+     ]
+    }
+   ],
+   "047: Rauma – Uusikaupunki (Developed + Signed)": [
+    {
+     "key": "9b62717ec826",
+     "km": 50.9,
+     "desc": "Developed + Signed",
+     "a": [
+      21.49601,
+      61.13327
+     ],
+     "b": [
+      21.41137,
+      60.799
+     ]
+    }
+   ],
+   "048: Uusikaupunki – Mynämäki (Developed + Signed)": [
+    {
+     "key": "4bb29c1f180f",
+     "km": 49.4,
+     "desc": "Developed + Signed",
+     "a": [
+      21.41137,
+      60.799
+     ],
+     "b": [
+      21.98868,
+      60.67832
+     ]
+    }
+   ],
+   "049: Mynämäki – Askainen (Developed + Signed)": [
+    {
+     "key": "c61eb0072930",
+     "km": 16.9,
+     "desc": "Developed + Signed",
+     "a": [
+      21.98868,
+      60.67832
+     ],
+     "b": [
+      21.86813,
+      60.57409
+     ]
+    }
+   ],
+   "050: Askainen – Turku (Developed + Signed)": [
+    {
+     "key": "bda80625b638",
+     "km": 42.7,
+     "desc": "Developed + Signed",
+     "a": [
+      21.86813,
+      60.57409
+     ],
+     "b": [
+      22.27072,
+      60.44928
+     ]
+    }
+   ],
+   "051: Turku – Paimio (Developed + Signed)": [
+    {
+     "key": "2c07d7df23b1",
+     "km": 28.6,
+     "desc": "Developed + Signed",
+     "a": [
+      22.27072,
+      60.44928
+     ],
+     "b": [
+      22.69178,
+      60.45474
+     ]
+    }
+   ],
+   "052: Paimio – Salo (Developed + Signed)": [
+    {
+     "key": "8d52145682d5",
+     "km": 28.9,
+     "desc": "Developed + Signed",
+     "a": [
+      22.69178,
+      60.45474
+     ],
+     "b": [
+      23.12442,
+      60.38351
+     ]
+    }
+   ],
+   "053: Salo – Matilda (Developed + Signed)": [
+    {
+     "key": "1e5f4ee07834",
+     "km": 25.6,
+     "desc": "Developed + Signed",
+     "a": [
+      23.12442,
+      60.38351
+     ],
+     "b": [
+      22.90906,
+      60.21703
+     ]
+    }
+   ],
+   "054: Matilda – Ekenäs (Developed + Signed)": [
+    {
+     "key": "23c04eaea43e",
+     "km": 51.5,
+     "desc": "Developed + Signed",
+     "a": [
+      22.90906,
+      60.21703
+     ],
+     "b": [
+      23.43529,
+      59.97848
+     ]
+    }
+   ],
+   "055: Ekenäs – Ingå (Developed + Signed)": [
+    {
+     "key": "139dd64897c2",
+     "km": 42.1,
+     "desc": "Developed + Signed",
+     "a": [
+      23.43529,
+      59.97848
+     ],
+     "b": [
+      24.00471,
+      60.04562
+     ]
+    }
+   ],
+   "056: Ingå – Kirkkonummi (Developed + Signed)": [
+    {
+     "key": "4697ef277685",
+     "km": 40.4,
+     "desc": "Developed + Signed",
+     "a": [
+      24.00471,
+      60.04562
+     ],
+     "b": [
+      24.44032,
+      60.12379
+     ]
+    }
+   ],
+   "057: Kirkkonummi – Helsinki (Developed + Signed)": [
+    {
+     "key": "090206adc049",
+     "km": 44.7,
+     "desc": "Developed + Signed",
+     "a": [
+      24.44032,
+      60.12379
+     ],
+     "b": [
+      24.95253,
+      60.16763
+     ]
+    }
+   ],
+   "058: Helsinki – Porvoo (Partially Developed + Signed)": [
+    {
+     "key": "9c41ffc7f408",
+     "km": 65.0,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      24.95256,
+      60.16769
+     ],
+     "b": [
+      25.66069,
+      60.39213
+     ]
+    }
+   ],
+   "059: Porvoo – Loviisa (Partially Developed + Signed)": [
+    {
+     "key": "ea39ba3b6cfe",
+     "km": 50.6,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      25.66069,
+      60.39213
+     ],
+     "b": [
+      26.22575,
+      60.45409
+     ]
+    }
+   ],
+   "060: Loviisa – Kotka (Partially Developed + Signed)": [
+    {
+     "key": "c71228bba3bc",
+     "km": 62.0,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      26.22575,
+      60.45409
+     ],
+     "b": [
+      26.94295,
+      60.46846
+     ]
+    }
+   ],
+   "061: Kotka – Hamina (Partially Developed + Signed)": [
+    {
+     "key": "d8d5a46ae312",
+     "km": 30.5,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      26.94295,
+      60.46846
+     ],
+     "b": [
+      27.19839,
+      60.56467
+     ]
+    }
+   ],
+   "062: Hamina – Vaalimaa (Partially Developed + Signed)": [
+    {
+     "key": "7ce5536b8e6d",
+     "km": 49.3,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      27.19839,
+      60.56467
+     ],
+     "b": [
+      27.87336,
+      60.60473
+     ]
+    }
+   ],
+   "063: Vaalimaa – Vyborg (Undeveloped / Unknown)": [
+    {
+     "key": "b7be5ada208f",
+     "km": 56.3,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      27.87337,
+      60.60477
+     ],
+     "b": [
+      28.7489,
+      60.71372
+     ]
+    }
+   ],
+   "064: Vyborg – St Petersburg (Undeveloped / Unknown)": [
+    {
+     "key": "360e2678c1eb",
+     "km": 182.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      28.75678,
+      60.71399
+     ],
+     "b": [
+      30.33505,
+      59.93413
+     ]
+    }
+   ],
+   "065: St Petersburg – Narva (Undeveloped / Unknown)": [
+    {
+     "key": "0167beec675d",
+     "km": 188.4,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      30.33505,
+      59.93413
+     ],
+     "b": [
+      28.21881,
+      59.37155
+     ]
+    }
+   ],
+   "066: Narva – Silamäe (Developed + Signed)": [
+    {
+     "key": "ecd3207b725e",
+     "km": 36.4,
+     "desc": "Developed + Signed",
+     "a": [
+      28.19642,
+      59.37617
+     ],
+     "b": [
+      27.77335,
+      59.39267
+     ]
+    }
+   ],
+   "067: Silamäe – Aseri alevik (Partially Developed + Signed)": [
+    {
+     "key": "177fd3a40a4a",
+     "km": 66.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      27.77335,
+      59.39267
+     ],
+     "b": [
+      26.85831,
+      59.44992
+     ]
+    }
+   ],
+   "068: Aseri alevik – Karula (Developed + Signed)": [
+    {
+     "key": "a489b7361726",
+     "km": 48.4,
+     "desc": "Developed + Signed",
+     "a": [
+      26.85831,
+      59.44992
+     ],
+     "b": [
+      26.23301,
+      59.53848
+     ]
+    }
+   ],
+   "069: Vosu – Karula (Developed + Signed)": [
+    {
+     "key": "4545a6f0e8ec",
+     "km": 28.1,
+     "desc": "Developed + Signed",
+     "a": [
+      26.23301,
+      59.53848
+     ],
+     "b": [
+      25.97055,
+      59.57596
+     ]
+    }
+   ],
+   "070: Loksa – Vosu (Developed + Signed)": [
+    {
+     "key": "00f93a286cb0",
+     "km": 44.3,
+     "desc": "Developed + Signed",
+     "a": [
+      25.97055,
+      59.57596
+     ],
+     "b": [
+      25.72143,
+      59.58121
+     ]
+    }
+   ],
+   "071: Haavakannu – Loksa (Developed + Signed)": [
+    {
+     "key": "2b25db4bbbdd",
+     "km": 48.7,
+     "desc": "Developed + Signed",
+     "a": [
+      25.72143,
+      59.58121
+     ],
+     "b": [
+      25.29453,
+      59.46916
+     ]
+    }
+   ],
+   "072: Tallinn – Haavakannu (Developed + Signed)": [
+    {
+     "key": "78ed8d916335",
+     "km": 42.1,
+     "desc": "Developed + Signed",
+     "a": [
+      25.29453,
+      59.46916
+     ],
+     "b": [
+      24.73716,
+      59.44075
+     ]
+    }
+   ],
+   "073: Tallinn – Paldiski (Partially Developed + Signed)": [
+    {
+     "key": "a36c1e4ae938",
+     "km": 54.0,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      24.73716,
+      59.44075
+     ],
+     "b": [
+      24.10436,
+      59.34021
+     ]
+    }
+   ],
+   "074: Paldiski – Nõva küla (Developed + Signed)": [
+    {
+     "key": "4a26b833493c",
+     "km": 48.3,
+     "desc": "Developed + Signed",
+     "a": [
+      24.10436,
+      59.34021
+     ],
+     "b": [
+      23.68668,
+      59.2234
+     ]
+    }
+   ],
+   "075: Nõva küla – Ridala Parish (Partially Developed + Signed)": [
+    {
+     "key": "8ac51e6fd2c6",
+     "km": 55.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      23.68668,
+      59.2234
+     ],
+     "b": [
+      23.42303,
+      58.90642
+     ]
+    }
+   ],
+   "076: Pühalepa Parish – Kõrgessaare (Developed + Signed)": [
+    {
+     "key": "dd1714afd0d2",
+     "km": 42.7,
+     "desc": "Developed + Signed",
+     "a": [
+      23.048,
+      58.86633
+     ],
+     "b": [
+      22.4827,
+      58.97376
+     ]
+    }
+   ],
+   "077: Kõrgessaare – Emmaste Parish (Developed + Signed)": [
+    {
+     "key": "ca0abd745ea2",
+     "km": 43.6,
+     "desc": "Developed + Signed",
+     "a": [
+      22.4827,
+      58.97376
+     ],
+     "b": [
+      22.5218,
+      58.69132
+     ]
+    }
+   ],
+   "078: Leisi Parish – Mustjala küla (Developed + Signed)": [
+    {
+     "key": "983b538f5201",
+     "km": 51.0,
+     "desc": "Developed + Signed",
+     "a": [
+      22.71736,
+      58.59168
+     ],
+     "b": [
+      22.23724,
+      58.46242
+     ]
+    }
+   ],
+   "079: Mustjala küla – Kihelkonna Parish (Developed + Signed)": [
+    {
+     "key": "73b1b89c7abe",
+     "km": 35.7,
+     "desc": "Developed + Signed",
+     "a": [
+      22.23724,
+      58.46242
+     ],
+     "b": [
+      22.04411,
+      58.36277
+     ]
+    }
+   ],
+   "080: Kihelkonna Parish – Kuressaare (Developed + Signed)": [
+    {
+     "key": "508018765c58",
+     "km": 62.4,
+     "desc": "Developed + Signed",
+     "a": [
+      22.04411,
+      58.36277
+     ],
+     "b": [
+      22.48659,
+      58.25358
+     ]
+    }
+   ],
+   "081: Kuressaare – Orissaare (Developed + Signed)": [
+    {
+     "key": "a1cc2755b573",
+     "km": 70.0,
+     "desc": "Developed + Signed",
+     "a": [
+      22.48659,
+      58.25358
+     ],
+     "b": [
+      23.06658,
+      58.5561
+     ]
+    }
+   ],
+   "082: Orissaare – Muhu (Developed + Signed)": [
+    {
+     "key": "317bf9b699d3",
+     "km": 40.9,
+     "desc": "Developed + Signed",
+     "a": [
+      23.06658,
+      58.5561
+     ],
+     "b": [
+      23.39415,
+      58.57308
+     ]
+    }
+   ],
+   "083: Hanila – Tõstamaa (Developed + Signed)": [
+    {
+     "key": "2912db18821a",
+     "km": 50.4,
+     "desc": "Developed + Signed",
+     "a": [
+      23.50852,
+      58.57484
+     ],
+     "b": [
+      23.99448,
+      58.33451
+     ]
+    }
+   ],
+   "084: Tõstamaa – Pärnu (Developed + Signed)": [
+    {
+     "key": "c3e8e0737aac",
+     "km": 48.1,
+     "desc": "Developed + Signed",
+     "a": [
+      23.99448,
+      58.33451
+     ],
+     "b": [
+      24.50319,
+      58.38791
+     ]
+    }
+   ],
+   "085: Pärnu – Ainaži (Developed + Signed)": [
+    {
+     "key": "c7227a853ec3",
+     "km": 66.5,
+     "desc": "Developed + Signed",
+     "a": [
+      24.50319,
+      58.38791
+     ],
+     "b": [
+      24.36126,
+      57.87468
+     ]
+    }
+   ],
+   "086: Ainaži – Salacgrīva (Partially Developed + Signed)": [
+    {
+     "key": "39e5f5e1106d",
+     "km": 14.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      24.36215,
+      57.87685
+     ],
+     "b": [
+      24.36157,
+      57.75585
+     ]
+    }
+   ],
+   "087: Salacgrīva – Saulkrasti (Partially Developed + Signed)": [
+    {
+     "key": "7a824219087b",
+     "km": 75.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      24.36157,
+      57.75585
+     ],
+     "b": [
+      24.41502,
+      57.25656
+     ]
+    }
+   ],
+   "088: Saulkrasti – Riga, Latvia (Developed + Signed)": [
+    {
+     "key": "b6566b585b00",
+     "km": 52.0,
+     "desc": "Developed + Signed",
+     "a": [
+      24.41502,
+      57.25656
+     ],
+     "b": [
+      24.08941,
+      56.95036
+     ]
+    }
+   ],
+   "089: Riga, Latvia – Jūrmala (Developed + Signed)": [
+    {
+     "key": "fac776a50c4a",
+     "km": 21.4,
+     "desc": "Developed + Signed",
+     "a": [
+      24.08932,
+      56.95042
+     ],
+     "b": [
+      23.77632,
+      56.97049
+     ]
+    }
+   ],
+   "090: Jūrmala – Klapkalnciems (Developed + Signed)": [
+    {
+     "key": "2db1c233efb4",
+     "km": 28.5,
+     "desc": "Developed + Signed",
+     "a": [
+      23.77632,
+      56.97049
+     ],
+     "b": [
+      23.37854,
+      57.04168
+     ]
+    }
+   ],
+   "091: Klapkalnciems – Roja (Partially Developed + Signed)": [
+    {
+     "key": "23352261d719",
+     "km": 66.4,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      23.36948,
+      57.04461
+     ],
+     "b": [
+      22.79961,
+      57.50742
+     ]
+    }
+   ],
+   "092: Roja – Kolka (Partially Developed + Signed)": [
+    {
+     "key": "1f0ef694a064",
+     "km": 34.0,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      22.80192,
+      57.50564
+     ],
+     "b": [
+      22.59605,
+      57.75173
+     ]
+    }
+   ],
+   "093: Kolka – Jaunupe (Partially Developed + Signed)": [
+    {
+     "key": "1e648bd6a8cf",
+     "km": 58.6,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      22.59405,
+      57.75493
+     ],
+     "b": [
+      21.72012,
+      57.53649
+     ]
+    }
+   ],
+   "094: Jaunupe – Ventspils (Developed + Signed)": [
+    {
+     "key": "3c2c9db9ccb8",
+     "km": 22.6,
+     "desc": "Developed + Signed",
+     "a": [
+      21.72669,
+      57.54006
+     ],
+     "b": [
+      21.57155,
+      57.39843
+     ]
+    }
+   ],
+   "095: Ventspils – Pāvilosta (Partially Developed + Signed)": [
+    {
+     "key": "97b9dcbb00db",
+     "km": 70.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.57155,
+      57.39843
+     ],
+     "b": [
+      21.18429,
+      56.88764
+     ]
+    }
+   ],
+   "096: Pāvilosta – Liepaja (Partially Developed + Signed)": [
+    {
+     "key": "f7e344ae3e98",
+     "km": 55.8,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      21.18414,
+      56.88763
+     ],
+     "b": [
+      21.00606,
+      56.48355
+     ]
+    }
+   ],
+   "097: Liepaja – Butinge (Partially Developed + Not Signed)": [
+    {
+     "key": "86a843490412",
+     "km": 57.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      21.00606,
+      56.48355
+     ],
+     "b": [
+      21.12262,
+      56.07788
+     ]
+    }
+   ],
+   "098: Butinge – Klaipeda (Partially Developed + Not Signed)": [
+    {
+     "key": "3e1a5cd177dc",
+     "km": 47.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      21.12262,
+      56.07788
+     ],
+     "b": [
+      21.13285,
+      55.71069
+     ]
+    }
+   ],
+   "099: Klaipeda – Neringa municipality (Developed + Not Signed)": [
+    {
+     "key": "c445cd5c7d36",
+     "km": 57.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      21.13285,
+      55.71069
+     ],
+     "b": [
+      20.96427,
+      55.28008
+     ]
+    }
+   ],
+   "100: Neringa municipality – Kaliningrad (Undeveloped / Unknown)": [
+    {
+     "key": "2cc4b6950c98",
+     "km": 177.5,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      21.00792,
+      55.30322
+     ],
+     "b": [
+      20.50928,
+      54.71134
+     ]
+    }
+   ],
+   "101: Kaliningrad – Gronowo (Undeveloped / Unknown)": [
+    {
+     "key": "72a769351932",
+     "km": 53.7,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      20.5095,
+      54.71147
+     ],
+     "b": [
+      19.89607,
+      54.43313
+     ]
+    }
+   ],
+   "102: Gronowo – Elbląg (Undeveloped / Unknown)": [
+    {
+     "key": "7e8b92f70ad3",
+     "km": 56.8,
+     "desc": "Undeveloped / Unknown",
+     "a": [
+      19.89495,
+      54.43216
+     ],
+     "b": [
+      19.38812,
+      54.17306
+     ]
+    }
+   ],
+   "103: Elbląg – Mikoszewo (Developed + Signed)": [
+    {
+     "key": "9d4047ef5bfd",
+     "km": 51.0,
+     "desc": "Developed + Signed",
+     "a": [
+      19.38812,
+      54.17306
+     ],
+     "b": [
+      18.94653,
+      54.33396
+     ]
+    }
+   ],
+   "104: Mikoszewo – Gdansk, Poland (Developed + Signed)": [
+    {
+     "key": "88f1472ca809",
+     "km": 22.8,
+     "desc": "Developed + Signed",
+     "a": [
+      18.94619,
+      54.33399
+     ],
+     "b": [
+      18.64832,
+      54.34875
+     ]
+    }
+   ],
+   "105: Gdansk, Poland – Gdynia (Developed + Signed)": [
+    {
+     "key": "dba3c6140202",
+     "km": 25.0,
+     "desc": "Developed + Signed",
+     "a": [
+      18.64832,
+      54.34875
+     ],
+     "b": [
+      18.54547,
+      54.51705
+     ]
+    }
+   ],
+   "106: Gdynia – Sławoszyno (Developed + Signed)": [
+    {
+     "key": "c2ecd36f6ca3",
+     "km": 57.1,
+     "desc": "Developed + Signed",
+     "a": [
+      18.54547,
+      54.51705
+     ],
+     "b": [
+      18.19913,
+      54.78385
+     ]
+    }
+   ],
+   "107: Sławoszyno – Leba (Developed + Signed)": [
+    {
+     "key": "c519d3716e69",
+     "km": 61.0,
+     "desc": "Developed + Signed",
+     "a": [
+      18.19913,
+      54.78385
+     ],
+     "b": [
+      17.5507,
+      54.75457
+     ]
+    }
+   ],
+   "108: Leba – Rowy (Partially Developed + Signed)": [
+    {
+     "key": "751c6e056a73",
+     "km": 57.9,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      17.5507,
+      54.75457
+     ],
+     "b": [
+      17.05194,
+      54.66459
+     ]
+    }
+   ],
+   "109: Rowy – Ustka (Developed + Signed)": [
+    {
+     "key": "0b57f9d4c951",
+     "km": 20.6,
+     "desc": "Developed + Signed",
+     "a": [
+      17.05194,
+      54.66459
+     ],
+     "b": [
+      16.8566,
+      54.57943
+     ]
+    }
+   ],
+   "110: Ustka – Darłowo (Developed + Signed)": [
+    {
+     "key": "4985ba67431a",
+     "km": 46.6,
+     "desc": "Developed + Signed",
+     "a": [
+      16.8566,
+      54.57943
+     ],
+     "b": [
+      16.41054,
+      54.42097
+     ]
+    }
+   ],
+   "111: Darłowo – Mielno (Developed + Signed)": [
+    {
+     "key": "3606f77a5f8d",
+     "km": 41.7,
+     "desc": "Developed + Signed",
+     "a": [
+      16.40983,
+      54.42118
+     ],
+     "b": [
+      16.05337,
+      54.25843
+     ]
+    }
+   ],
+   "112: Mielno – Kołobrzeg (Developed + Signed)": [
+    {
+     "key": "38621f21fb28",
+     "km": 35.3,
+     "desc": "Developed + Signed",
+     "a": [
+      16.05337,
+      54.25843
+     ],
+     "b": [
+      15.55906,
+      54.18238
+     ]
+    }
+   ],
+   "113: Kołobrzeg – Dziwnówek (Developed + Signed)": [
+    {
+     "key": "ffd1689d172e",
+     "km": 59.6,
+     "desc": "Developed + Signed",
+     "a": [
+      15.56225,
+      54.18506
+     ],
+     "b": [
+      14.80735,
+      54.03272
+     ]
+    }
+   ],
+   "114: Dziwnówek – Świnoujście Port (Developed + Signed)": [
+    {
+     "key": "f3464ed8217b",
+     "km": 52.9,
+     "desc": "Developed + Signed",
+     "a": [
+      14.80735,
+      54.03272
+     ],
+     "b": [
+      14.22483,
+      53.92698
+     ]
+    }
+   ],
+   "115: Świnoujście Port – Wolgast (Partially Developed + Signed)": [
+    {
+     "key": "a5192ecfb4c0",
+     "km": 40.6,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      14.22494,
+      53.9272
+     ],
+     "b": [
+      13.77985,
+      54.0546
+     ]
+    }
+   ],
+   "116: Wolgast – University and Hanseatic City of Greifswald (Developed + Signed)": [
+    {
+     "key": "f614b0bdf900",
+     "km": 51.6,
+     "desc": "Developed + Signed",
+     "a": [
+      13.79007,
+      54.05531
+     ],
+     "b": [
+      13.37942,
+      54.0987
+     ]
+    }
+   ],
+   "117: University and Hanseatic City of Greifswald – Hanseatic town Stralsund (Partially Developed + Signed)": [
+    {
+     "key": "81d28721fa1b",
+     "km": 38.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      13.37955,
+      54.0987
+     ],
+     "b": [
+      13.14049,
+      54.32272
+     ]
+    }
+   ],
+   "118: Hanseatic town Stralsund – Putbus (Partially Developed + Not Signed)": [
+    {
+     "key": "017445e3eec6",
+     "km": 43.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      13.10615,
+      54.30572
+     ],
+     "b": [
+      13.47441,
+      54.35334
+     ]
+    }
+   ],
+   "119: Putbus – Ostseebad Binz (Partially Developed + Not Signed)": [
+    {
+     "key": "d1ca23417758",
+     "km": 49.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      13.47441,
+      54.35334
+     ],
+     "b": [
+      13.59784,
+      54.40447
+     ]
+    }
+   ],
+   "120: Ostseebad Binz – Cape Arkona (Partially Developed + Not Signed)": [
+    {
+     "key": "292e69a96cec",
+     "km": 65.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      13.59784,
+      54.40447
+     ],
+     "b": [
+      13.43263,
+      54.68019
+     ]
+    }
+   ],
+   "121: Cape Arkona – Gingst (Partially Developed + Not Signed)": [
+    {
+     "key": "28f9fb712376",
+     "km": 64.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      13.43263,
+      54.68019
+     ],
+     "b": [
+      13.21523,
+      54.44239
+     ]
+    }
+   ],
+   "122: Gingst – Hanseatic town Stralsund (Partially Developed + Not Signed)": [
+    {
+     "key": "4117f0d721a8",
+     "km": 47.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      13.21463,
+      54.44232
+     ],
+     "b": [
+      13.10615,
+      54.30571
+     ]
+    }
+   ],
+   "123: Hanseatic town Stralsund – Zingst (Partially Developed + Signed)": [
+    {
+     "key": "ed6e2b57f2a8",
+     "km": 56.1,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      13.10592,
+      54.30557
+     ],
+     "b": [
+      12.66337,
+      54.43699
+     ]
+    }
+   ],
+   "124: Zingst – Rostock (Partially Developed + Signed)": [
+    {
+     "key": "f77b5cd8fd96",
+     "km": 64.2,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      12.66337,
+      54.43699
+     ],
+     "b": [
+      12.09269,
+      54.17679
+     ]
+    }
+   ],
+   "125: Rostock – Wismar (Developed + Signed)": [
+    {
+     "key": "548f042adb54",
+     "km": 69.9,
+     "desc": "Developed + Signed",
+     "a": [
+      12.09269,
+      54.17679
+     ],
+     "b": [
+      11.45779,
+      53.89348
+     ]
+    }
+   ],
+   "126: Wismar – Travemünde-Priwall (Developed + Signed)": [
+    {
+     "key": "8265111a45c3",
+     "km": 55.2,
+     "desc": "Developed + Signed",
+     "a": [
+      11.45779,
+      53.89348
+     ],
+     "b": [
+      10.87265,
+      53.95851
+     ]
+    }
+   ],
+   "127: Travemünde-Priwall – Neustadt in Holstein (Developed + Not Signed)": [
+    {
+     "key": "0d409e9d6f8e",
+     "km": 26.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      10.87265,
+      53.95851
+     ],
+     "b": [
+      10.80842,
+      54.10619
+     ]
+    }
+   ],
+   "128: Neustadt in Holstein – Großenbrode (Developed + Not Signed)": [
+    {
+     "key": "b82eea97a3f6",
+     "km": 66.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      10.80842,
+      54.10619
+     ],
+     "b": [
+      11.10961,
+      54.39657
+     ]
+    }
+   ],
+   "129: Großenbrode – Puttgarden (Developed + Not Signed)": [
+    {
+     "key": "1e315d9c2cc0",
+     "km": 32.2,
+     "desc": "Developed + Not Signed",
+     "a": [
+      11.10961,
+      54.39657
+     ],
+     "b": [
+      11.21034,
+      54.49276
+     ]
+    }
+   ],
+   "130: Puttgarden – Großenbrode (Developed + Not Signed)": [
+    {
+     "key": "d7affb251b8a",
+     "km": 38.0,
+     "desc": "Developed + Not Signed",
+     "a": [
+      11.21032,
+      54.49269
+     ],
+     "b": [
+      11.10924,
+      54.39681
+     ]
+    }
+   ],
+   "131: Großenbrode – Oldenburg (Holstein) (Developed + Not Signed)": [
+    {
+     "key": "ce126038bd37",
+     "km": 32.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      11.10918,
+      54.39672
+     ],
+     "b": [
+      10.88199,
+      54.29114
+     ]
+    }
+   ],
+   "132: Oldenburg (Holstein) – Schönberger Strand (Developed + Not Signed)": [
+    {
+     "key": "9f14d3619127",
+     "km": 42.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      10.88199,
+      54.29114
+     ],
+     "b": [
+      10.4094,
+      54.41634
+     ]
+    }
+   ],
+   "133: Schönberger Strand – Kiel (Developed + Not Signed)": [
+    {
+     "key": "6ba354a96b20",
+     "km": 30.8,
+     "desc": "Developed + Not Signed",
+     "a": [
+      10.4094,
+      54.41634
+     ],
+     "b": [
+      10.13363,
+      54.31538
+     ]
+    }
+   ],
+   "134: Kiel – Eckernförde (Developed + Not Signed)": [
+    {
+     "key": "bbff05770466",
+     "km": 47.0,
+     "desc": "Developed + Not Signed",
+     "a": [
+      10.13363,
+      54.31538
+     ],
+     "b": [
+      9.83901,
+      54.47376
+     ]
+    }
+   ],
+   "135: Eckernförde – Kappeln (Developed + Not Signed)": [
+    {
+     "key": "354f533c7c4b",
+     "km": 44.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      9.83901,
+      54.47376
+     ],
+     "b": [
+      9.93604,
+      54.66343
+     ]
+    }
+   ],
+   "136: Kappeln – Padborg (Developed + Not Signed)": [
+    {
+     "key": "3e0fa7773872",
+     "km": 79.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      9.93604,
+      54.66343
+     ],
+     "b": [
+      9.40705,
+      54.84221
+     ]
+    }
+   ],
+   "137: Padborg – Sønderborg (Developed + Signed)": [
+    {
+     "key": "0351338a2b97",
+     "km": 33.4,
+     "desc": "Developed + Signed",
+     "a": [
+      9.40711,
+      54.84219
+     ],
+     "b": [
+      9.78511,
+      54.91116
+     ]
+    }
+   ],
+   "138: Sønderborg – Fynshav, Augustenborg (Developed + Signed)": [
+    {
+     "key": "715a47a5d2a1",
+     "km": 29.6,
+     "desc": "Developed + Signed",
+     "a": [
+      9.78511,
+      54.91116
+     ],
+     "b": [
+      9.98555,
+      54.9941
+     ]
+    }
+   ],
+   "139: Søby – Aeroskobing (Developed + Signed)": [
+    {
+     "key": "ad535a70f53f",
+     "km": 17.5,
+     "desc": "Developed + Signed",
+     "a": [
+      10.25973,
+      54.94166
+     ],
+     "b": [
+      10.41272,
+      54.89153
+     ]
+    }
+   ],
+   "140: Svendborg – Nakskov (Developed + Signed)": [
+    {
+     "key": "44cc531db2b3",
+     "km": 60.9,
+     "desc": "Developed + Signed",
+     "a": [
+      10.61479,
+      55.05777
+     ],
+     "b": [
+      11.1399,
+      54.82849
+     ]
+    }
+   ],
+   "141: Nakskov – Rødbyhavn (Developed + Signed)": [
+    {
+     "key": "dc7b4b19d37c",
+     "km": 49.5,
+     "desc": "Developed + Signed",
+     "a": [
+      11.1399,
+      54.82849
+     ],
+     "b": [
+      11.35182,
+      54.65733
+     ]
+    }
+   ],
+   "142: Rødbyhavn – Maribo (Partially Developed + Signed)": [
+    {
+     "key": "301c5f7713fd",
+     "km": 23.5,
+     "desc": "Partially Developed + Signed",
+     "a": [
+      11.35182,
+      54.65733
+     ],
+     "b": [
+      11.50006,
+      54.77896
+     ]
+    }
+   ],
+   "143: Maribo – Nykøbing Falster (Developed + Signed)": [
+    {
+     "key": "eaf37697d43c",
+     "km": 32.3,
+     "desc": "Developed + Signed",
+     "a": [
+      11.50006,
+      54.77896
+     ],
+     "b": [
+      11.88799,
+      54.76597
+     ]
+    }
+   ],
+   "144: Nykøbing Falster – Stubbekøbing (Developed + Signed)": [
+    {
+     "key": "210118186678",
+     "km": 37.6,
+     "desc": "Developed + Signed",
+     "a": [
+      11.88799,
+      54.76597
+     ],
+     "b": [
+      12.04331,
+      54.89139
+     ]
+    }
+   ],
+   "145: Stubbekøbing – Møns Klint (Developed + Signed)": [
+    {
+     "key": "34ea514f2558",
+     "km": 54.3,
+     "desc": "Developed + Signed",
+     "a": [
+      12.04331,
+      54.89139
+     ],
+     "b": [
+      12.54607,
+      54.96528
+     ]
+    }
+   ],
+   "146: Møns Klint – Stege (Developed + Signed)": [
+    {
+     "key": "beeb2e9338df",
+     "km": 21.4,
+     "desc": "Developed + Signed",
+     "a": [
+      12.54607,
+      54.96528
+     ],
+     "b": [
+      12.28655,
+      54.98506
+     ]
+    }
+   ],
+   "147: Rødvig – Stege (Developed + Signed)": [
+    {
+     "key": "7dffe1e4b615",
+     "km": 69.7,
+     "desc": "Developed + Signed",
+     "a": [
+      12.37989,
+      55.25551
+     ],
+     "b": [
+      12.27793,
+      54.98044
+     ]
+    }
+   ],
+   "148: Køge – Rødvig (Developed + Signed)": [
+    {
+     "key": "17d985e3b849",
+     "km": 38.0,
+     "desc": "Developed + Signed",
+     "a": [
+      12.18237,
+      55.45608
+     ],
+     "b": [
+      12.37989,
+      55.25551
+     ]
+    }
+   ],
+   "149: Køge – Copenhagen (Developed + Signed)": [
+    {
+     "key": "ef83c78e9d61",
+     "km": 55.6,
+     "desc": "Developed + Signed",
+     "a": [
+      12.18237,
+      55.45608
+     ],
+     "b": [
+      12.56486,
+      55.67112
+     ]
+    }
+   ],
+   "150: Malmö – Skanör (Developed + Not Signed)": [
+    {
+     "key": "086c09659c6d",
+     "km": 46.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      12.99904,
+      55.6093
+     ],
+     "b": [
+      12.84882,
+      55.41938
+     ]
+    }
+   ],
+   "151: Skanör – Trelleborg (Partially Developed + Not Signed)": [
+    {
+     "key": "0667c5e97a16",
+     "km": 31.6,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      12.84882,
+      55.41938
+     ],
+     "b": [
+      13.15836,
+      55.3724
+     ]
+    }
+   ],
+   "152: Trelleborg – Ystad (Developed + Not Signed)": [
+    {
+     "key": "8c382c0f4ce7",
+     "km": 47.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      13.15836,
+      55.3724
+     ],
+     "b": [
+      13.8239,
+      55.42686
+     ]
+    }
+   ],
+   "153: Rønne – Allinge (Developed + Not Signed)": [
+    {
+     "key": "14edc890240a",
+     "km": 25.0,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.69128,
+      55.10097
+     ],
+     "b": [
+      14.79616,
+      55.27617
+     ]
+    }
+   ],
+   "154: Allinge – Svaneke (Developed + Not Signed)": [
+    {
+     "key": "fc9502d9700c",
+     "km": 29.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.79616,
+      55.27617
+     ],
+     "b": [
+      15.14426,
+      55.13679
+     ]
+    }
+   ],
+   "155: Svaneke – Dueodde (Developed + Not Signed)": [
+    {
+     "key": "1f131a5a0c53",
+     "km": 19.4,
+     "desc": "Developed + Not Signed",
+     "a": [
+      15.14426,
+      55.13679
+     ],
+     "b": [
+      15.07468,
+      55.00159
+     ]
+    }
+   ],
+   "156: Dueodde – Rønne (Developed + Not Signed)": [
+    {
+     "key": "88497220d9f8",
+     "km": 29.3,
+     "desc": "Developed + Not Signed",
+     "a": [
+      15.07468,
+      55.00159
+     ],
+     "b": [
+      14.69128,
+      55.10097
+     ]
+    }
+   ],
+   "157: Ystad – Simrishamn (Developed + Not Signed)": [
+    {
+     "key": "d68c16352561",
+     "km": 53.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      13.8239,
+      55.42686
+     ],
+     "b": [
+      14.3506,
+      55.55388
+     ]
+    }
+   ],
+   "158: Simrishamn – Brösarp (Developed + Not Signed)": [
+    {
+     "key": "ec39db506cc3",
+     "km": 49.4,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.35061,
+      55.55388
+     ],
+     "b": [
+      14.09997,
+      55.72614
+     ]
+    }
+   ],
+   "159: Brösarp – Kristianstad (Developed + Not Signed)": [
+    {
+     "key": "70448aea0fca",
+     "km": 53.0,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.10367,
+      55.72521
+     ],
+     "b": [
+      14.15293,
+      56.03068
+     ]
+    }
+   ],
+   "160: Kristianstad – Sölvesborg (Developed + Not Signed)": [
+    {
+     "key": "83e3b4151c80",
+     "km": 33.1,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.15291,
+      56.03063
+     ],
+     "b": [
+      14.58226,
+      56.05011
+     ]
+    }
+   ],
+   "161: Sölvesborg – Karlshamn (Developed + Not Signed)": [
+    {
+     "key": "b39220c96144",
+     "km": 32.9,
+     "desc": "Developed + Not Signed",
+     "a": [
+      14.58226,
+      56.05011
+     ],
+     "b": [
+      14.86609,
+      56.16489
+     ]
+    }
+   ],
+   "162: Karlshamn – Karlskrona (Partially Developed + Not Signed)": [
+    {
+     "key": "80d1cc50651d",
+     "km": 78.7,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      14.86639,
+      56.16511
+     ],
+     "b": [
+      15.62919,
+      56.20352
+     ]
+    }
+   ],
+   "163: Karlskrona – Torsås (Partially Developed + Not Signed)": [
+    {
+     "key": "9eec9f791a2f",
+     "km": 59.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      15.60182,
+      56.21262
+     ],
+     "b": [
+      15.99831,
+      56.41258
+     ]
+    }
+   ],
+   "164: Torsås – Smedby (Partially Developed + Not Signed)": [
+    {
+     "key": "7de14de7ba8d",
+     "km": 40.7,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      15.99831,
+      56.41258
+     ],
+     "b": [
+      16.23234,
+      56.67782
+     ]
+    }
+   ],
+   "165: Smedby – Mönsterås (Partially Developed + Not Signed)": [
+    {
+     "key": "e0e196298b43",
+     "km": 57.1,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.23234,
+      56.67782
+     ],
+     "b": [
+      16.44505,
+      57.03939
+     ]
+    }
+   ],
+   "166: Mönsterås – Oskarshamn (Partially Developed + Not Signed)": [
+    {
+     "key": "043f68ac8834",
+     "km": 27.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.44504,
+      57.03939
+     ],
+     "b": [
+      16.4562,
+      57.26183
+     ]
+    }
+   ],
+   "167: Oskarshamn – Figeholm (Partially Developed + Not Signed)": [
+    {
+     "key": "d3cd097f5655",
+     "km": 52.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.4562,
+      57.26183
+     ],
+     "b": [
+      16.55204,
+      57.3722
+     ]
+    }
+   ],
+   "168: Figeholm – Blankaholm (Partially Developed + Not Signed)": [
+    {
+     "key": "b98a650e06c6",
+     "km": 34.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.55204,
+      57.3722
+     ],
+     "b": [
+      16.51365,
+      57.59251
+     ]
+    }
+   ],
+   "169: Blankaholm – Västervik (Partially Developed + Not Signed)": [
+    {
+     "key": "f8c58c4e1b99",
+     "km": 44.0,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.51365,
+      57.59251
+     ],
+     "b": [
+      16.631,
+      57.75121
+     ]
+    }
+   ],
+   "170: Västervik – Loftahammar (Partially Developed + Not Signed)": [
+    {
+     "key": "2d87b6a3e315",
+     "km": 45.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.631,
+      57.75121
+     ],
+     "b": [
+      16.69753,
+      57.9069
+     ]
+    }
+   ],
+   "171: Loftahammar – Valdemarsvik (Partially Developed + Not Signed)": [
+    {
+     "key": "077954d37735",
+     "km": 39.5,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.69753,
+      57.9069
+     ],
+     "b": [
+      16.5905,
+      58.20219
+     ]
+    }
+   ],
+   "172: Valdemarsvik – Söderköping (Partially Developed + Not Signed)": [
+    {
+     "key": "ff4cecee8bc1",
+     "km": 45.8,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.5905,
+      58.20219
+     ],
+     "b": [
+      16.32315,
+      58.48166
+     ]
+    }
+   ],
+   "173: Söderköping – Nyköping (Partially Developed + Not Signed)": [
+    {
+     "key": "d5df28d71caa",
+     "km": 65.9,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      16.32315,
+      58.48166
+     ],
+     "b": [
+      17.00294,
+      58.7543
+     ]
+    }
+   ],
+   "174: Nyköping – Vagnhärad (Developed + Not Signed)": [
+    {
+     "key": "d91edde2c80b",
+     "km": 54.7,
+     "desc": "Developed + Not Signed",
+     "a": [
+      17.00294,
+      58.7543
+     ],
+     "b": [
+      17.51856,
+      58.94614
+     ]
+    }
+   ],
+   "175: Vagnhärad – Stockholm (Partially Developed + Not Signed)": [
+    {
+     "key": "406734726ba3",
+     "km": 67.4,
+     "desc": "Partially Developed + Not Signed",
+     "a": [
+      17.51856,
+      58.94614
+     ],
+     "b": [
+      18.0222,
+      59.32778
+     ]
+    }
+   ]
+  }
  }
 }

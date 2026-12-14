@@ -3,7 +3,7 @@
 | source | items | on a route |
 |---|---|---|
 | manual | 15 | 15 |
-| JSDI – ŘSD ČR (dopravniinfo.cz) | 1099 | 17 |
+| JSDI – ŘSD ČR (dopravniinfo.cz) | 1098 | 17 |
 | previous run | 57 | 57 |
 
 | route | closures | cautions | new | gone |
@@ -18,9 +18,9 @@
 | ev15 | 0 | 3 | 0 | 0 |
 | ev11 | 0 | 0 | 0 | 0 |
 | ev5 | 0 | 0 | 0 | 0 |
+| ev10 | 0 | 7 | 7 | 0 |
 
 ## Problems
 
+- JSDI Hlavní město Praha: Expecting value: line 1 column 1 (char 0)
 - JSDI Plzeňský kraj: Expecting value: line 1 column 1 (char 0)
-- JSDI Zlínský kraj: Expecting value: line 1 column 1 (char 0)
-- JSDI Zlínský kraj: Expecting value: line 1 column 1 (char 0)
