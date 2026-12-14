@@ -149,7 +149,15 @@ export function prepareRoute(route) {
   const stages = (route.stages || []).map((st) => { sc = ahead(st.p, sc, 400000); return { ...st, f: sc }; });
   let gc = 0;
   const gaps = (route.gaps || []).map((g) => {
-    const a = ahead(g.a, gc, 1500000), b = ahead(g.b, a, 300000);
+    // b is the far end of a straight jump of g.m metres: look for it just after a, not anywhere in the next 300 km
+    // (a loop route such as EV10 passes the same town twice, e.g. Stralsund before and after the Rügen loop)
+    // and the line near it can be simplified away by up to a few hundred metres, so accept a near miss there.
+    // g.d (newer bundles): the gap's chainage from the build, so a town passed twice is placed at the right visit.
+    let a = null;
+    if (g.d != null) { const e = g.d * scale, pa = ev.project(g.a, Math.max(0, e - 5000), e + 5000); if (pa.dist < 500) a = pa.d; }
+    if (a == null) a = ahead(g.a, gc, 1500000);
+    const pb = ev.project(g.b, a, a + Math.min(300000, (g.m || 0) * 1.5 + 2000));
+    const b = pb.dist < 500 ? pb.d : ahead(g.b, a, 300000);
     gc = Math.max(a, b);
     return { ...g, id: "gap", kind: "gap", f0: Math.min(a, b), f1: Math.max(a, b) };
   });

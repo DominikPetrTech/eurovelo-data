@@ -311,7 +311,7 @@ def build_from(entry, rels, ways, start, end, attribution, extra, gap_m=None, or
     run = 0.0
     for a, b in zip(path, path[1:]):
         if (a, b) in gap_edges and hav(a, b) >= 50:  # pieces that nearly touch are not a gap
-            gaps_out.append({"a": [round(a[0], 5), round(a[1], 5)], "b": [round(b[0], 5), round(b[1], 5)], "m": round(hav(a, b))})
+            gaps_out.append({"a": [round(a[0], 5), round(a[1], 5)], "b": [round(b[0], 5), round(b[1], 5)], "m": round(hav(a, b)), "d": run})
         else:
             rid = edge_rel.get((a, b))
             if not stages or stages[-1]["rel"] != rid:
@@ -323,6 +323,8 @@ def build_from(entry, rels, ways, start, end, attribution, extra, gap_m=None, or
     from shapely.geometry import LineString
     line = [list(p) for p in LineString(line).simplify(0.00005, preserve_topology=False).coords]
     length = sum(hav(p, q) for p, q in zip(line, line[1:]))
+    for g in gaps_out:  # chainage of the gap start, so the app can place it on a loop route that passes a town twice
+        g["d"] = round(g["d"] * length / max(run, 1))
     # merge tiny stages, name them after their relation
     merged = []
     for s in stages:
