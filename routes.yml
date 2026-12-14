@@ -107,7 +107,8 @@ routes:
   name: EuroVelo 10 · Baltic Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV10"]
   status: failed
-  error: 'Built 2026-12-14 from OSM: only 3772 km (RU–FI–SE, Virojoki – Torsås) of the official 8,800 km (en.eurovelo.com/ev10) – the OSM relation lacks Estonia, Latvia, Lithuania, Poland, Germany and Denmark. Bundle removed from the app; candidate for source: gpx like EV11.'
+  error: 'Built 2026-12-14 from OSM: only 3772 km (RU–FI–SE, Virojoki – Torsås) of the official 8,800 km (en.eurovelo.com/ev10) – the OSM relation lacks Estonia, Latvia, Lithuania, Poland, Germany and Denmark.
+    Bundle removed from the app; candidate for source: gpx like EV11.'
   built:
     date: '2026-12-14'
     km: 3772
