@@ -1,7 +1,7 @@
 import { Line, prepareRoute, chooseRoutes, planNetwork, Navigator, phrase, fmtDist, haversine, decodePolyline, ascent, eleAtD, closureActive } from "./core.js";
 import { CONFIG, valhallaRoute, searchPlaces, fetchData } from "./services.js";
 import { registerProtocol, loadStyle, tripUrls, download, countCached, clearTiles, saveTrip, loadTrip, keepAppFiles } from "./offline.js";
-import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget } from "./nights.js";
+import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget, stageEnds } from "./nights.js";
 
 const ROUTES_URL = "data/routes.json";
 // Bike or on foot: speed for times, distance per day for overnight stops, router profile.
@@ -37,7 +37,7 @@ const I18N = {
     tripHintDate: "Doporučení podle polohy u trasy a sezóny. Volná místa neověřujeme, rezervujte předem.",
     nearTown: "u trasy", stayLoading: "Hledám ubytování…", stayNone: "Ubytování v okolí nenalezeno", stayErr: "Ubytování se nepodařilo načíst",
     camera: "Kamera", camPlanning: "Plánuju trasu pro kameru…",
-    more: "další možnosti", web: "web", booking: "Booking", call: "volat", bikeOk: "pro cyklisty", fromRoute: "od trasy",
+    more: "další možnosti", web: "web", booking: "Booking", call: "volat", bikeOk: "pro cyklisty", fromRoute: "od trasy", stageEnd: "konec oficiální etapy",
     kind_hotel: "hotel", kind_guest_house: "penzion", kind_hostel: "hostel", kind_camp_site: "kemp", kind_motel: "motel",
     kind_apartment: "apartmán", kind_alpine_hut: "chata", kind_chalet: "chata", kind_wilderness_hut: "útulna",
   },
@@ -64,7 +64,7 @@ const I18N = {
     tripHintDate: "Picked by distance from the route and season. Availability isn't checked, so book ahead.",
     nearTown: "on route", stayLoading: "Finding a place to stay…", stayNone: "Nothing to stay at found nearby", stayErr: "Couldn't load places to stay",
     camera: "Camera", camPlanning: "Planning the route for the camera…",
-    more: "more options", web: "website", booking: "Booking", call: "call", bikeOk: "bike friendly", fromRoute: "from route",
+    more: "more options", web: "website", booking: "Booking", call: "call", bikeOk: "bike friendly", fromRoute: "from route", stageEnd: "official stage end",
     kind_hotel: "hotel", kind_guest_house: "guesthouse", kind_hostel: "hostel", kind_camp_site: "campsite", kind_motel: "motel",
     kind_apartment: "apartment", kind_alpine_hut: "hut", kind_chalet: "chalet", kind_wilderness_hut: "shelter",
   },
@@ -559,7 +559,8 @@ function computeNights() {
   p.effort ??= makeEffort(p.profile, p.line.length);
   p.climb ??= Math.round(ascent(p.profile));
   if (p.restored && p.nights && !p.repaced) return; // saved trip: keep its nights and places to stay (they may be offline)
-  p.nights = splitDays(p.line, p.towns, S.pace * 1000, p.effort);
+  p.stages ??= townsAlong(p.line, stageEnds([...routeCache.values()]));
+  p.nights = splitDays(p.line, p.towns, S.pace * 1000, p.effort, p.stages);
 }
 const climbTxt = (a, b) => { const up = Math.round(ascent(S.plan.profile, a, b) / 10) * 10; return up >= 20 ? ` · ↑ ${up.toLocaleString(S.lang === "cs" ? "cs-CZ" : "en-GB")} m` : ""; };
 const nightDate = (n) => S.tripDate && new Date(S.tripDate.getFullYear(), S.tripDate.getMonth(), S.tripDate.getDate() + n - 1);
@@ -591,7 +592,7 @@ function drawNights() {
     const li = document.createElement("li"); li.id = `night-${n.n}`;
     const date = nightDate(n.n), where = n.name || `km ${Math.round(n.d / 1000)}`;
     li.innerHTML = `<button type="button" class="night-head"><span class="night-n">${n.n}</span><span><b>${esc(where)}</b>` +
-      `<small>${date ? fmtDay(date) + " · " : ""}${t("day")} ${n.n}: ${fmtDist(n.d - prev, S.lang)}${climbTxt(prev, n.d)} · km ${Math.round(n.d / 1000)}</small></span></button>` +
+      `<small>${date ? fmtDay(date) + " · " : ""}${t("day")} ${n.n}: ${fmtDist(n.d - prev, S.lang)}${climbTxt(prev, n.d)} · km ${Math.round(n.d / 1000)}${n.stage ? " · " + t("stageEnd") : ""}</small></span></button>` +
       `<div class="stays">${staysHTML(n, open.has(String(n.n)))}</div>`;
     li.querySelector(".night-head").onclick = () => map.flyTo({ center: n.stay?.lonlat || n.lonlat, zoom: 13, duration: 700 });
     ol.appendChild(li);
@@ -628,8 +629,8 @@ async function refineNights() {
       if (ctl.signal.aborted) return;
       const area = areaCache.get(key);
       const span = target - prev;
-      const town = pickTown(area, line, target, prev + span * 0.75, Math.min(line.length - per * 0.3, prev + span * 1.25));
-      if (town) Object.assign(n, { d: town.d, lonlat: town.lonlat, name: placeName(town.name) });
+      const town = pickTown(area, line, target, prev + span * 0.75, Math.min(line.length - per * 0.3, prev + span * 1.25), p.stages || [], per);
+      if (town) Object.assign(n, { d: town.d, lonlat: town.lonlat, name: placeName(town.name), stage: town.stage });
       n.stays = rankStays(area.stays, n, line, nightDate(n.n)).filter((s) => haversine(s.lonlat, n.lonlat) < 6000);
       n.stay = n.stays[0] || null;
     } catch {
