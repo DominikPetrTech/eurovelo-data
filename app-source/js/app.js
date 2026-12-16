@@ -861,6 +861,12 @@ async function boot() {
   $("btn-change").onclick = () => { clearTrip(); S.plan = null; map.getSource("plan").setData(emptyFC()); showPanel("search"); $("q").focus(); };
   $("btn-go").onclick = () => startRide(false);
   $("btn-sim").onclick = () => startRide(true);
+  // Bike camera is a closed test until spring 2027: the button shows only on devices that opened the app once
+  // with ?beta=1 (remembered; ?beta=0 turns it off again). kamera.html itself still works by its address.
+  const beta = new URLSearchParams(location.search).get("beta");
+  try { if (beta === "1") localStorage.setItem("evnav.beta", "1"); else if (beta === "0") localStorage.removeItem("evnav.beta"); } catch {}
+  let betaOn = false; try { betaOn = localStorage.getItem("evnav.beta") === "1"; } catch {}
+  $("btn-cam").hidden = !betaOn;
   $("btn-cam").onclick = () => sendToCamera("kamera.html", false);
   $("btn-stop").onclick = () => stopRide(false);
   $("btn-lang").onclick = () => { S.lang = S.lang === "cs" ? "en" : "cs"; save("lang", S.lang); applyLang(); renderChips(); if (S.mode === "preview" && S.dest) doPlan(); };
