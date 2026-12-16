@@ -166,7 +166,7 @@ export function rankStays(stays, night, line, date) {
 /** Booking.com affiliate (CJ). Filled in once Booking.com approves the partnership:
  *  link = the CJ deep-link base for the Booking.com programme, e.g. "https://www.dpbolvw.net/click-101932011-XXXXXXXX".
  *  Empty = plain Booking.com links (no commission). */
-export const BOOKING_AFFILIATE = { link: "", sid: "eurovelo-nav" };
+export const BOOKING_AFFILIATE = { link: "https://www.jdoqocy.com/click-101932011-15735418", sid: "eurovelo-nav" };  // CJ deep link, Booking.com Central and Eastern Europe (5096493), property 101932011
 
 /** Booking.com search for that town and night (date: Date of the night). */
 export function bookingUrl(town, date, lang = "cs", sid = "") {
