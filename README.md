@@ -50,3 +50,12 @@ patches show up there). Nothing in the app changes by itself: setting `status: b
 `tools/build_routes.py` rebuild it from the official GPX (tracks joined across ferries up to 300 km, same start as
 the old bundle). A rebuild drops hand-made gap patches (e.g. EV9 Trieste, Mikulovice), so the weekly review asks
 Dominik first.
+
+## Places to stay (stays/)
+
+The app no longer asks the public Overpass servers for every night of a trip (they are often busy or broken,
+and the search failed). `.github/workflows/stays.yml` runs `tools/build_stays.py` every Wednesday: towns
+(5 km) and places to stay (7 km) along every route, fetched in ~80 km pieces along the line, written to
+`stays/<route>.json` and refreshed after 30 days or when the route line changes (progress in `stays/state.json`,
+so long routes continue over several runs). The app reads these files and falls back to Overpass only off
+the routes (approach and exit).

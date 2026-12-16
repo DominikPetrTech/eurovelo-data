@@ -1,0 +1,42 @@
+name: Places to stay along the routes
+
+on:
+  schedule:
+    - cron: "41 2 * * 3"        # every Wednesday 02:41 UTC; each route is refreshed after 30 days
+  workflow_dispatch:
+    inputs:
+      routes:
+        description: "Only these routes (space separated, e.g. ev9 ev6); empty = whatever is due"
+        default: ""
+      minutes:
+        description: "Time budget in minutes (unfinished routes continue next run)"
+        default: "150"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  stays:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests numpy scipy
+      - name: Fetch places to stay from OpenStreetMap
+        continue-on-error: true
+        env: { PYTHONUNBUFFERED: "1" }
+        run: python tools/build_stays.py ${{ inputs.routes }} --max-min ${{ inputs.minutes || '150' }}
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "eurovelo-bot"
+          git config user.email "eurovelo-bot@users.noreply.github.com"
+          git add -A stays
+          git diff --cached --quiet || git commit -m "Places to stay $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

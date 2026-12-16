@@ -1,7 +1,7 @@
 import { Line, prepareRoute, chooseRoutes, planNetwork, Navigator, phrase, fmtDist, haversine, decodePolyline, ascent, eleAtD, closureActive } from "./core.js";
 import { CONFIG, valhallaRoute, searchPlaces, fetchData } from "./services.js";
 import { registerProtocol, loadStyle, tripUrls, download, countCached, clearTiles, saveTrip, loadTrip, keepAppFiles } from "./offline.js";
-import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget, stageEnds } from "./nights.js";
+import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget, stageEnds, areaFromStays } from "./nights.js";
 
 const ROUTES_URL = "data/routes.json";
 // Bike or on foot: speed for times, distance per day for overnight stops, router profile.
@@ -613,6 +613,15 @@ function drawNights() {
   drawProfile();
   $("stats").querySelector(":scope > div:nth-child(3) b").textContent = fmtDuration(p.length / speedNow());
 }
+// Places to stay along the routes come prefetched from GitHub (stays/<route>.json); Overpass only off the routes.
+const staysCache = new Map();
+const routeStays = (id) => { if (!staysCache.has(id)) staysCache.set(id, fetchData(`stays/${id}.json`, { timeout: 15000 }).catch(() => null)); return staysCache.get(id); };
+async function localArea(center, radius) {
+  const near = [...routeCache.values()].filter((r) => r.ev && r.ev.project(center, 0, r.ev.length).dist < 3000);
+  if (!near.length) return null;
+  const sets = (await Promise.all(near.map((r) => routeStays(r.id)))).filter((x) => x && x.stays);
+  return sets.length ? areaFromStays(sets, center, radius, S.lang) : null;
+}
 async function refineNights() {
   const ctl = (tripCtl = new AbortController()), p = S.plan, line = p.line, per = S.pace * 1000;
   const radius = Math.min(20000, Math.max(6000, per * 0.25));
@@ -625,7 +634,7 @@ async function refineNights() {
     n.loading = true; drawNights();
     const center = line.pointAt(target), key = `${center.map((x) => x.toFixed(2))}|${radius}|${S.lang}`;
     try {
-      if (!areaCache.has(key)) areaCache.set(key, await fetchArea(center, radius, ctl.signal, S.lang));
+      if (!areaCache.has(key)) areaCache.set(key, (await localArea(center, radius)) || await fetchArea(center, radius, ctl.signal, S.lang));
       if (ctl.signal.aborted) return;
       const area = areaCache.get(key);
       const span = target - prev;

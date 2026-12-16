@@ -109,21 +109,24 @@ export async function fetchArea(lonlat, radius, signal, lang = "cs") {
   const [lon, lat] = lonlat, at = `around:${Math.round(radius)},${lat.toFixed(5)},${lon.toFixed(5)}`;
   const q = `[out:json][timeout:25];node(${at})[place~"^(city|town|village)$"][name]->.p;` +
     `nwr(${at})[tourism~"^(${KINDS})$"][name]->.s;.p out tags 80;.s out center tags 150;`;
-  let r;
-  for (let attempt = 0; attempt < 3; attempt++) { // the public server answers 429/504 when busy: wait and retry
-    // a busy server answers 429 without CORS headers, which surfaces as a network error
+  // Public Overpass servers are often busy (429/504 without CORS headers: the browser only sees a network
+  // error) or broken (200 with an HTML error page). Try the mirrors in turn and accept only real JSON.
+  let j = null, last = null;
+  for (let attempt = 0; attempt < 4 && !j; attempt++) {
     try {
-      r = await fetch(OVERPASS_MIRRORS[attempt % OVERPASS_MIRRORS.length], { method: "POST", body: "data=" + encodeURIComponent(q),
+      const r = await fetch(OVERPASS_MIRRORS[attempt % OVERPASS_MIRRORS.length], { method: "POST", body: "data=" + encodeURIComponent(q),
         headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal });
+      const txt = await r.text();
+      if (r.ok && txt.trimStart().startsWith("{")) { const x = JSON.parse(txt); if (!/error/i.test(x.remark || "")) j = x; else last = x.remark; }
+      else last = `overpass ${r.status}`;
     } catch (e) {
-      if (signal?.aborted || attempt === 2) throw e;
-      r = null;
+      if (signal?.aborted) throw e;
+      last = e.message;
     }
-    if (r && r.status !== 429 && r.status !== 504) break;
-    await new Promise((res) => setTimeout(res, 3000 * (attempt + 1)));
+    if (!j && attempt < 3) await new Promise((res) => setTimeout(res, 2000 * (attempt + 1)));
   }
-  if (!r.ok) throw new Error(`overpass ${r.status}`);
-  const j = await r.json(), places = [], stays = [];
+  if (!j) throw new Error(last || "overpass");
+  const places = [], stays = [];
   for (const e of j.elements) {
     const ll = e.type === "node" ? [e.lon, e.lat] : [e.center.lon, e.center.lat], tg = e.tags || {};
     if (tg.place) places.push({ name: localName(tg, lang), kind: tg.place, lonlat: ll });
@@ -181,6 +184,25 @@ export function rankStays(stays, night, line, date) {
     return { ...s, kind: t.tourism, off: pr.dist, d: pr.d, bike: !!bike, cost,
       website: t.website || t["contact:website"] || null, phone: t.phone || t["contact:phone"] || null };
   }).filter((s) => s.cost < 1e5).sort((a, b) => a.cost - b.cost);
+}
+
+/** Towns and places to stay around a point from the prefetched stays/<route>.json files (tools/build_stays.py),
+ *  in the same shape as fetchArea. sets: [{places, stays}] of the routes near the point. */
+export function areaFromStays(sets, lonlat, radius, lang = "cs") {
+  const places = [], stays = [], seen = new Set();
+  for (const s of sets) {
+    for (const [name, cs, en, kind, lon, lat] of s.places) {
+      if (haversine(lonlat, [lon, lat]) > radius) continue;
+      const tg = { name, "name:cs": cs, "name:en": en };
+      const n = localName(tg, lang) || name;
+      if (!seen.has(n + kind)) { seen.add(n + kind); places.push({ name: n, kind, lonlat: [lon, lat] }); }
+    }
+    for (const [id, lon, lat, tags] of s.stays) {
+      if (seen.has(id) || haversine(lonlat, [lon, lat]) > radius) continue;
+      seen.add(id); stays.push({ id, tags, lonlat: [lon, lat] });
+    }
+  }
+  return { places, stays };
 }
 
 /** Booking.com affiliate (CJ). Filled in once Booking.com approves the partnership:
