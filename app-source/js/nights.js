@@ -7,6 +7,22 @@ import { haversine, eleAtD } from "./core.js";
 
 const NEAR_ROUTE = 3000;      // a town counts as "on the route" within 3 km
 const WINDOW = [0.7, 1.2];    // a day may run 70–120 % of the chosen distance to end in a town
+// Official EuroVelo stages (from the GPX) end in places picked for services and beds, and the
+// official route planner splits days there. A stage end within reach of the day's target wins over
+// another town unless it is more than this share of a day farther off.
+export const STAGE_BONUS = 0.12;
+
+/** Where the official stages of the routes end, as named places: [{name, lonlat}]. routes: prepared bundles. */
+export function stageEnds(routes) {
+  const out = [];
+  for (const r of routes) {
+    const st = r.stages || [];
+    st.forEach((s, i) => { if (i > 0 && s.p) out.push({ name: s.name.split(" – ")[0].trim(), lonlat: s.p }); });
+    const last = st.at(-1);
+    if (last && r.ev) out.push({ name: last.name.split(" – ").at(-1).trim(), lonlat: r.ev.pointAt(r.ev.length) });
+  }
+  return out;
+}
 
 /** Towns near the line, with their chainage. line: core Line; places: [{name, lonlat}] */
 export function townsAlong(line, places, step = 1000) {
@@ -60,7 +76,9 @@ export function nextTarget(effort, prev, perDay) {
 }
 
 /** Night stops: [{n, d, lonlat, name|null}]. Empty when the trip fits in one day. */
-export function splitDays(line, towns, perDay, effort = makeEffort(null, line.length)) {
+export function splitDays(line, towns, perDay, effort = makeEffort(null, line.length), stages = []) {
+  towns = [...towns.map((t) => ({ ...t, stage: stages.some((x) => Math.abs(x.d - t.d) < 1500) })),
+           ...stages.filter((x) => !towns.some((t) => Math.abs(x.d - t.d) < 1500)).map((x) => ({ ...x, stage: true }))];
   const total = line.length, nights = [];
   if (effort.total <= perDay * 1.25) return nights;
   let prev = 0;
@@ -70,11 +88,11 @@ export function splitDays(line, towns, perDay, effort = makeEffort(null, line.le
     for (const t of towns) {
       if (t.d < target - perDay * (1 - WINDOW[0]) || t.d > target + perDay * (WINDOW[1] - 1)) continue;
       if (total - t.d < perDay * 0.3) continue; // don't leave a silly 10 km last day
-      const cost = Math.abs(t.d - target) + t.off * 2;
+      const cost = Math.abs(t.d - target) + t.off * 2 - (t.stage ? perDay * STAGE_BONUS : 0);
       if (!pick || cost < pick.cost) pick = { ...t, cost };
     }
     const d = pick ? pick.d : target;
-    nights.push({ n: nights.length + 1, d, lonlat: pick ? pick.lonlat : line.pointAt(d), name: pick ? pick.name : null });
+    nights.push({ n: nights.length + 1, d, lonlat: pick ? pick.lonlat : line.pointAt(d), name: pick ? pick.name : null, stage: !!pick?.stage });
     prev = d;
   }
   return nights;
@@ -121,14 +139,16 @@ export function localName(tg, lang) {
 }
 
 /** Choose where night ends: a town near the route, close to `target` chainage, with somewhere to sleep. */
-export function pickTown(area, line, target, lo, hi) {
+export function pickTown(area, line, target, lo, hi, stages = [], perDay = 0) {
   let best = null;
   for (const p of area.places) {
     const pr = line.project(p.lonlat, lo, hi);
     if (pr.dist > 4000) continue;
     const beds = area.stays.filter((s) => haversine(s.lonlat, p.lonlat) < 2500).length;
-    const cost = Math.abs(pr.d - target) + pr.dist * 2 + (beds ? -Math.min(beds, 5) * 400 : 40000) + (p.kind === "village" ? 1500 : 0);
-    if (!best || cost < best.cost) best = { name: p.name, lonlat: p.lonlat, d: pr.d, beds, cost };
+    const stage = stages.some((x) => haversine(x.lonlat, p.lonlat) < 2500);
+    const cost = Math.abs(pr.d - target) + pr.dist * 2 + (beds ? -Math.min(beds, 5) * 400 : 40000) + (p.kind === "village" ? 1500 : 0)
+      - (stage ? perDay * STAGE_BONUS : 0);
+    if (!best || cost < best.cost) best = { name: p.name, lonlat: p.lonlat, d: pr.d, beds, stage, cost };
   }
   return best;
 }

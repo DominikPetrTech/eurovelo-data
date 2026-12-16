@@ -1,7 +1,7 @@
 import { Line, prepareRoute, chooseRoutes, planNetwork, Navigator, phrase, fmtDist, haversine, decodePolyline, ascent, eleAtD, closureActive } from "./core.js";
 import { CONFIG, valhallaRoute, searchPlaces, fetchData } from "./services.js";
 import { registerProtocol, loadStyle, tripUrls, download, countCached, clearTiles, saveTrip, loadTrip, keepAppFiles } from "./offline.js";
-import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget } from "./nights.js";
+import { townsAlong, splitDays, fetchArea, pickTown, rankStays, bookingUrl, makeEffort, nextTarget, stageEnds } from "./nights.js";
 
 const ROUTES_URL = "data/routes.json";
 // Bike or on foot: speed for times, distance per day for overnight stops, router profile.
@@ -36,7 +36,8 @@ const I18N = {
     tripHint: "Zadejte datum odjezdu: doplním dny, odkazy na rezervaci na konkrétní noc a vyřadím zavřené kempy.",
     tripHintDate: "Doporučení podle polohy u trasy a sezóny. Volná místa neověřujeme, rezervujte předem.",
     nearTown: "u trasy", stayLoading: "Hledám ubytování…", stayNone: "Ubytování v okolí nenalezeno", stayErr: "Ubytování se nepodařilo načíst",
-    more: "další možnosti", web: "web", booking: "Booking", call: "volat", bikeOk: "pro cyklisty", fromRoute: "od trasy",
+    camera: "Kamera", camPlanning: "Plánuju trasu pro kameru…",
+    more: "další možnosti", web: "web", booking: "Booking", call: "volat", bikeOk: "pro cyklisty", fromRoute: "od trasy", stageEnd: "konec oficiální etapy",
     kind_hotel: "hotel", kind_guest_house: "penzion", kind_hostel: "hostel", kind_camp_site: "kemp", kind_motel: "motel",
     kind_apartment: "apartmán", kind_alpine_hut: "chata", kind_chalet: "chata", kind_wilderness_hut: "útulna",
   },
@@ -62,7 +63,8 @@ const I18N = {
     tripHint: "Enter a start date to see the days, booking links for each night, and skip closed campsites.",
     tripHintDate: "Picked by distance from the route and season. Availability isn't checked, so book ahead.",
     nearTown: "on route", stayLoading: "Finding a place to stay…", stayNone: "Nothing to stay at found nearby", stayErr: "Couldn't load places to stay",
-    more: "more options", web: "website", booking: "Booking", call: "call", bikeOk: "bike friendly", fromRoute: "from route",
+    camera: "Camera", camPlanning: "Planning the route for the camera…",
+    more: "more options", web: "website", booking: "Booking", call: "call", bikeOk: "bike friendly", fromRoute: "from route", stageEnd: "official stage end",
     kind_hotel: "hotel", kind_guest_house: "guesthouse", kind_hostel: "hostel", kind_camp_site: "campsite", kind_motel: "motel",
     kind_apartment: "apartment", kind_alpine_hut: "hut", kind_chalet: "chalet", kind_wilderness_hut: "shelter",
   },
@@ -557,7 +559,8 @@ function computeNights() {
   p.effort ??= makeEffort(p.profile, p.line.length);
   p.climb ??= Math.round(ascent(p.profile));
   if (p.restored && p.nights && !p.repaced) return; // saved trip: keep its nights and places to stay (they may be offline)
-  p.nights = splitDays(p.line, p.towns, S.pace * 1000, p.effort);
+  p.stages ??= townsAlong(p.line, stageEnds([...routeCache.values()]));
+  p.nights = splitDays(p.line, p.towns, S.pace * 1000, p.effort, p.stages);
 }
 const climbTxt = (a, b) => { const up = Math.round(ascent(S.plan.profile, a, b) / 10) * 10; return up >= 20 ? ` · ↑ ${up.toLocaleString(S.lang === "cs" ? "cs-CZ" : "en-GB")} m` : ""; };
 const nightDate = (n) => S.tripDate && new Date(S.tripDate.getFullYear(), S.tripDate.getMonth(), S.tripDate.getDate() + n - 1);
@@ -589,7 +592,7 @@ function drawNights() {
     const li = document.createElement("li"); li.id = `night-${n.n}`;
     const date = nightDate(n.n), where = n.name || `km ${Math.round(n.d / 1000)}`;
     li.innerHTML = `<button type="button" class="night-head"><span class="night-n">${n.n}</span><span><b>${esc(where)}</b>` +
-      `<small>${date ? fmtDay(date) + " · " : ""}${t("day")} ${n.n}: ${fmtDist(n.d - prev, S.lang)}${climbTxt(prev, n.d)} · km ${Math.round(n.d / 1000)}</small></span></button>` +
+      `<small>${date ? fmtDay(date) + " · " : ""}${t("day")} ${n.n}: ${fmtDist(n.d - prev, S.lang)}${climbTxt(prev, n.d)} · km ${Math.round(n.d / 1000)}${n.stage ? " · " + t("stageEnd") : ""}</small></span></button>` +
       `<div class="stays">${staysHTML(n, open.has(String(n.n)))}</div>`;
     li.querySelector(".night-head").onclick = () => map.flyTo({ center: n.stay?.lonlat || n.lonlat, zoom: 13, duration: 700 });
     ol.appendChild(li);
@@ -626,8 +629,8 @@ async function refineNights() {
       if (ctl.signal.aborted) return;
       const area = areaCache.get(key);
       const span = target - prev;
-      const town = pickTown(area, line, target, prev + span * 0.75, Math.min(line.length - per * 0.3, prev + span * 1.25));
-      if (town) Object.assign(n, { d: town.d, lonlat: town.lonlat, name: placeName(town.name) });
+      const town = pickTown(area, line, target, prev + span * 0.75, Math.min(line.length - per * 0.3, prev + span * 1.25), p.stages || [], per);
+      if (town) Object.assign(n, { d: town.d, lonlat: town.lonlat, name: placeName(town.name), stage: town.stage });
       n.stays = rankStays(area.stays, n, line, nightDate(n.n)).filter((s) => haversine(s.lonlat, n.lonlat) < 6000);
       n.stay = n.stays[0] || null;
     } catch {
@@ -858,6 +861,13 @@ async function boot() {
   $("btn-change").onclick = () => { clearTrip(); S.plan = null; map.getSource("plan").setData(emptyFC()); showPanel("search"); $("q").focus(); };
   $("btn-go").onclick = () => startRide(false);
   $("btn-sim").onclick = () => startRide(true);
+  // Bike camera is a closed test until spring 2027: the button shows only on devices that opened the app once
+  // with ?beta=1 (remembered; ?beta=0 turns it off again). kamera.html itself still works by its address.
+  const beta = new URLSearchParams(location.search).get("beta");
+  try { if (beta === "1") localStorage.setItem("evnav.beta", "1"); else if (beta === "0") localStorage.removeItem("evnav.beta"); } catch {}
+  let betaOn = false; try { betaOn = localStorage.getItem("evnav.beta") === "1"; } catch {}
+  $("btn-cam").hidden = !betaOn;
+  $("btn-cam").onclick = () => sendToCamera("kamera.html", false);
   $("btn-stop").onclick = () => stopRide(false);
   $("btn-lang").onclick = () => { S.lang = S.lang === "cs" ? "en" : "cs"; save("lang", S.lang); applyLang(); renderChips(); if (S.mode === "preview" && S.dest) doPlan(); };
   $("btn-voice").onclick = () => { S.voice = !S.voice; save("voice", S.voice ? "1" : "0"); applyLang(); if (!S.voice) speechSynthesis?.cancel(); };
@@ -871,13 +881,87 @@ async function boot() {
   setupInstall();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) navigator.serviceWorker.register("sw.js").catch(() => {});
   // ask for location quietly; the app works without it (tap the map to set start)
+  const camReq = cameraRequest();
+  if (camReq) toast(t("camPlanning"), 60000);
   locate().then(async (ok) => {
     if (!ok) return;
+    if (camReq) return planForCamera(camReq);
     if (!saved) { const n = nearestRoute(S.start); if (n.dist < 50000) await loadRoute(n.meta.id); }
     renderChips();
     // near the route? show your surroundings; far away? keep the whole route in view
     if (S.route.ev.project(S.start).dist < 30000) map.easeTo({ center: S.start, zoom: 11, duration: 800 });
   });
+}
+
+// ---------------------------------------------------------------- camera (kamera.html)
+// The bike camera asks for a destination with ?dest=…&kamera=<its address>. The app plans the trip
+// as usual (EuroVelo routes, closures, nights, places to stay), then hands the result back through
+// localStorage (same origin) and returns to the camera, which draws the route and reads the summary.
+const CAM_KEY = "evnav.activeRoute";
+function cameraRequest() {
+  const q = new URLSearchParams(location.search), dest = q.get("dest"), back = q.get("kamera");
+  if (!dest || !back) return null;
+  try { const u = new URL(back, location.href); if (u.origin !== location.origin) return null; return { dest, back: u.href }; }
+  catch { return null; }
+}
+// A spoken destination comes declined ("do Brna", "do Jeseníku", "do Olomouce"): try the word as said,
+// then with the case ending cut off (stems of 4+ letters), and prefer a result whose name starts with the stem.
+function cameraStems(q) {
+  const w = q.trim(), out = [w];
+  for (const cut of [1, 2]) if (fold(w).length - cut >= 3) out.push(w.slice(0, -cut));
+  return out;
+}
+async function findCameraPlace(q) {
+  const f = fold(q.trim()), near = (name) => Math.abs(fold(name).length - f.length) <= 2;
+  const variants = cameraStems(q);
+  // bundled towns on the routes first; a cut-off stem only counts for a name of about the same length
+  // ("Brna" → Brno, but "Vídně" must not become Vidnava)
+  for (const [i, v] of variants.entries()) { const h = localPlaces(v).find((p) => i === 0 || near(p.name)); if (h) return h; }
+  const stem = f.slice(0, Math.max(3, f.length - 2));
+  const pick = (res) => res.filter((r) => fold(r.name).startsWith(stem))
+    .sort((a, b) => Math.abs(fold(a.name).length - f.length) - Math.abs(fold(b.name).length - f.length))[0];
+  let first = null;
+  for (const v of variants) {
+    let res = [];
+    try { res = await searchPlaces(v, S.start, S.lang); } catch {}
+    const good = pick(res);
+    if (good) return good;
+    first ||= res[0] || null;
+  }
+  return first;
+}
+async function planForCamera(req) {
+  const hit = await findCameraPlace(req.dest);
+  if (!hit) { hideToast(); return sendToCamera(req.back, true, "notfound", req.dest); }
+  S.dest = hit.lonlat; S.destName = hit.name; S.destSub = hit.label || "";
+  placeDest(hit.lonlat);
+  if (!(await doPlan())) return sendToCamera(req.back, true, "noplan", hit.name);
+  // wait until the nights have their places to stay (Overpass, one night after another)
+  const t0 = Date.now();
+  while (Date.now() - t0 < 90000 && (S.plan.nights || []).some((n) => n.loading || !(n.stays || n.failed))) await new Promise((r) => setTimeout(r, 500));
+  sendToCamera(req.back, false);
+}
+function sendToCamera(back, empty, error, dest) {
+  const p = S.plan;
+  // tell the camera what went wrong, so it never falls back to an older route
+  if (error) { try { localStorage.setItem(CAM_KEY, JSON.stringify({ error, dest, planned: new Date().toISOString() })); } catch {} }
+  if (!empty && p) {
+    const nights = p.nights || [], days = nights.length + 1, km = Math.round(p.length / 1000);
+    const start = S.tripDate || new Date(Date.now() + 86400000);
+    const at = (n) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + n - 1);
+    const stays = nights.map((n) => ({ night: n.n, place: n.name || `km ${Math.round(n.d / 1000)}`, stay: n.stay?.tags?.name || null,
+      url: bookingUrl(n.name || n.stay?.tags?.name || S.destName, at(n.n), S.lang, S.route?.id) }));
+    const names = nights.map((n) => n.name).filter(Boolean);
+    const pick = names.length <= 4 ? names : [0, 1, 2, 3].map((i) => names[Math.round(i * (names.length - 1) / 3)]);
+    const dny = days === 1 ? "den" : days < 5 ? "dny" : "dní";
+    const summary = nights.length
+      ? `Naplánoval jsem trasu, cíl ${S.destName}, ${km} kilometrů. Pojedeš ${days} ${dny}, spát budeš ${nights.length}krát` +
+        (pick.length ? `, třeba v místech ${pick.join(", ")}` : "") + `. Doporučuji si zarezervovat ubytování. Chceš, abych ti poslal odkazy na ubytování na e-mail?`
+      : `Vedu tě, cíl ${S.destName}, ${km} kilometrů.`;
+    const data = { dest: S.destName, coords: p.coords, summary, ask: nights.length > 0, stays, planned: new Date().toISOString() };
+    try { localStorage.setItem(CAM_KEY, JSON.stringify(data)); } catch { toast("Trasu se nepodařilo předat kameře.", 4000); return; }
+  }
+  location.href = back;
 }
 
 // ---------------------------------------------------------------- bike / on foot
