@@ -33,7 +33,8 @@ from routes_geo import decode, hav  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "stays"
 UA = {"User-Agent": "EuroVeloNav-by-NEXIS-Rail/1.0 (stays along EuroVelo routes, weekly; d.petr@nexisrail.cz)"}
-SERVERS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+SERVERS = ["https://overpass.kumi.systems/api/interpreter", "https://overpass.openstreetmap.fr/api/interpreter",
+           "https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 KINDS = "hotel|guest_house|hostel|camp_site|motel|apartment|alpine_hut|chalet|wilderness_hut"
 STAY_M, PLACE_M = 7000, 5000
 PIECE_M = 80000
@@ -48,7 +49,7 @@ def log(msg):
 
 def overpass(q):
     last = None
-    for attempt in range(8):
+    for attempt in range(12):
         url = SERVERS[attempt % len(SERVERS)]
         try:
             r = requests.post(url, data={"data": q}, headers=UA, timeout=240)

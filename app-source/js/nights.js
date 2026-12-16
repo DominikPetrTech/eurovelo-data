@@ -101,7 +101,8 @@ export function splitDays(line, towns, perDay, effort = makeEffort(null, line.le
 // ---------------------------------------------------------------- places to sleep
 export const OVERPASS = "https://overpass-api.de/api/interpreter";
 // public mirrors, tried in turn when the main server is busy or refuses us
-export const OVERPASS_MIRRORS = [OVERPASS, "https://overpass.private.coffee/api/interpreter"];
+export const OVERPASS_MIRRORS = ["https://overpass.openstreetmap.fr/api/interpreter", OVERPASS,
+  "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
 const KINDS = "hotel|guest_house|hostel|camp_site|motel|apartment|alpine_hut|chalet|wilderness_hut";
 
 /** Towns/villages and places to sleep around a point, in one Overpass request. */
