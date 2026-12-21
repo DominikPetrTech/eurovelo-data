@@ -1,102 +1,164 @@
-# Sanity check 2026-12-14
+# Sanity check 2026-12-21
 
-87 findings (12 high).
+149 findings (18 high).
 
 | severity | route | what | detail |
 |---|---|---|---|
-| high | ev11 | trip: there and back (link) | turns back at 20.14844,46.17273 on trip 20.01441,46.12638 → 20.11519,46.35247 (bike) |
-| high | ev13 | trip: there and back (approach) | 290 m out and back at 22.71043,57.53831 on trip 22.71366,57.54081 → 22.56929,57.62169 (bike) |
-| high | ev13 | trip: there and back (approach) | turns back at 22.71028,57.53835 on trip 22.71366,57.54081 → 22.56929,57.62169 (bike) |
-| high | ev14 | trip: there and back (exit) | turns back at 14.89031,47.38447 on trip 15.34901,47.35262 → 14.91119,47.38267 (bike) |
-| high | ev14 | trip: there and back (approach) | turns back at 14.89031,47.38448 on trip 14.90414,47.38292 → 15.34799,47.35544 (bike) |
-| high | ev15 | trip: there and back (approach) | turns back at 7.76200,50.08329 on trip 7.73397,50.11068 → 7.63903,50.20311 (bike) |
-| high | ev2 | trip: there and back (approach) | 125 m out and back at 19.74631,52.48182 on trip 19.74441,52.48305 → 19.68781,52.53254 (bike) |
-| high | ev2 | trip: there and back (approach) | turns back at 13.03815,52.38968 on trip 13.04904,52.38720 → 12.91894,52.30900 (bike) |
-| high | ev4 | trip: there and back (exit) | turns back at 18.19921,49.75237 on trip 18.57238,49.94713 → 18.20025,49.74962 (bike) |
-| high | ev4 | trip: there and back (approach) | turns back at 16.60289,49.18346 on trip 16.59691,49.18134 → 16.63950,49.13799 (bike) |
-| high | ev6 | trip: there and back (detour) | turns back at 1.34780,47.59539 on trip 1.10628,47.46323 → 1.62235,47.75282 (bike) |
-| high | ev6 | trip: there and back (detour) | turns back at 1.34685,47.59464 on trip 1.62307,47.75535 → 1.10359,47.46461 (bike) |
+| high | ev15 | trip: there and back (exit) | turns back at 8.80276,46.68380 on trip 8.60048,46.63558 → 8.78819,46.68474 (bike) |
+| high | ev15 | trip: there and back (approach) | 105 m out and back at 8.41662,47.56894 on trip 8.41475,47.56987 → 8.79756,47.67904 (bike) |
+| high | ev2 | trip: there and back (approach) | turns back at -0.62298,51.48748 on trip -0.67307,51.49040 → -0.62327,51.46453 (bike) |
+| high | ev2 | trip: there and back (approach) | 650 m out and back at 30.24224,54.44734 on trip 30.24350,54.44352 → 30.48006,54.50769 (walk) |
+| high | ev2 | trip: there and back (approach) | turns back at 30.24244,54.44737 on trip 30.24350,54.44352 → 30.48006,54.50769 (walk) |
+| high | ev4 | trip: exit over closure | 50 m of the exit runs on jsdi-7315910 (trip 18.32275,49.88889 → 18.33752,49.94279) |
+| high | ev4 | trip: approach over closure | 50 m of the approach runs on jsdi-7315910 (trip 18.35430,49.94088 → 18.30786,49.87747) |
+| high | ev5 | trip: there and back (exit) | turns back at 8.70169,46.50252 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| high | ev5 | trip: there and back (exit) | turns back at 8.70334,46.50149 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| high | ev5 | trip: there and back (exit) | turns back at 8.69936,46.50164 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| high | ev6 | trip: there and back (detour) | 125 m out and back at 6.03188,47.22228 on trip 5.80879,47.16808 → 6.31092,47.33051 (bike) |
+| high | ev6 | trip: there and back (detour) | turns back at 6.04135,47.21776 on trip 5.80879,47.16808 → 6.31092,47.33051 (bike) |
+| high | ev6 | trip: there and back (detour) | 120 m out and back at 6.03166,47.22235 on trip 6.31409,47.33585 → 5.81544,47.17678 (bike) |
+| high | ev6 | trip: there and back (detour) | turns back at 6.06360,47.22685 on trip 6.31409,47.33585 → 5.81544,47.17678 (bike) |
+| high | ev6 | trip: there and back (exit) | 430 m out and back at 15.25162,48.21930 on trip 15.10184,48.20014 → 15.23923,48.21601 (walk) |
+| high | ev6 | trip: there and back (exit) | turns back at 15.25162,48.21930 on trip 15.10184,48.20014 → 15.23923,48.21601 (walk) |
+| high | ev6 | trip: there and back (detour) | turns back at 1.34783,47.59537 on trip 1.29666,47.52840 → 1.48839,47.66340 (bike) |
+| high | ev6 | trip: there and back (detour) | turns back at 1.34687,47.59465 on trip 1.48226,47.66547 → 1.29864,47.52720 (bike) |
 | medium | ev11 | long gap | 40.2 km at 20.8891,50.0145 |
 | medium | ev14 | long gap | 19.0 km at 19.3496,47.5964 |
 | medium | ev5 | long gap | 24.8 km at 7.3582,47.7512 |
 | medium | ev5 | long gap | 27.4 km at 17.1081,40.5832 |
-| low | ev11 | trip: there and back (ev) | turns back at 21.56476,53.08484 on trip 21.54526,53.05927 → 21.65244,53.11502 (walk) |
-| low | ev11 | trip: there and back (ev) | turns back at 21.56478,53.08467 on trip 21.64204,53.12274 → 21.54521,53.05752 (walk) |
-| low | ev11 | trip: there and back (ev) | 1355 m out and back at 20.14831,46.17276 on trip 20.01441,46.12638 → 20.11519,46.35247 (bike) |
-| low | ev11 | trip: there and back (ev) | 1495 m out and back at 20.11572,46.15829 on trip 20.12171,46.34522 → 19.99470,46.12684 (bike) |
-| low | ev13 | trip: there and back (ev) | 170 m out and back at 24.40382,58.40427 on trip 24.21975,58.30349 → 24.57732,58.24690 (bike) |
-| low | ev13 | trip: there and back (ev) | turns back at 24.40394,58.40424 on trip 24.21975,58.30349 → 24.57732,58.24690 (bike) |
-| low | ev13 | trip: there and back (ev) | 165 m out and back at 24.40385,58.40428 on trip 24.59076,58.24337 → 24.22012,58.30345 (bike) |
-| low | ev13 | trip: there and back (ev) | turns back at 24.49581,58.38763 on trip 24.59076,58.24337 → 24.22012,58.30345 (bike) |
-| low | ev13 | trip: there and back (ev) | turns back at 24.40402,58.40426 on trip 24.59076,58.24337 → 24.22012,58.30345 (bike) |
-| low | ev14 | trip: there and back (ev) | turns back at 16.08227,46.93066 on trip 16.29402,46.95377 → 15.78082,46.99860 (walk) |
-| low | ev14 | trip: there and back (ev) | turns back at 16.08232,46.93075 on trip 15.76403,46.99674 → 16.28244,46.95212 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.13588,47.58915 on trip 7.80833,47.56971 → 8.30270,47.60934 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.16710,47.59991 on trip 7.80833,47.56971 → 8.30270,47.60934 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.23136,47.61089 on trip 7.80833,47.56971 → 8.30270,47.60934 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.23138,47.61090 on trip 8.28560,47.60577 → 7.80869,47.57008 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.16709,47.59996 on trip 8.28560,47.60577 → 7.80869,47.57008 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.13595,47.58920 on trip 8.28560,47.60577 → 7.80869,47.57008 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.13587,47.58914 on trip 8.08299,47.56483 → 8.21293,47.61816 (bike) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.16711,47.59990 on trip 8.08299,47.56483 → 8.21293,47.61816 (bike) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.16710,47.59995 on trip 8.20837,47.62200 → 8.09058,47.56619 (bike) |
-| low | ev15 | trip: there and back (ev) | turns back at 8.13587,47.58914 on trip 8.20837,47.62200 → 8.09058,47.56619 (bike) |
-| low | ev15 | trip: there and back (ev) | turns back at 5.74153,51.99023 on trip 5.65101,51.95964 → 6.13324,51.79724 (walk) |
-| low | ev15 | trip: there and back (ev) | turns back at 7.32255,50.48925 on trip 7.62141,50.37104 → 7.31069,50.50158 (bike) |
-| low | ev2 | trip: there and back (ev) | 165 m out and back at 12.96417,52.36007 on trip 12.91802,52.32291 → 13.03402,52.38939 (bike) |
-| low | ev2 | trip: there and back (ev) | turns back at 12.96410,52.36003 on trip 13.04904,52.38720 → 12.91894,52.30900 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.22241,49.83406 on trip 18.19405,49.74924 → 18.56591,49.94738 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.28408,49.87307 on trip 18.19405,49.74924 → 18.56591,49.94738 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.32188,49.88566 on trip 18.19405,49.74924 → 18.56591,49.94738 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.32192,49.88570 on trip 18.57238,49.94713 → 18.20025,49.74962 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.28411,49.87308 on trip 18.57238,49.94713 → 18.20025,49.74962 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.22238,49.83406 on trip 18.57238,49.94713 → 18.20025,49.74962 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at -1.06868,48.99232 on trip -0.99176,48.94343 → -1.08008,49.08687 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at -1.06867,48.99232 on trip -1.09525,49.08715 → -0.98557,48.93890 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 16.56651,49.19336 on trip 16.82960,49.14898 → 16.48946,49.24050 (walk) |
-| low | ev4 | trip: there and back (ev) | turns back at -1.06868,48.99233 on trip -0.93109,48.95396 → -1.12175,49.16971 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at -1.06866,48.99230 on trip -1.13067,49.16223 → -0.92001,48.95677 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 16.56652,49.19335 on trip 16.43091,49.28341 → 16.89927,49.15724 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 16.56652,49.19335 on trip 16.89183,49.15344 → 16.43787,49.27748 (bike) |
-| low | ev4 | trip: there and back (ev) | 125 m out and back at 6.78025,51.20855 on trip 6.54654,51.22981 → 6.79247,51.18644 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 6.73696,51.19820 on trip 6.54654,51.22981 → 6.79247,51.18644 (bike) |
-| low | ev4 | trip: there and back (ev) | 125 m out and back at 6.78019,51.20855 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike) |
-| low | ev4 | trip: there and back (ev) | turns back at 6.73696,51.19819 on trip 6.78647,51.19059 → 6.55061,51.22934 (bike) |
-| low | ev5 | trip: there and back (ev) | turns back at 16.94875,40.61176 on trip 16.50201,40.72748 → 16.97313,40.60475 (bike) |
-| low | ev5 | trip: there and back (ev) | turns back at 16.94878,40.61176 on trip 16.98906,40.60890 → 16.50792,40.73389 (bike) |
-| low | ev6 | trip: there and back (ev) | 130 m out and back at 13.47183,48.57622 on trip 13.24226,48.61627 → 13.57169,48.56245 (bike) |
-| low | ev6 | trip: there and back (ev) | 365 m out and back at 13.47186,48.57626 on trip 13.57014,48.56275 → 13.23468,48.61102 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 13.47199,48.57621 on trip 13.57014,48.56275 → 13.23468,48.61102 (bike) |
-| low | ev6 | trip: there and back (ev) | 130 m out and back at 13.47183,48.57621 on trip 13.00758,48.73603 → 13.55295,48.57060 (bike) |
-| low | ev6 | trip: there and back (ev) | 370 m out and back at 13.47184,48.57624 on trip 13.54416,48.57700 → 13.01464,48.72766 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 13.47202,48.57621 on trip 13.54416,48.57700 → 13.01464,48.72766 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 1.32400,47.57457 on trip 1.15186,47.46481 → 1.61775,47.74643 (walk) |
-| low | ev6 | trip: there and back (ev) | turns back at 1.32308,47.57430 on trip 1.61448,47.73923 → 1.15415,47.46916 (walk) |
-| low | ev6 | trip: there and back (ev) | 300 m out and back at 6.36125,47.34467 on trip 6.20024,47.29627 → 6.56602,47.44213 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 6.36126,47.34458 on trip 6.20024,47.29627 → 6.56602,47.44213 (bike) |
-| low | ev6 | trip: there and back (ev) | 305 m out and back at 6.36124,47.34469 on trip 6.57223,47.44442 → 6.20998,47.30393 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 6.36126,47.34455 on trip 6.57223,47.44442 → 6.20998,47.30393 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 1.32401,47.57461 on trip 1.10628,47.46323 → 1.62235,47.75282 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 1.32398,47.57461 on trip 1.62307,47.75535 → 1.10359,47.46461 (bike) |
-| low | ev6 | trip: there and back (ev) | 360 m out and back at 13.47182,48.57621 on trip 13.52558,48.58874 → 13.28030,48.61272 (bike) |
-| low | ev6 | trip: there and back (ev) | turns back at 13.47194,48.57621 on trip 13.52558,48.58874 → 13.28030,48.61272 (bike) |
-| low | ev7 | trip: there and back (ev) | 1495 m out and back at 21.20055,64.62407 on trip 21.16636,64.66962 → 21.38720,64.50910 (bike) |
-| low | ev7 | trip: there and back (ev) | 120 m out and back at 21.17741,64.64017 on trip 21.16636,64.66962 → 21.38720,64.50910 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20044,64.62415 on trip 21.16636,64.66962 → 21.38720,64.50910 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20072,64.62000 on trip 21.16636,64.66962 → 21.38720,64.50910 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20068,64.62394 on trip 21.16636,64.66962 → 21.38720,64.50910 (bike) |
-| low | ev7 | trip: there and back (ev) | 115 m out and back at 21.17757,64.64016 on trip 21.39491,64.51303 → 21.16818,64.68359 (bike) |
-| low | ev7 | trip: there and back (ev) | 1495 m out and back at 21.20058,64.62406 on trip 21.39491,64.51303 → 21.16818,64.68359 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20060,64.62399 on trip 21.39491,64.51303 → 21.16818,64.68359 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20075,64.61998 on trip 21.39491,64.51303 → 21.16818,64.68359 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 21.20047,64.62413 on trip 21.39491,64.51303 → 21.16818,64.68359 (bike) |
-| low | ev7 | trip: there and back (ev) | turns back at 14.45529,49.11354 on trip 14.24973,49.26168 → 14.46270,49.09545 (bike) |
+| low | ev10 | trip: there and back (ev) | 435 m out and back at 11.10211,54.38804 on trip 11.10517,54.39156 → 11.12281,54.40341 (bike) |
+| low | ev10 | trip: there and back (ev) | 265 m out and back at 11.11597,54.40801 on trip 11.10517,54.39156 → 11.12281,54.40341 (bike) |
+| low | ev10 | trip: there and back (ev) | turns back at 11.10217,54.38811 on trip 11.10517,54.39156 → 11.12281,54.40341 (bike) |
+| low | ev10 | trip: there and back (ev) | turns back at 11.11590,54.40788 on trip 11.10517,54.39156 → 11.12281,54.40341 (bike) |
+| low | ev10 | trip: there and back (ev) | 265 m out and back at 11.11597,54.40801 on trip 11.12405,54.40341 → 11.11805,54.39117 (bike) |
+| low | ev10 | trip: there and back (ev) | 820 m out and back at 11.10218,54.38802 on trip 11.12405,54.40341 → 11.11805,54.39117 (bike) |
+| low | ev10 | trip: there and back (ev) | turns back at 11.11588,54.40789 on trip 11.12405,54.40341 → 11.11805,54.39117 (bike) |
+| low | ev10 | trip: there and back (ev) | turns back at 11.10226,54.38810 on trip 11.12405,54.40341 → 11.11805,54.39117 (bike) |
+| low | ev11 | trip: there and back (ev) | 1490 m out and back at 21.29516,48.02631 on trip 21.13704,47.98098 → 21.36109,48.16988 (walk) |
+| low | ev11 | trip: there and back (ev) | 670 m out and back at 21.26630,48.02923 on trip 21.13704,47.98098 → 21.36109,48.16988 (walk) |
+| low | ev11 | trip: there and back (ev) | turns back at 21.29498,48.02633 on trip 21.13704,47.98098 → 21.36109,48.16988 (walk) |
+| low | ev11 | trip: there and back (ev) | turns back at 21.26644,48.02922 on trip 21.13704,47.98098 → 21.36109,48.16988 (walk) |
+| low | ev11 | trip: there and back (ev) | 1490 m out and back at 21.26631,48.02923 on trip 21.36111,48.16993 → 21.13278,47.98199 (walk) |
+| low | ev11 | trip: there and back (ev) | 675 m out and back at 21.29515,48.02632 on trip 21.36111,48.16993 → 21.13278,47.98199 (walk) |
+| low | ev11 | trip: there and back (ev) | turns back at 21.26644,48.02922 on trip 21.36111,48.16993 → 21.13278,47.98199 (walk) |
+| low | ev11 | trip: there and back (ev) | turns back at 21.29501,48.02633 on trip 21.36111,48.16993 → 21.13278,47.98199 (walk) |
+| low | ev11 | trip: there and back (ev) | 150 m out and back at 25.81057,57.03771 on trip 25.23742,57.07024 → 25.80218,57.03403 (walk) |
+| low | ev11 | trip: there and back (ev) | turns back at 25.81047,57.03778 on trip 25.23742,57.07024 → 25.80218,57.03403 (walk) |
+| low | ev14 | trip: there and back (ev) | turns back at 15.32667,47.18027 on trip 15.43519,47.06103 → 15.31718,47.29215 (bike) |
+| low | ev14 | trip: there and back (ev) | turns back at 15.32669,47.18027 on trip 15.31461,47.28709 → 15.43727,47.05190 (bike) |
+| low | ev14 | trip: there and back (ev) | 800 m out and back at 12.99776,47.30143 on trip 12.82945,47.28495 → 12.99513,47.30808 (walk) |
+| low | ev14 | trip: there and back (ev) | turns back at 16.08227,46.93066 on trip 16.22412,46.94745 → 15.95810,46.95492 (bike) |
+| low | ev14 | trip: there and back (ev) | turns back at 16.08226,46.93072 on trip 15.96028,46.95392 → 16.23753,46.94873 (bike) |
+| low | ev14 | trip: there and back (ev) | turns back at 15.32668,47.18027 on trip 15.71731,47.09592 → 15.34327,47.20087 (bike) |
+| low | ev14 | trip: there and back (ev) | 95 m out and back at 15.44633,47.03472 on trip 15.33764,47.20024 → 15.70907,47.09521 (bike) |
+| low | ev14 | trip: there and back (ev) | turns back at 15.32662,47.18026 on trip 15.33764,47.20024 → 15.70907,47.09521 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 6.71558,51.45601 on trip 6.50150,51.66354 → 6.73154,51.35966 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 6.71559,51.45598 on trip 6.71889,51.35840 → 6.48885,51.65198 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68345,46.64975 on trip 8.79585,46.68079 → 8.59461,46.63542 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68566,46.65023 on trip 8.79585,46.68079 → 8.59461,46.63542 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68171,46.65224 on trip 8.79585,46.68079 → 8.59461,46.63542 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.67927,46.65330 on trip 8.79585,46.68079 → 8.59461,46.63542 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.67931,46.65331 on trip 8.60048,46.63558 → 8.78819,46.68474 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68563,46.65024 on trip 8.60048,46.63558 → 8.78819,46.68474 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68344,46.64977 on trip 8.60048,46.63558 → 8.78819,46.68474 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 8.68752,46.64992 on trip 8.60048,46.63558 → 8.78819,46.68474 (bike) |
+| low | ev15 | trip: there and back (ev) | turns back at 7.73208,48.54548 on trip 7.72019,48.55239 → 7.94001,48.76291 (bike) |
+| low | ev17 | trip: there and back (ev) | 115 m out and back at 4.78160,45.58276 on trip 4.81187,45.62269 → 4.79355,45.57182 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.80848,45.61146 on trip 4.81187,45.62269 → 4.79355,45.57182 (bike) |
+| low | ev17 | trip: there and back (ev) | 115 m out and back at 4.78152,45.58254 on trip 4.79295,45.56010 → 4.81369,45.62686 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.80843,45.61141 on trip 4.79295,45.56010 → 4.81369,45.62686 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 6.85274,46.38533 on trip 7.03270,46.14635 → 6.70676,46.40776 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 6.85275,46.38533 on trip 6.69577,46.40794 → 7.04436,46.14224 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.89387,45.78206 on trip 5.03801,45.79807 → 4.82854,45.68259 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.82121,45.73122 on trip 5.03801,45.79807 → 4.82854,45.68259 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.82220,45.73171 on trip 4.83587,45.69047 → 5.03385,45.78816 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.89375,45.78206 on trip 4.83587,45.69047 → 5.03385,45.78816 (bike) |
+| low | ev17 | trip: there and back (ev) | 140 m out and back at 4.78184,44.80012 on trip 4.88413,44.91688 → 4.75602,44.76017 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.86348,44.91671 on trip 4.88413,44.91688 → 4.75602,44.76017 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.85068,44.88065 on trip 4.88413,44.91688 → 4.75602,44.76017 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.76661,44.77075 on trip 4.88413,44.91688 → 4.75602,44.76017 (bike) |
+| low | ev17 | trip: there and back (ev) | 160 m out and back at 4.78188,44.80007 on trip 4.75701,44.76180 → 4.88059,44.91317 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.76708,44.77062 on trip 4.75701,44.76180 → 4.88059,44.91317 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.78182,44.80014 on trip 4.75701,44.76180 → 4.88059,44.91317 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.85062,44.88064 on trip 4.75701,44.76180 → 4.88059,44.91317 (bike) |
+| low | ev17 | trip: there and back (ev) | turns back at 4.86355,44.91670 on trip 4.75701,44.76180 → 4.88059,44.91317 (bike) |
+| low | ev2 | trip: there and back (ev) | 160 m out and back at 6.63401,52.07118 on trip 6.55732,52.12559 → 6.75835,52.03757 (walk) |
+| low | ev2 | trip: there and back (ev) | turns back at 6.63735,52.07224 on trip 6.55732,52.12559 → 6.75835,52.03757 (walk) |
+| low | ev2 | trip: there and back (ev) | 115 m out and back at 6.63692,52.07219 on trip 6.76922,52.04109 → 6.55383,52.11790 (walk) |
+| low | ev2 | trip: there and back (ev) | 160 m out and back at 6.63396,52.07118 on trip 6.76922,52.04109 → 6.55383,52.11790 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 18.32189,49.88566 on trip 18.29823,49.87362 → 18.35872,49.94579 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 18.32192,49.88570 on trip 18.35430,49.94088 → 18.30786,49.87747 (walk) |
+| low | ev4 | trip: there and back (ev) | 110 m out and back at 19.21099,50.03444 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
+| low | ev4 | trip: there and back (ev) | 110 m out and back at 19.36184,50.05198 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 19.13850,50.00149 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
+| low | ev4 | trip: there and back (ev) | 105 m out and back at 19.36169,50.05202 on trip 19.58539,50.01667 → 19.02247,49.99052 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 19.13854,50.00150 on trip 19.58539,50.01667 → 19.02247,49.99052 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 18.32189,49.88566 on trip 18.28634,49.87133 → 18.36996,49.94304 (bike) |
+| low | ev4 | trip: there and back (ev) | turns back at 18.32192,49.88570 on trip 18.36862,49.94592 → 18.29441,49.87390 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 9.03480,45.73560 on trip 9.04231,45.77914 → 9.09584,45.50505 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 9.05230,45.71092 on trip 9.04231,45.77914 → 9.09584,45.50505 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 9.05226,45.71090 on trip 9.09511,45.50473 → 9.04454,45.78653 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 9.03476,45.73559 on trip 9.09511,45.50473 → 9.04454,45.78653 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 12.68839,41.81686 on trip 12.61080,41.84521 → 12.77796,41.82206 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 12.68843,41.81688 on trip 12.77887,41.82710 → 12.59952,41.84104 (bike) |
+| low | ev5 | trip: there and back (ev) | turns back at 2.82189,50.42188 on trip 2.55377,50.45764 → 2.88577,50.48102 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 2.82181,50.42190 on trip 2.88650,50.48578 → 2.55487,50.46645 (walk) |
+| low | ev5 | trip: there and back (ev) | 115 m out and back at 8.58576,46.65887 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | 135 m out and back at 8.58461,46.53014 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58819,46.64887 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.59115,46.64713 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56838,46.54857 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56987,46.54641 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56679,46.54822 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56783,46.54594 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57098,46.54447 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56887,46.54485 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57073,46.54412 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57085,46.54373 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57232,46.54255 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57213,46.54235 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58076,46.53257 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58122,46.53367 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58941,46.53233 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58862,46.53016 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.59232,46.53097 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
+| low | ev5 | trip: there and back (ev) | 130 m out and back at 8.58457,46.53027 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | 110 m out and back at 8.58551,46.65894 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.59231,46.53097 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58867,46.53010 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58941,46.53233 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58122,46.53367 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57147,46.54252 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57130,46.54279 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57087,46.54368 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57072,46.54405 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56887,46.54485 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.57091,46.54441 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56781,46.54587 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56679,46.54821 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56976,46.54639 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.56826,46.54855 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.59120,46.64709 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev5 | trip: there and back (ev) | turns back at 8.58823,46.64886 on trip 8.70916,46.50762 → 8.58154,46.68081 (walk) |
+| low | ev6 | trip: there and back (ev) | 1495 m out and back at 17.87637,47.74576 on trip 18.17374,47.74245 → 17.87312,47.73965 (bike) |
+| low | ev6 | trip: there and back (ev) | 125 m out and back at 13.47183,48.57620 on trip 13.21286,48.63388 → 13.60847,48.56601 (walk) |
+| low | ev6 | trip: there and back (ev) | 370 m out and back at 13.47184,48.57623 on trip 13.61740,48.55686 → 13.20317,48.63290 (walk) |
+| low | ev6 | trip: there and back (ev) | turns back at 13.47204,48.57621 on trip 13.61740,48.55686 → 13.20317,48.63290 (walk) |
+| low | ev6 | trip: there and back (ev) | 125 m out and back at 13.47188,48.57620 on trip 13.18609,48.63576 → 13.62573,48.55710 (bike) |
+| low | ev6 | trip: there and back (ev) | 365 m out and back at 13.47185,48.57620 on trip 13.63439,48.55486 → 13.18293,48.64527 (bike) |
+| low | ev6 | trip: there and back (ev) | turns back at 13.47198,48.57621 on trip 13.63439,48.55486 → 13.18293,48.64527 (bike) |
+| low | ev6 | trip: there and back (ev) | turns back at 1.32400,47.57459 on trip 1.29666,47.52840 → 1.48839,47.66340 (bike) |
+| low | ev6 | trip: there and back (ev) | turns back at 1.32395,47.57461 on trip 1.48226,47.66547 → 1.29864,47.52720 (bike) |
+| low | ev7 | trip: there and back (ev) | turns back at 14.45531,49.11353 on trip 14.29958,49.25678 → 14.45754,49.11204 (bike) |
+| low | ev7 | trip: there and back (ev) | turns back at 14.45530,49.11354 on trip 14.25978,49.26601 → 14.47094,49.09375 (bike) |
+| low | ev7 | trip: there and back (ev) | turns back at 14.45530,49.11354 on trip 14.45157,49.10010 → 14.25535,49.26428 (bike) |
+| low | ev9 | duplicate? | jsdi-7453277 overlaps ev9-cz-zeruvky-iii5709-2026 |
 
 ## Detours ridden
 
 | route | closure | closed m | detour m | trip m | ×straight | signed |
 |---|---|---|---|---|---|---|
-| ev4 | jsdi-7227463 | 190 | 285 | 6079 | 0.98 |  |
+| ev4 | jsdi-7227463 | 190 | 284 | 6077 | 0.98 |  |
 | ev4 | jsdi-7402250 | 114 | 1945 | 6789 | 1.11 |  |
 | ev4 | jsdi-7315910 | 35 | 1570 | 7138 | 1.18 | yes |
 | ev6 | ev6-fr-vineuil-passerelle-2026 | 1870 | 3732 | 8912 | 1.13 |  |
@@ -108,191 +170,203 @@
 | ev7 | jsdi-7011399 | 352 | 665 | 6109 | 0.96 |  |
 | ev9 | ev9-pl-glucholazy-river-2026 | 1118 | 2756 | 5787 | 0.81 |  |
 | ev9 | ev9-cz-mikulovice-bela-path2-2026 | 430 | 1670 | 6701 | 1.04 |  |
-| ev9 | jsdi-7438476 | 9 | 441 | 6196 | 1.03 |  |
-| ev9 | jsdi-7236966 | 1395 | 5965 | 10740 | 1.45 |  |
 | ev9 | ev9-cz-zeruvky-iii5709-2026 | 815 | 2134 | 6476 | 0.95 | yes |
 | ev9 | ev9-cz-blucina-dunavka-2026 | 701 | 5295 | 7480 | 1.12 |  |
-| ev9 | jsdi-7300955 | 734 | 985 | 6873 | 1.02 |  |
 | ev13 | jsdi-7370154 | 204 | 6794 | 10790 | 1.74 |  |
-| ev13 | jsdi-7381154 | 88 | 388 | 6305 | 1.04 |  |
 
-## Random trips (176)
+## Random trips (192)
 
 | route | mode | from | to | km | there-and-back | m over closure | failed |
 |---|---|---|---|---|---|---|---|
-| ev2 | bike | 22.0920,52.6791 | 22.4314,52.5805 | 37 | 0 | 0 | 0 |
-| ev2 | bike | 22.4407,52.5861 | 22.0873,52.6833 | 32.7 | 0 | 0 | 0 |
-| ev2 | bike | -4.2170,53.1775 | -4.0493,52.9488 | 60.7 | 0 | 0 | 0 |
-| ev2 | bike | -4.0607,52.9431 | -4.2178,53.1664 | 61.2 | 0 | 0 | 0 |
-| ev2 | walk | 0.6770,51.7415 | 0.9018,51.8909 | 39.1 | 0 | 0 | 0 |
-| ev2 | walk | 0.9038,51.8932 | 0.6744,51.7257 | 42.8 | 0 | 0 | 0 |
-| ev2 | bike | 32.4116,54.8904 | 33.1656,54.9390 | 52.3 | 0 | 0 | 0 |
-| ev2 | bike | 33.1498,54.9366 | 32.4320,54.8861 | 51.2 | 0 | 0 | 0 |
-| ev2 | bike | 19.6828,52.5264 | 19.7478,52.4763 | 9.4 | 0 | 0 | 0 |
-| ev2 | bike | 19.7444,52.4830 | 19.6878,52.5325 | 7.8 | 1 | 0 | 0 |
-| ev2 | walk | 0.3434,51.7385 | 0.7055,51.7567 | 43.6 | 0 | 0 | 0 |
-| ev2 | walk | 0.7331,51.7624 | 0.3513,51.7320 | 41.3 | 0 | 0 | 0 |
-| ev2 | bike | 12.9180,52.3229 | 13.0340,52.3894 | 14.1 | 1 | 0 | 0 |
-| ev2 | bike | 13.0490,52.3872 | 12.9189,52.3090 | 23.2 | 2 | 0 | 0 |
-| ev2 | bike | 36.0188,55.5803 | 36.5350,55.6783 | 47.1 | 0 | 0 | 0 |
-| ev2 | bike | 36.5297,55.6686 | 36.0124,55.5878 | 47.9 | 0 | 0 | 0 |
-| ev4 | bike | 18.1941,49.7492 | 18.5659,49.9474 | 58.7 | 3 | 0 | 0 |
-| ev4 | bike | 18.5724,49.9471 | 18.2003,49.7496 | 58.8 | 4 | 0 | 0 |
-| ev4 | bike | -0.9918,48.9434 | -1.0801,49.0869 | 42 | 1 | 0 | 0 |
-| ev4 | bike | -1.0952,49.0871 | -0.9856,48.9389 | 33.4 | 1 | 0 | 0 |
-| ev4 | walk | 16.5008,49.2413 | 16.8092,49.1396 | 34.8 | 0 | 0 | 0 |
-| ev4 | walk | 16.8296,49.1490 | 16.4895,49.2405 | 38.1 | 1 | 0 | 0 |
-| ev4 | bike | -0.9311,48.9540 | -1.1217,49.1697 | 56.8 | 1 | 0 | 0 |
-| ev4 | bike | -1.1307,49.1622 | -0.9200,48.9568 | 57.7 | 1 | 0 | 0 |
-| ev4 | bike | 16.5969,49.1813 | 16.6395,49.1380 | 10.4 | 1 | 0 | 0 |
-| ev4 | bike | 16.6618,49.1478 | 16.5886,49.1848 | 10.7 | 0 | 0 | 0 |
-| ev4 | walk | 0.3076,49.3441 | 0.2533,49.4206 | 14.4 | 0 | 0 | 0 |
-| ev4 | walk | 0.2648,49.4134 | 0.3104,49.3418 | 12.7 | 0 | 0 | 0 |
-| ev4 | bike | 16.4309,49.2834 | 16.8993,49.1572 | 56.3 | 1 | 0 | 0 |
-| ev4 | bike | 16.8918,49.1534 | 16.4379,49.2775 | 54 | 1 | 0 | 0 |
-| ev4 | bike | 6.5465,51.2298 | 6.7925,51.1864 | 24 | 2 | 0 | 0 |
-| ev4 | bike | 6.7865,51.1906 | 6.5506,51.2293 | 23 | 2 | 0 | 0 |
-| ev6 | bike | 13.2423,48.6163 | 13.5717,48.5624 | 31.7 | 1 | 0 | 0 |
-| ev6 | bike | 13.5701,48.5627 | 13.2347,48.6110 | 32.1 | 2 | 0 | 0 |
-| ev6 | bike | 13.0076,48.7360 | 13.5530,48.5706 | 60.7 | 1 | 0 | 0 |
-| ev6 | bike | 13.5442,48.5770 | 13.0146,48.7277 | 58 | 2 | 0 | 0 |
-| ev6 | walk | 1.1519,47.4648 | 1.6177,47.7464 | 56 | 1 | 0 | 0 |
-| ev6 | walk | 1.6145,47.7392 | 1.1542,47.4692 | 54.4 | 1 | 0 | 0 |
-| ev6 | bike | 6.2002,47.2963 | 6.5660,47.4421 | 47.8 | 2 | 0 | 0 |
-| ev6 | bike | 6.5722,47.4444 | 6.2100,47.3039 | 46.8 | 2 | 0 | 0 |
-| ev6 | bike | 1.1063,47.4632 | 1.6223,47.7528 | 60.4 | 2 | 0 | 0 |
-| ev6 | bike | 1.6231,47.7553 | 1.1036,47.4646 | 61.3 | 2 | 0 | 0 |
-| ev6 | walk | 19.0702,45.7850 | 18.9849,45.6492 | 35 | 0 | 0 | 0 |
-| ev6 | walk | 18.9956,45.6461 | 19.0706,45.7889 | 35.8 | 0 | 0 | 0 |
-| ev6 | bike | 13.2825,48.6060 | 13.5183,48.5811 | 27.5 | 0 | 0 | 0 |
-| ev6 | bike | 13.5256,48.5887 | 13.2803,48.6127 | 23.5 | 2 | 0 | 0 |
-| ev6 | bike | 28.7733,44.5717 | 28.6353,44.3420 | 39.8 | 0 | 0 | 0 |
-| ev6 | bike | 28.6417,44.3427 | 28.7699,44.5744 | 35.4 | 0 | 0 | 0 |
-| ev7 | bike | 13.3901,51.2151 | 13.8944,50.9862 | 54.1 | 0 | 0 | 0 |
-| ev7 | bike | 13.8831,50.9835 | 13.4035,51.2113 | 50.6 | 0 | 0 | 0 |
-| ev7 | bike | 21.1664,64.6696 | 21.3872,64.5091 | 32.3 | 5 | 0 | 0 |
-| ev7 | bike | 21.3949,64.5130 | 21.1682,64.6836 | 35.6 | 5 | 0 | 0 |
-| ev7 | walk | 13.4122,51.2287 | 13.8870,50.9659 | 55.5 | 0 | 0 | 0 |
-| ev7 | walk | 13.8865,50.9662 | 13.4084,51.2366 | 58 | 0 | 0 | 0 |
-| ev7 | bike | 23.6208,69.5490 | 23.4198,69.1572 | 50.9 | 0 | 0 | 0 |
-| ev7 | bike | 23.4106,69.1524 | 23.6070,69.5351 | 50 | 0 | 0 | 0 |
-| ev7 | bike | 14.2497,49.2617 | 14.4627,49.0955 | 38.9 | 1 | 0 | 0 |
-| ev7 | bike | 14.4629,49.1015 | 14.2553,49.2674 | 37.7 | 0 | 0 | 0 |
-| ev7 | walk | 16.9327,62.0100 | 16.3797,61.7481 | 51.6 | 0 | 0 | 0 |
-| ev7 | walk | 16.3742,61.7467 | 16.9373,62.0115 | 52.2 | 0 | 0 | 0 |
-| ev7 | bike | 13.6152,51.0902 | 13.6726,51.0701 | 9 | 0 | 0 | 0 |
-| ev7 | bike | 13.6685,51.0764 | 13.6241,51.0995 | 5.8 | 0 | 0 | 0 |
-| ev7 | bike | 12.9624,53.2699 | 13.0670,53.1448 | 25.9 | 0 | 0 | 0 |
-| ev7 | bike | 13.0741,53.1419 | 12.9588,53.2762 | 27.7 | 0 | 0 | 0 |
-| ev9 | bike | 17.3463,50.3818 | 17.2436,50.2629 | 22.5 | 0 | 0 | 0 |
-| ev9 | bike | 17.2390,50.2613 | 17.3513,50.3754 | 22.1 | 0 | 0 | 0 |
-| ev9 | bike | 16.5761,48.9584 | 16.5995,48.7998 | 36.1 | 0 | 0 | 0 |
-| ev9 | bike | 16.6062,48.8047 | 16.5780,48.9605 | 36.9 | 0 | 0 | 0 |
-| ev9 | walk | 17.3742,50.3292 | 17.1986,50.2263 | 21.8 | 0 | 0 | 0 |
-| ev9 | walk | 17.2003,50.2287 | 17.3822,50.3302 | 23.2 | 0 | 0 | 0 |
-| ev9 | bike | 17.0611,51.1035 | 16.7200,51.0207 | 34.7 | 0 | 0 | 0 |
-| ev9 | bike | 16.7264,51.0202 | 17.0707,51.1148 | 33.7 | 0 | 0 | 0 |
-| ev9 | bike | 16.6282,49.1388 | 16.5992,48.9813 | 24.1 | 0 | 0 | 0 |
-| ev9 | bike | 16.5987,48.9845 | 16.6300,49.1343 | 23.4 | 0 | 0 | 0 |
-| ev9 | walk | 14.7120,46.2147 | 14.5994,46.2176 | 11.7 | 0 | 0 | 0 |
-| ev9 | walk | 14.6014,46.2163 | 14.7331,46.2218 | 13.7 | 0 | 0 | 0 |
-| ev9 | bike | 16.6763,49.2268 | 16.5579,48.9007 | 54.7 | 0 | 0 | 0 |
-| ev9 | bike | 16.5627,48.8930 | 16.6705,49.2343 | 54 | 0 | 0 | 0 |
-| ev9 | bike | 17.2197,52.4635 | 16.9496,52.4002 | 25.3 | 0 | 0 | 0 |
-| ev9 | bike | 16.9471,52.3979 | 17.2245,52.4551 | 27.4 | 0 | 0 | 0 |
-| ev13 | bike | 14.6966,48.5477 | 14.7694,48.7495 | 47.9 | 0 | 0 | 0 |
-| ev13 | bike | 14.7786,48.7422 | 14.7129,48.5571 | 44.6 | 0 | 0 | 0 |
-| ev13 | bike | 24.2197,58.3035 | 24.5773,58.2469 | 50 | 2 | 0 | 0 |
-| ev13 | bike | 24.5908,58.2434 | 24.2201,58.3035 | 50.4 | 3 | 0 | 0 |
-| ev13 | walk | 14.6890,48.7037 | 15.0021,48.7822 | 42.3 | 0 | 0 | 0 |
-| ev13 | walk | 14.9972,48.7983 | 14.6790,48.7066 | 45.7 | 0 | 0 | 0 |
-| ev13 | bike | 14.1829,53.9394 | 13.7506,54.1206 | 49 | 0 | 0 | 0 |
-| ev13 | bike | 13.7529,54.1264 | 14.1723,53.9460 | 50.2 | 0 | 0 | 0 |
-| ev13 | bike | 14.6941,48.6502 | 14.9898,48.8450 | 64.5 | 0 | 0 | 0 |
-| ev13 | bike | 14.9905,48.8357 | 14.6868,48.6494 | 64.7 | 0 | 0 | 0 |
-| ev13 | walk | 22.4152,44.6901 | 22.6480,44.6103 | 24.7 | 0 | 0 | 0 |
-| ev13 | walk | 22.6538,44.6101 | 22.4189,44.6915 | 25 | 0 | 0 | 0 |
-| ev13 | bike | 14.7480,48.7458 | 14.8765,48.7736 | 19.6 | 0 | 0 | 0 |
-| ev13 | bike | 14.8882,48.7858 | 14.7566,48.7414 | 19.1 | 0 | 0 | 0 |
-| ev13 | bike | 22.7137,57.5408 | 22.5693,57.6217 | 14.3 | 2 | 0 | 0 |
-| ev13 | bike | 22.5794,57.6230 | 22.6888,57.5405 | 12.1 | 0 | 0 | 0 |
-| ev14 | bike | 15.3490,47.3526 | 14.9112,47.3827 | 57.1 | 1 | 0 | 0 |
-| ev14 | bike | 14.9041,47.3829 | 15.3480,47.3554 | 55.2 | 1 | 0 | 0 |
-| ev14 | bike | 19.7368,47.7810 | 19.6586,47.5520 | 37.6 | 0 | 0 | 0 |
-| ev14 | bike | 19.6419,47.5508 | 19.7293,47.7950 | 39.5 | 0 | 0 | 0 |
-| ev14 | walk | 16.2940,46.9538 | 15.7808,46.9986 | 58.2 | 1 | 0 | 0 |
-| ev14 | walk | 15.7640,46.9967 | 16.2824,46.9521 | 57.1 | 1 | 0 | 0 |
-| ev14 | bike | 18.9681,47.4472 | 18.6931,47.3175 | 46 | 0 | 0 | 0 |
-| ev14 | bike | 18.7005,47.3071 | 18.9543,47.4509 | 44 | 0 | 0 | 0 |
-| ev14 | bike | 19.6783,47.6688 | 19.5195,47.5603 | 31.7 | 0 | 0 | 0 |
-| ev14 | bike | 19.5156,47.5651 | 19.6817,47.6797 | 31.4 | 0 | 0 | 0 |
-| ev14 | walk | 20.6950,47.7027 | 20.4815,47.9289 | 32.9 | 0 | 0 | 0 |
-| ev14 | walk | 20.4808,47.9314 | 20.7009,47.7061 | 32.2 | 0 | 0 | 0 |
-| ev14 | bike | 14.5153,47.4956 | 14.0186,47.4817 | 54 | 0 | 0 | 0 |
-| ev14 | bike | 14.0278,47.4933 | 14.5085,47.4962 | 52.8 | 0 | 0 | 0 |
-| ev14 | bike | 14.0838,47.5032 | 13.4706,47.3768 | 58.6 | 0 | 0 | 0 |
-| ev14 | bike | 13.4765,47.3864 | 14.0846,47.5017 | 59.1 | 0 | 0 | 0 |
-| ev15 | bike | 5.3465,51.9713 | 5.5994,51.9635 | 33.3 | 0 | 0 | 0 |
-| ev15 | bike | 5.5818,51.9582 | 5.3413,51.9816 | 30.4 | 0 | 0 | 0 |
-| ev15 | bike | 9.2269,46.7745 | 9.1015,46.7660 | 11 | 0 | 0 | 0 |
-| ev15 | bike | 9.1129,46.7646 | 9.2356,46.7848 | 15.3 | 0 | 0 | 0 |
-| ev15 | walk | 7.8083,47.5697 | 8.3027,47.6093 | 53.7 | 3 | 0 | 0 |
-| ev15 | walk | 8.2856,47.6058 | 7.8087,47.5701 | 59.2 | 3 | 0 | 0 |
-| ev15 | bike | 7.6410,50.2009 | 7.7255,50.1097 | 15.2 | 0 | 0 | 0 |
-| ev15 | bike | 7.7340,50.1107 | 7.6390,50.2031 | 23.4 | 1 | 0 | 0 |
-| ev15 | bike | 8.0830,47.5648 | 8.2129,47.6182 | 19.7 | 2 | 0 | 0 |
-| ev15 | bike | 8.2084,47.6220 | 8.0906,47.5662 | 12.7 | 2 | 0 | 0 |
-| ev15 | walk | 5.6510,51.9596 | 6.1332,51.7972 | 57 | 1 | 0 | 0 |
-| ev15 | walk | 6.1383,51.7990 | 5.6707,51.9634 | 56.3 | 0 | 0 | 0 |
-| ev15 | bike | 7.5237,47.8954 | 7.5065,47.8175 | 12.2 | 0 | 0 | 0 |
-| ev15 | bike | 7.4979,47.8117 | 7.5248,47.8958 | 11.1 | 0 | 0 | 0 |
-| ev15 | bike | 7.3111,50.5002 | 7.6192,50.3803 | 38.5 | 0 | 0 | 0 |
-| ev15 | bike | 7.6214,50.3710 | 7.3107,50.5016 | 40.1 | 1 | 0 | 0 |
-| ev11 | bike | 26.7925,56.8023 | 26.1384,56.8673 | 51.9 | 0 | 0 | 0 |
-| ev11 | bike | 26.1278,56.8632 | 26.7906,56.8013 | 51.3 | 0 | 0 | 0 |
-| ev11 | bike | 20.8388,49.1951 | 20.7642,49.2886 | 38.9 | 0 | 0 | 0 |
-| ev11 | bike | 20.7724,49.2920 | 20.8274,49.1986 | 33.1 | 0 | 0 | 0 |
-| ev11 | walk | 21.5453,53.0593 | 21.6524,53.1150 | 11.6 | 1 | 0 | 0 |
-| ev11 | walk | 21.6420,53.1227 | 21.5452,53.0575 | 18.2 | 1 | 0 | 0 |
-| ev11 | bike | 20.5742,44.8695 | 20.4627,44.8148 | 15.4 | 0 | 0 | 0 |
-| ev11 | bike | 20.4556,44.8242 | 20.5647,44.8571 | 13.2 | 0 | 0 | 0 |
-| ev11 | bike | 26.3154,64.7808 | 26.0838,64.7908 | 13 | 0 | 0 | 0 |
-| ev11 | bike | 26.0897,64.7923 | 26.3318,64.7737 | 12.1 | 0 | 0 | 0 |
-| ev11 | walk | 20.6082,51.1754 | 20.9250,51.2714 | 30.8 | 0 | 0 | 0 |
-| ev11 | walk | 20.9206,51.2692 | 20.6333,51.1834 | 28.1 | 0 | 0 | 0 |
-| ev11 | bike | 22.0456,42.6229 | 22.0923,42.7862 | 21.3 | 0 | 0 | 0 |
-| ev11 | bike | 22.0947,42.7811 | 22.0489,42.6211 | 21.8 | 0 | 0 | 0 |
-| ev11 | bike | 20.0144,46.1264 | 20.1152,46.3525 | 49.6 | 2 | 0 | 0 |
-| ev11 | bike | 20.1217,46.3452 | 19.9947,46.1268 | 59.3 | 1 | 0 | 0 |
-| ev5 | bike | 12.9132,41.8241 | 13.0278,41.8218 | 18.4 | 0 | 0 | 0 |
-| ev5 | bike | 13.0476,41.8221 | 12.9103,41.8263 | 18 | 0 | 0 | 0 |
-| ev5 | bike | 7.2661,48.7381 | 7.4219,48.7700 | 15.7 | 0 | 0 | 0 |
-| ev5 | bike | 7.4029,48.7586 | 7.2599,48.7398 | 17.9 | 0 | 0 | 0 |
-| ev5 | walk | 1.6674,50.9937 | 1.8785,50.9302 | 21.2 | 0 | 0 | 0 |
-| ev5 | walk | 1.8650,50.9383 | 1.6744,50.9897 | 18.7 | 0 | 0 | 0 |
-| ev5 | bike | 16.5020,40.7275 | 16.9731,40.6047 | 55 | 1 | 0 | 0 |
-| ev5 | bike | 16.9891,40.6089 | 16.5079,40.7339 | 55.2 | 1 | 0 | 0 |
-| ev5 | bike | 7.0086,48.9751 | 7.1255,48.7202 | 61 | 0 | 0 | 0 |
-| ev5 | bike | 7.1293,48.7145 | 7.0064,48.9895 | 63.4 | 0 | 0 | 0 |
-| ev5 | walk | 2.9193,50.5481 | 2.9665,50.5807 | 8 | 0 | 0 | 0 |
-| ev5 | walk | 2.9627,50.5738 | 2.9247,50.5510 | 5.9 | 0 | 0 | 0 |
-| ev5 | bike | 10.1081,44.8024 | 10.0490,44.5877 | 38.3 | 0 | 0 | 0 |
-| ev5 | bike | 10.0475,44.5876 | 10.1081,44.8023 | 38.5 | 0 | 0 | 0 |
-| ev5 | bike | 15.7293,41.1015 | 15.7369,41.0067 | 17.3 | 0 | 0 | 0 |
-| ev5 | bike | 15.7460,41.0001 | 15.7166,41.1003 | 19.6 | 0 | 0 | 0 |
-| ev10 | bike | 21.4960,61.8429 | 21.5772,61.7425 | 16.9 | 0 | 0 | 0 |
-| ev10 | bike | 21.5632,61.7367 | 21.4920,61.8480 | 19.1 | 0 | 0 | 0 |
-| ev10 | bike | 19.0446,63.2784 | 18.9795,63.5025 | 34.5 | 0 | 0 | 0 |
-| ev10 | bike | 18.9727,63.4963 | 19.0645,63.2851 | 31.6 | 0 | 0 | 0 |
-| ev10 | walk | 22.4745,58.2863 | 22.6378,58.3838 | 20.1 | 0 | 0 | 0 |
-| ev10 | walk | 22.6402,58.3798 | 22.4682,58.2843 | 19.8 | 0 | 0 | 0 |
-| ev10 | bike | 10.2678,54.9385 | 10.6402,55.0249 | 48.4 | 0 | 0 | 0 |
-| ev10 | bike | 10.6355,55.0173 | 10.2754,54.9415 | 50.2 | 0 | 0 | 0 |
-| ev10 | bike | 24.5810,60.1566 | 24.8065,60.1681 | 20.4 | 0 | 0 | 0 |
-| ev10 | bike | 24.8163,60.1717 | 24.5879,60.1486 | 18.8 | 0 | 0 | 0 |
-| ev10 | walk | 15.9839,56.2249 | 16.1502,56.5383 | 47.4 | 0 | 0 | 0 |
-| ev10 | walk | 16.1401,56.5371 | 15.9701,56.2219 | 48.9 | 0 | 0 | 0 |
-| ev10 | bike | 18.2602,62.9807 | 18.5681,63.2326 | 53.5 | 0 | 0 | 0 |
-| ev10 | bike | 18.5815,63.2340 | 18.2602,62.9798 | 54.3 | 0 | 0 | 0 |
-| ev10 | bike | 12.1984,54.8967 | 12.5339,54.9778 | 39 | 0 | 0 | 0 |
-| ev10 | bike | 12.5241,54.9797 | 12.1957,54.9015 | 40.1 | 0 | 0 | 0 |
+| ev2 | bike | 5.7145,51.9752 | 6.0498,52.0326 | 33.5 | 0 | 0 | 0 |
+| ev2 | bike | 6.0464,52.0303 | 5.7164,51.9684 | 33.6 | 0 | 0 | 0 |
+| ev2 | bike | -0.6731,51.4904 | -0.6233,51.4645 | 19.6 | 1 | 0 | 0 |
+| ev2 | bike | -0.6211,51.4723 | -0.6555,51.4926 | 6.8 | 0 | 0 | 0 |
+| ev2 | walk | 30.2435,54.4435 | 30.4801,54.5077 | 20.8 | 2 | 0 | 0 |
+| ev2 | walk | 30.4758,54.5075 | 30.2526,54.4466 | 18.3 | 0 | 0 | 0 |
+| ev2 | bike | 34.1308,55.1110 | 34.2776,55.1995 | 13.9 | 0 | 0 | 0 |
+| ev2 | bike | 34.2772,55.1992 | 34.1388,55.1095 | 13.6 | 0 | 0 | 0 |
+| ev2 | bike | 20.8136,52.3923 | 20.9505,52.3015 | 17.6 | 0 | 0 | 0 |
+| ev2 | bike | 20.9709,52.2934 | 20.8064,52.3908 | 20 | 0 | 0 | 0 |
+| ev2 | walk | 6.5573,52.1256 | 6.7583,52.0376 | 28.9 | 2 | 0 | 0 |
+| ev2 | walk | 6.7692,52.0411 | 6.5538,52.1179 | 28.8 | 2 | 0 | 0 |
+| ev2 | bike | -3.0306,51.9170 | -2.7486,51.6397 | 52.6 | 0 | 0 | 0 |
+| ev2 | bike | -2.7627,51.6413 | -3.0363,51.9167 | 51.8 | 0 | 0 | 0 |
+| ev2 | bike | 2.2983,51.9603 | 2.8881,51.9631 | 40.2 | 0 | 0 | 0 |
+| ev2 | bike | 2.8718,51.9663 | 2.2958,51.9543 | 39.4 | 0 | 0 | 0 |
+| ev4 | bike | 18.3227,49.8889 | 18.3375,49.9428 | 17.5 | 0 | 50 | 0 |
+| ev4 | bike | 18.3315,49.9525 | 18.3244,49.8896 | 9.2 | 0 | 0 | 0 |
+| ev4 | bike | 27.2311,50.1510 | 27.5034,50.1137 | 22 | 0 | 0 | 0 |
+| ev4 | bike | 27.5085,50.1195 | 27.2392,50.1559 | 20.6 | 0 | 0 | 0 |
+| ev4 | walk | 18.2982,49.8736 | 18.3587,49.9458 | 15.7 | 1 | 0 | 0 |
+| ev4 | walk | 18.3543,49.9409 | 18.3079,49.8775 | 17.5 | 1 | 50 | 0 |
+| ev4 | bike | 1.6052,50.8105 | 1.6389,50.8720 | 10 | 0 | 0 | 0 |
+| ev4 | bike | 1.6365,50.8506 | 1.6015,50.8105 | 8.2 | 0 | 0 | 0 |
+| ev4 | bike | 18.3215,49.8866 | 18.3309,49.9529 | 10.5 | 0 | 0 | 0 |
+| ev4 | bike | 18.3345,49.9498 | 18.3257,49.8904 | 9.4 | 0 | 0 | 0 |
+| ev4 | walk | 19.0085,49.9860 | 19.5877,50.0055 | 59.9 | 3 | 0 | 0 |
+| ev4 | walk | 19.5854,50.0167 | 19.0225,49.9905 | 57.3 | 2 | 0 | 0 |
+| ev4 | bike | 18.2863,49.8713 | 18.3700,49.9430 | 18.4 | 1 | 0 | 0 |
+| ev4 | bike | 18.3686,49.9459 | 18.2944,49.8739 | 15.9 | 1 | 0 | 0 |
+| ev4 | bike | 4.3776,51.4871 | 4.5668,51.4691 | 20.1 | 0 | 0 | 0 |
+| ev4 | bike | 4.5692,51.4691 | 4.3826,51.4951 | 21.7 | 0 | 0 | 0 |
+| ev6 | bike | 5.8088,47.1681 | 6.3109,47.3305 | 61.5 | 2 | 0 | 0 |
+| ev6 | bike | 6.3141,47.3358 | 5.8154,47.1768 | 63.9 | 2 | 0 | 0 |
+| ev6 | bike | 17.8780,47.7442 | 18.1807,47.7466 | 27.6 | 0 | 0 | 0 |
+| ev6 | bike | 18.1737,47.7425 | 17.8731,47.7397 | 62.6 | 1 | 0 | 0 |
+| ev6 | walk | 13.2129,48.6339 | 13.6085,48.5660 | 37.8 | 1 | 0 | 0 |
+| ev6 | walk | 13.6174,48.5569 | 13.2032,48.6329 | 43.2 | 2 | 0 | 0 |
+| ev6 | bike | 8.9688,47.8225 | 8.7691,47.9177 | 30.8 | 0 | 0 | 0 |
+| ev6 | bike | 8.7568,47.9146 | 8.9673,47.8121 | 29 | 0 | 0 | 0 |
+| ev6 | bike | 13.1861,48.6358 | 13.6257,48.5571 | 41.6 | 1 | 0 | 0 |
+| ev6 | bike | 13.6344,48.5549 | 13.1829,48.6453 | 42.8 | 2 | 0 | 0 |
+| ev6 | walk | 15.1018,48.2001 | 15.2392,48.2160 | 13.7 | 2 | 0 | 0 |
+| ev6 | walk | 15.2253,48.2137 | 15.1065,48.1910 | 11.8 | 0 | 0 | 0 |
+| ev6 | bike | 1.2967,47.5284 | 1.4884,47.6634 | 25.5 | 2 | 0 | 0 |
+| ev6 | bike | 1.4823,47.6655 | 1.2986,47.5272 | 27 | 2 | 0 | 0 |
+| ev6 | bike | 28.5355,44.5553 | 28.7126,44.5583 | 19.2 | 0 | 0 | 0 |
+| ev6 | bike | 28.7012,44.5669 | 28.5231,44.5505 | 19.9 | 0 | 0 | 0 |
+| ev7 | bike | 13.4515,51.1801 | 13.8515,51.0177 | 44.7 | 0 | 0 | 0 |
+| ev7 | bike | 13.8448,51.0175 | 13.4565,51.1780 | 39.6 | 0 | 0 | 0 |
+| ev7 | bike | 14.3100,49.6972 | 14.2522,49.4410 | 45 | 0 | 0 | 0 |
+| ev7 | bike | 14.2399,49.4463 | 14.3201,49.6987 | 42.5 | 0 | 0 | 0 |
+| ev7 | walk | 13.5608,51.1161 | 13.7308,51.0599 | 16.9 | 0 | 0 | 0 |
+| ev7 | walk | 13.7431,51.0613 | 13.5767,51.1161 | 19.1 | 0 | 0 | 0 |
+| ev7 | bike | 21.3974,64.4987 | 21.3594,64.4496 | 8.1 | 0 | 0 | 0 |
+| ev7 | bike | 21.3546,64.4476 | 21.3964,64.4936 | 6.1 | 0 | 0 | 0 |
+| ev7 | bike | 14.2996,49.2568 | 14.4575,49.1120 | 31.5 | 1 | 0 | 0 |
+| ev7 | bike | 14.4588,49.1152 | 14.3095,49.2555 | 31.4 | 0 | 0 | 0 |
+| ev7 | walk | 16.1699,39.8368 | 16.1797,39.8188 | 9.1 | 0 | 0 | 0 |
+| ev7 | walk | 16.1845,39.8240 | 16.1641,39.8359 | 6.8 | 0 | 0 | 0 |
+| ev7 | bike | 14.2598,49.2660 | 14.4709,49.0938 | 45.2 | 1 | 0 | 0 |
+| ev7 | bike | 14.4516,49.1001 | 14.2553,49.2643 | 39.4 | 1 | 0 | 0 |
+| ev7 | bike | 16.3936,38.7423 | 16.3403,38.6128 | 28.7 | 0 | 0 | 0 |
+| ev7 | bike | 16.3375,38.6131 | 16.4036,38.7414 | 33.2 | 0 | 0 | 0 |
+| ev9 | bike | 17.2512,49.6093 | 17.0815,49.4712 | 29.9 | 0 | 0 | 0 |
+| ev9 | bike | 17.0915,49.4812 | 17.2330,49.6073 | 28.1 | 0 | 0 | 0 |
+| ev9 | bike | 15.4289,46.2118 | 15.1455,46.2415 | 27.2 | 0 | 0 | 0 |
+| ev9 | bike | 15.1573,46.2371 | 15.4237,46.2140 | 28 | 0 | 0 | 0 |
+| ev9 | walk | 17.3738,50.3296 | 17.2160,50.2361 | 20.5 | 0 | 0 | 0 |
+| ev9 | walk | 17.2095,50.2269 | 17.3747,50.3287 | 21.6 | 0 | 0 | 0 |
+| ev9 | bike | 14.2810,45.9481 | 14.2380,45.9170 | 6 | 0 | 0 | 0 |
+| ev9 | bike | 14.2435,45.9173 | 14.2931,45.9469 | 8.8 | 0 | 0 | 0 |
+| ev9 | bike | 17.1436,49.6813 | 16.9574,49.4770 | 54.3 | 0 | 0 | 0 |
+| ev9 | bike | 16.9390,49.4778 | 17.1341,49.6811 | 57.6 | 0 | 0 | 0 |
+| ev9 | walk | 16.9343,49.8851 | 17.2465,49.6035 | 52.9 | 0 | 0 | 0 |
+| ev9 | walk | 17.2315,49.6089 | 16.9371,49.8826 | 50.6 | 0 | 0 | 0 |
+| ev9 | bike | 17.3520,50.3832 | 17.2438,50.2559 | 28.7 | 0 | 0 | 0 |
+| ev9 | bike | 17.2372,50.2660 | 17.3494,50.3691 | 22.3 | 0 | 0 | 0 |
+| ev9 | bike | 18.8913,53.8559 | 18.8520,53.7722 | 12.4 | 0 | 0 | 0 |
+| ev9 | bike | 18.8608,53.7731 | 18.8953,53.8582 | 11.8 | 0 | 0 | 0 |
+| ev13 | bike | 14.6456,48.5599 | 14.7790,48.7871 | 55.5 | 0 | 0 | 0 |
+| ev13 | bike | 14.7831,48.7918 | 14.6401,48.5698 | 57.3 | 0 | 0 | 0 |
+| ev13 | bike | 11.2094,52.8562 | 10.7154,52.8032 | 55.3 | 0 | 0 | 0 |
+| ev13 | bike | 10.7100,52.7979 | 11.2085,52.8597 | 56.7 | 0 | 0 | 0 |
+| ev13 | walk | 14.7008,48.5548 | 14.7706,48.7469 | 45.8 | 0 | 0 | 0 |
+| ev13 | walk | 14.7724,48.7448 | 14.7126,48.5586 | 44.7 | 0 | 0 | 0 |
+| ev13 | bike | 22.8607,42.9702 | 22.6142,42.7466 | 50.8 | 0 | 0 | 0 |
+| ev13 | bike | 22.6143,42.7483 | 22.8515,42.9731 | 51.4 | 0 | 0 | 0 |
+| ev13 | bike | 14.7128,48.6376 | 14.7031,48.7018 | 18.4 | 0 | 0 | 0 |
+| ev13 | bike | 14.6932,48.7018 | 14.7193,48.6387 | 17.3 | 0 | 0 | 0 |
+| ev13 | walk | 15.7392,54.2131 | 15.1709,54.1006 | 44.8 | 0 | 0 | 0 |
+| ev13 | walk | 15.1722,54.1028 | 15.7243,54.2155 | 43.7 | 0 | 0 | 0 |
+| ev13 | bike | 14.6977,48.6042 | 14.7163,48.7395 | 26.8 | 0 | 0 | 0 |
+| ev13 | bike | 14.7170,48.7446 | 14.7023,48.6045 | 26.6 | 0 | 0 | 0 |
+| ev13 | bike | 20.2328,46.0634 | 20.4154,45.9417 | 30 | 0 | 0 | 0 |
+| ev13 | bike | 20.4334,45.9371 | 20.2250,46.0612 | 32.4 | 0 | 0 | 0 |
+| ev14 | bike | 17.3425,46.7496 | 17.0267,47.0043 | 54.1 | 0 | 0 | 0 |
+| ev14 | bike | 17.0226,47.0140 | 17.3245,46.7515 | 53.8 | 0 | 0 | 0 |
+| ev14 | bike | 15.4352,47.0610 | 15.3172,47.2922 | 39.4 | 1 | 0 | 0 |
+| ev14 | bike | 15.3146,47.2871 | 15.4373,47.0519 | 40 | 1 | 0 | 0 |
+| ev14 | walk | 12.9986,47.2980 | 12.8344,47.2807 | 21.6 | 0 | 0 | 0 |
+| ev14 | walk | 12.8295,47.2849 | 12.9951,47.3081 | 23.6 | 1 | 0 | 0 |
+| ev14 | bike | 21.4252,47.4482 | 21.2886,47.6458 | 31.2 | 0 | 0 | 0 |
+| ev14 | bike | 21.2755,47.6523 | 21.4218,47.4580 | 32.5 | 0 | 0 | 0 |
+| ev14 | bike | 16.2241,46.9474 | 15.9581,46.9549 | 30.5 | 1 | 0 | 0 |
+| ev14 | bike | 15.9603,46.9539 | 16.2375,46.9487 | 31.3 | 1 | 0 | 0 |
+| ev14 | walk | 18.7191,47.3257 | 18.6173,47.2315 | 17.8 | 0 | 0 | 0 |
+| ev14 | walk | 18.6126,47.2376 | 18.7193,47.3280 | 20.7 | 0 | 0 | 0 |
+| ev14 | bike | 15.7173,47.0959 | 15.3433,47.2009 | 58.7 | 1 | 0 | 0 |
+| ev14 | bike | 15.3376,47.2002 | 15.7091,47.0952 | 59 | 2 | 0 | 0 |
+| ev14 | bike | 14.5086,47.4885 | 14.1495,47.5520 | 42.3 | 0 | 0 | 0 |
+| ev14 | bike | 14.1449,47.5506 | 14.5111,47.4921 | 39.7 | 0 | 0 | 0 |
+| ev15 | bike | 6.5015,51.6635 | 6.7315,51.3597 | 60.1 | 1 | 0 | 0 |
+| ev15 | bike | 6.7189,51.3584 | 6.4888,51.6520 | 58.6 | 1 | 0 | 0 |
+| ev15 | bike | 9.5219,47.1313 | 9.4771,47.0748 | 9.9 | 0 | 0 | 0 |
+| ev15 | bike | 9.4862,47.0803 | 9.4989,47.1347 | 9.6 | 0 | 0 | 0 |
+| ev15 | walk | 6.7307,51.2964 | 6.7710,51.2370 | 9.5 | 0 | 0 | 0 |
+| ev15 | walk | 6.7621,51.2336 | 6.7244,51.2868 | 9.8 | 0 | 0 | 0 |
+| ev15 | bike | 8.7958,46.6808 | 8.5946,46.6354 | 24.8 | 4 | 0 | 0 |
+| ev15 | bike | 8.6005,46.6356 | 8.7882,46.6847 | 26.4 | 5 | 0 | 0 |
+| ev15 | bike | 8.4148,47.5699 | 8.7976,47.6790 | 41.2 | 1 | 0 | 0 |
+| ev15 | bike | 8.8039,47.6813 | 8.4214,47.5764 | 42 | 0 | 0 | 0 |
+| ev15 | walk | 7.5438,47.9377 | 7.5275,47.6392 | 38.5 | 0 | 0 | 0 |
+| ev15 | walk | 7.5308,47.6358 | 7.5344,47.9366 | 38.7 | 0 | 0 | 0 |
+| ev15 | bike | 8.3007,49.0342 | 8.2454,48.9666 | 13 | 0 | 0 | 0 |
+| ev15 | bike | 8.2263,48.9666 | 8.3008,49.0346 | 11.9 | 0 | 0 | 0 |
+| ev15 | bike | 7.9513,48.7584 | 7.7335,48.5558 | 36.8 | 0 | 0 | 0 |
+| ev15 | bike | 7.7202,48.5524 | 7.9400,48.7629 | 44.2 | 1 | 0 | 0 |
+| ev11 | bike | 22.4753,41.3300 | 22.0434,41.5410 | 49.4 | 0 | 0 | 0 |
+| ev11 | bike | 22.0306,41.5485 | 22.4708,41.3318 | 50.4 | 0 | 0 | 0 |
+| ev11 | bike | 27.0102,62.7504 | 27.5944,62.8398 | 46.6 | 0 | 0 | 0 |
+| ev11 | bike | 27.5840,62.8354 | 27.0251,62.7502 | 45.9 | 0 | 0 | 0 |
+| ev11 | walk | 21.1370,47.9810 | 21.3611,48.1699 | 51.5 | 4 | 0 | 0 |
+| ev11 | walk | 21.3611,48.1699 | 21.1328,47.9820 | 51.5 | 4 | 0 | 0 |
+| ev11 | bike | 20.1166,45.8795 | 20.0952,45.9169 | 6.1 | 0 | 0 | 0 |
+| ev11 | bike | 20.0985,45.9123 | 20.1286,45.8782 | 7.8 | 0 | 0 | 0 |
+| ev11 | bike | 20.5468,51.0799 | 20.7561,51.2139 | 33.4 | 0 | 0 | 0 |
+| ev11 | bike | 20.7567,51.2178 | 20.5518,51.0846 | 35.1 | 0 | 0 | 0 |
+| ev11 | walk | 25.8082,57.0393 | 25.2380,57.0701 | 43.3 | 0 | 0 | 0 |
+| ev11 | walk | 25.2374,57.0702 | 25.8022,57.0340 | 44.1 | 2 | 0 | 0 |
+| ev11 | bike | 22.6580,38.9079 | 22.9616,38.9847 | 44.3 | 0 | 0 | 0 |
+| ev11 | bike | 22.9629,38.9919 | 22.6530,38.9036 | 45.9 | 0 | 0 | 0 |
+| ev11 | bike | 25.6696,55.2870 | 25.8890,55.3713 | 25.2 | 0 | 0 | 0 |
+| ev11 | bike | 25.9117,55.3748 | 25.6834,55.2961 | 32.7 | 0 | 0 | 0 |
+| ev5 | bike | 9.0423,45.7791 | 9.0958,45.5050 | 54.4 | 2 | 0 | 0 |
+| ev5 | bike | 9.0951,45.5047 | 9.0445,45.7865 | 55.9 | 2 | 0 | 0 |
+| ev5 | bike | 12.6108,41.8452 | 12.7780,41.8221 | 19.6 | 1 | 0 | 0 |
+| ev5 | bike | 12.7789,41.8271 | 12.5995,41.8410 | 23.5 | 1 | 0 | 0 |
+| ev5 | walk | 2.5538,50.4576 | 2.8858,50.4810 | 41.9 | 1 | 0 | 0 |
+| ev5 | walk | 2.8865,50.4858 | 2.5549,50.4665 | 44 | 1 | 0 | 0 |
+| ev5 | bike | 8.9137,45.9224 | 9.0617,45.7885 | 41.6 | 0 | 0 | 0 |
+| ev5 | bike | 9.0546,45.7816 | 8.9265,45.9301 | 40.2 | 0 | 0 | 0 |
+| ev5 | bike | 14.5165,41.2231 | 14.8709,41.1307 | 41.9 | 0 | 0 | 0 |
+| ev5 | bike | 14.8561,41.1353 | 14.5122,41.2241 | 43.5 | 0 | 0 | 0 |
+| ev5 | walk | 8.5935,46.6768 | 8.6986,46.5010 | 42.6 | 22 | 0 | 0 |
+| ev5 | walk | 8.7092,46.5076 | 8.5815,46.6808 | 41.4 | 18 | 0 | 0 |
+| ev5 | bike | 16.7224,40.7036 | 16.9281,40.6407 | 21.4 | 0 | 0 | 0 |
+| ev5 | bike | 16.9327,40.6429 | 16.7244,40.6954 | 23.2 | 0 | 0 | 0 |
+| ev5 | bike | 4.5511,50.7072 | 4.7139,50.6041 | 25.2 | 0 | 0 | 0 |
+| ev5 | bike | 4.7050,50.6050 | 4.5440,50.7034 | 25.6 | 0 | 0 | 0 |
+| ev10 | bike | 11.1052,54.3916 | 11.1228,54.4034 | 4 | 4 | 0 | 0 |
+| ev10 | bike | 11.1241,54.4034 | 11.1181,54.3912 | 7.3 | 4 | 0 | 0 |
+| ev10 | bike | 27.3353,59.4447 | 26.8308,59.4539 | 37.9 | 0 | 0 | 0 |
+| ev10 | bike | 26.8367,59.4591 | 27.3477,59.4437 | 36.5 | 0 | 0 | 0 |
+| ev10 | walk | 25.2702,60.2649 | 25.6186,60.3553 | 27.7 | 0 | 0 | 0 |
+| ev10 | walk | 25.6365,60.3623 | 25.2755,60.2715 | 29 | 0 | 0 | 0 |
+| ev10 | bike | 23.2005,65.8469 | 24.0633,65.9449 | 50.4 | 0 | 0 | 0 |
+| ev10 | bike | 24.0559,65.9387 | 23.2000,65.8385 | 54.9 | 0 | 0 | 0 |
+| ev10 | bike | 21.5769,62.9771 | 21.3637,62.8682 | 27.1 | 0 | 0 | 0 |
+| ev10 | bike | 21.3671,62.8628 | 21.5474,62.9793 | 27.7 | 0 | 0 | 0 |
+| ev10 | walk | 16.3953,56.8219 | 16.4368,57.2270 | 54.8 | 0 | 0 | 0 |
+| ev10 | walk | 16.4578,57.2149 | 16.4070,56.8287 | 52.1 | 0 | 0 | 0 |
+| ev10 | bike | 20.6834,63.8779 | 20.8715,64.0222 | 31.8 | 0 | 0 | 0 |
+| ev10 | bike | 20.9015,64.0179 | 20.6669,63.8744 | 25.7 | 0 | 0 | 0 |
+| ev10 | bike | 10.4676,54.3931 | 10.3473,54.4324 | 9.7 | 0 | 0 | 0 |
+| ev10 | bike | 10.3587,54.4358 | 10.4548,54.3967 | 8.1 | 0 | 0 | 0 |
+| ev17 | bike | 4.8119,45.6227 | 4.7935,45.5718 | 8.2 | 2 | 0 | 0 |
+| ev17 | bike | 4.7930,45.5601 | 4.8137,45.6269 | 10.4 | 2 | 0 | 0 |
+| ev17 | bike | 7.0327,46.1464 | 6.7068,46.4078 | 47.3 | 1 | 0 | 0 |
+| ev17 | bike | 6.6958,46.4079 | 7.0444,46.1422 | 48.8 | 1 | 0 | 0 |
+| ev17 | walk | 7.5289,46.2808 | 7.3129,46.2072 | 20.8 | 0 | 0 | 0 |
+| ev17 | walk | 7.2930,46.2014 | 7.5171,46.2733 | 21.6 | 0 | 0 | 0 |
+| ev17 | bike | 4.8245,44.0120 | 4.5890,43.8658 | 35.7 | 0 | 0 | 0 |
+| ev17 | bike | 4.5933,43.8722 | 4.8256,44.0165 | 34.5 | 0 | 0 | 0 |
+| ev17 | bike | 4.7538,45.4503 | 4.8095,45.2496 | 28.3 | 0 | 0 | 0 |
+| ev17 | bike | 4.8108,45.2439 | 4.7586,45.4466 | 34 | 0 | 0 | 0 |
+| ev17 | walk | 4.7556,44.7056 | 4.6442,44.3561 | 51.7 | 0 | 0 | 0 |
+| ev17 | walk | 4.6485,44.3621 | 4.7534,44.7190 | 52.8 | 0 | 0 | 0 |
+| ev17 | bike | 5.0380,45.7981 | 4.8285,45.6826 | 31.7 | 2 | 0 | 0 |
+| ev17 | bike | 4.8359,45.6905 | 5.0339,45.7882 | 33.5 | 2 | 0 | 0 |
+| ev17 | bike | 4.8841,44.9169 | 4.7560,44.7602 | 31.2 | 4 | 0 | 0 |
+| ev17 | bike | 4.7570,44.7618 | 4.8806,44.9132 | 30.1 | 5 | 0 | 0 |

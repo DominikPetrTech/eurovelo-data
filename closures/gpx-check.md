@@ -1,4 +1,4 @@
-# Official EuroVelo GPX vs the app — 2026-12-14
+# Official EuroVelo GPX vs the app — 2026-12-21
 
 Each week the official GPX of every source: gpx route is downloaded and its tracks compared with the previous week. A rebuild is suggested when tracks were added, removed or redrawn (pending until the route is rebuilt). The comparison with the app line (more than 200 m apart, sampled every 250 m; ferries don't count) is for information.
 

@@ -123,7 +123,14 @@ routes:
   num: 17
   name: EuroVelo 17 · Rhone Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV17"]
-  status: build
+  status: live
+  built:
+    date: '2026-12-21'
+    km: 978
+    gaps: 2
+    gap_km: 0.6
+    turns: 2126
+    stages: 39
 - id: ev12
   kind: ev
   num: 12
