@@ -310,6 +310,26 @@
   "7449042": {
    "skip": true,
    "note": "D35 motorway: maintenance vehicle, left lane closed – motorway, not for cyclists (2026-12-14)"
+  },
+  "7453277": {
+   "title": {
+    "cs": "Bystročice – Žerůvky: úplná uzavírka silnice III/5709 (pokračování stavby)",
+    "en": "Bystročice – Žerůvky: road III/5709 fully closed (works continue)"
+   },
+   "detour": {
+    "cs": "Objížďka z Bystročic po III/5704 a III/5707 do Olšan u Prostějova (kde EV9 pokračuje), jako v předchozí etapě.",
+    "en": "Detour from Bystročice via III/5704 and III/5707 to Olšany u Prostějova (where EV9 continues), as in the previous stage."
+   },
+   "via": [
+    [
+     17.18686,
+     49.53529
+    ],
+    [
+     17.1773,
+     49.53294
+    ]
+   ]
   }
  }
 }

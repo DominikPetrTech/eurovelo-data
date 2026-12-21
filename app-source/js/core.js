@@ -357,16 +357,35 @@ export async function planRide(route, start, dest, router, opts = {}) {
   const parts = []; // {kind, coords, maneuvers:[{i,k,s,t}]} in travel order
   const failed = [];
 
+  // Getting to and from the route must not ride over a closure either (Starý Bohumín:
+  // the exit leg crossed the closed border bridge). Avoid the active closures near the
+  // leg; if the router then finds no way, ride the leg without them.
+  function nearClosures(from, to) {
+    // the leg can wind far more than the straight line (a river between you and the route)
+    const reach = Math.max(10000, 2 * haversine(from, to));
+    return (route.closures || []).filter((c) => c.kind === "closure" && c.geom && closureActive(c, day)).filter((c) => {
+      const g = c.geom, pts = g.type === "Point" ? [g.coordinates] : g.type === "LineString" ? g.coordinates : g.coordinates.flat();
+      return pts.some((q) => haversine(q, from) < reach || haversine(q, to) < reach);
+    }).map((c) => bufferRing(c.geom, 30));
+  }
   async function leg(kind, from, to, avoid) {
-    try {
-      const raw = await router(from, to, { avoid, lang });
-      const l0 = removeLoops(raw.coords, raw.maneuvers || []);
-      const r = trimSpurEnds(l0.coords, l0.maneuvers);
-      parts.push({ kind, coords: r.coords, maneuvers: r.maneuvers || [] });
-    } catch (e) {
-      failed.push({ kind, error: String(e && e.message || e) });
-      parts.push({ kind, coords: [from, to], maneuvers: [], straight: true });
+    if (!avoid && (kind === "approach" || kind === "exit")) {
+      const near = nearClosures(from, to);
+      if (near.length) {
+        try { await legTry(kind, from, to, near); return; } catch (e) { if (!/no path|400|442/i.test(String(e && e.message))) { fail(kind, from, to, e); return; } }
+      }
     }
+    try { await legTry(kind, from, to, avoid); } catch (e) { fail(kind, from, to, e); }
+  }
+  function fail(kind, from, to, e) {
+    failed.push({ kind, error: String(e && e.message || e) });
+    parts.push({ kind, coords: [from, to], maneuvers: [], straight: true });
+  }
+  async function legTry(kind, from, to, avoid) {
+    const raw = await router(from, to, { avoid, lang });
+    const l0 = removeLoops(raw.coords, raw.maneuvers || []);
+    const r = trimSpurEnds(l0.coords, l0.maneuvers);
+    parts.push({ kind, coords: r.coords, maneuvers: r.maneuvers || [] });
   }
 
   if (pa.dist > join) await leg("approach", start, pa.point);

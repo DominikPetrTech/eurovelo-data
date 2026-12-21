@@ -702,25 +702,6 @@
    "approx": false
   },
   {
-   "id": "ev9-cz-brno-mostecka-2026",
-   "kind": "caution",
-   "title": {
-    "en": "Brno: 16 m excavation at Mostecká × Svitavské nábřeží",
-    "cs": "Brno: výkop 16 m v křižovatce Mostecká × Svitavské nábřeží"
-   },
-   "from": "2026-10-09",
-   "to": "2026-12-15",
-   "source": "https://mapy.com/cs/dopravni",
-   "geom": {
-    "type": "Point",
-    "coordinates": [
-     16.6306,
-     49.2065
-    ]
-   },
-   "approx": false
-  },
-  {
    "id": "ev9-cz-brno-trnita-report",
    "kind": "report",
    "title": {
