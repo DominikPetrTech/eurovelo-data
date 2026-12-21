@@ -123,7 +123,7 @@ routes:
   num: 17
   name: EuroVelo 17 · Rhone Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV17"]
-  status: planned
+  status: build
 - id: ev12
   kind: ev
   num: 12
