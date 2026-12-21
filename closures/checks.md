@@ -1,6 +1,6 @@
 # Sanity check 2026-12-21
 
-149 findings (18 high).
+148 findings (17 high).
 
 | severity | route | what | detail |
 |---|---|---|---|
@@ -9,8 +9,7 @@
 | high | ev2 | trip: there and back (approach) | turns back at -0.62298,51.48748 on trip -0.67307,51.49040 → -0.62327,51.46453 (bike) |
 | high | ev2 | trip: there and back (approach) | 650 m out and back at 30.24224,54.44734 on trip 30.24350,54.44352 → 30.48006,54.50769 (walk) |
 | high | ev2 | trip: there and back (approach) | turns back at 30.24244,54.44737 on trip 30.24350,54.44352 → 30.48006,54.50769 (walk) |
-| high | ev4 | trip: exit over closure | 50 m of the exit runs on jsdi-7315910 (trip 18.32275,49.88889 → 18.33752,49.94279) |
-| high | ev4 | trip: approach over closure | 50 m of the approach runs on jsdi-7315910 (trip 18.35430,49.94088 → 18.30786,49.87747) |
+| high | ev4 | trip: there and back (detour) | 1495 m out and back at 18.31936,49.92768 on trip 18.32275,49.88889 → 18.33752,49.94279 (bike) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.70169,46.50252 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.70334,46.50149 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.69936,46.50164 on trip 8.59351,46.67677 → 8.69861,46.50101 (walk) |
@@ -87,7 +86,7 @@
 | low | ev2 | trip: there and back (ev) | 115 m out and back at 6.63692,52.07219 on trip 6.76922,52.04109 → 6.55383,52.11790 (walk) |
 | low | ev2 | trip: there and back (ev) | 160 m out and back at 6.63396,52.07118 on trip 6.76922,52.04109 → 6.55383,52.11790 (walk) |
 | low | ev4 | trip: there and back (ev) | turns back at 18.32189,49.88566 on trip 18.29823,49.87362 → 18.35872,49.94579 (walk) |
-| low | ev4 | trip: there and back (ev) | turns back at 18.32192,49.88570 on trip 18.35430,49.94088 → 18.30786,49.87747 (walk) |
+| low | ev4 | trip: there and back (ev) | turns back at 18.32192,49.88567 on trip 18.35430,49.94088 → 18.30786,49.87747 (walk) |
 | low | ev4 | trip: there and back (ev) | 110 m out and back at 19.21099,50.03444 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
 | low | ev4 | trip: there and back (ev) | 110 m out and back at 19.36184,50.05198 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
 | low | ev4 | trip: there and back (ev) | turns back at 19.13850,50.00149 on trip 19.00853,49.98595 → 19.58774,50.00545 (walk) |
@@ -194,12 +193,12 @@
 | ev2 | bike | -2.7627,51.6413 | -3.0363,51.9167 | 51.8 | 0 | 0 | 0 |
 | ev2 | bike | 2.2983,51.9603 | 2.8881,51.9631 | 40.2 | 0 | 0 | 0 |
 | ev2 | bike | 2.8718,51.9663 | 2.2958,51.9543 | 39.4 | 0 | 0 | 0 |
-| ev4 | bike | 18.3227,49.8889 | 18.3375,49.9428 | 17.5 | 0 | 50 | 0 |
+| ev4 | bike | 18.3227,49.8889 | 18.3375,49.9428 | 15.2 | 1 | 0 | 0 |
 | ev4 | bike | 18.3315,49.9525 | 18.3244,49.8896 | 9.2 | 0 | 0 | 0 |
 | ev4 | bike | 27.2311,50.1510 | 27.5034,50.1137 | 22 | 0 | 0 | 0 |
 | ev4 | bike | 27.5085,50.1195 | 27.2392,50.1559 | 20.6 | 0 | 0 | 0 |
 | ev4 | walk | 18.2982,49.8736 | 18.3587,49.9458 | 15.7 | 1 | 0 | 0 |
-| ev4 | walk | 18.3543,49.9409 | 18.3079,49.8775 | 17.5 | 1 | 50 | 0 |
+| ev4 | walk | 18.3543,49.9409 | 18.3079,49.8775 | 18.6 | 1 | 0 | 0 |
 | ev4 | bike | 1.6052,50.8105 | 1.6389,50.8720 | 10 | 0 | 0 | 0 |
 | ev4 | bike | 1.6365,50.8506 | 1.6015,50.8105 | 8.2 | 0 | 0 | 0 |
 | ev4 | bike | 18.3215,49.8866 | 18.3309,49.9529 | 10.5 | 0 | 0 | 0 |

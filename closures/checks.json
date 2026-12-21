@@ -34,14 +34,8 @@
   {
    "sev": "high",
    "route": "ev4",
-   "what": "trip: exit over closure",
-   "detail": "50 m of the exit runs on jsdi-7315910 (trip 18.32275,49.88889 → 18.33752,49.94279)"
-  },
-  {
-   "sev": "high",
-   "route": "ev4",
-   "what": "trip: approach over closure",
-   "detail": "50 m of the approach runs on jsdi-7315910 (trip 18.35430,49.94088 → 18.30786,49.87747)"
+   "what": "trip: there and back (detour)",
+   "detail": "1495 m out and back at 18.31936,49.92768 on trip 18.32275,49.88889 → 18.33752,49.94279 (bike)"
   },
   {
    "sev": "high",
@@ -503,7 +497,7 @@
    "sev": "low",
    "route": "ev4",
    "what": "trip: there and back (ev)",
-   "detail": "turns back at 18.32192,49.88570 on trip 18.35430,49.94088 → 18.30786,49.87747 (walk)"
+   "detail": "turns back at 18.32192,49.88567 on trip 18.35430,49.94088 → 18.30786,49.87747 (walk)"
   },
   {
    "sev": "low",
@@ -1331,9 +1325,9 @@
     18.33752042294279,
     49.94278731651827
    ],
-   "km": 17.5,
-   "spurs": 0,
-   "overlap": 50,
+   "km": 15.2,
+   "spurs": 1,
+   "overlap": 0,
    "failed": 0
   },
   {
@@ -1411,9 +1405,9 @@
     18.307861525020165,
     49.87746581665963
    ],
-   "km": 17.5,
+   "km": 18.6,
    "spurs": 1,
-   "overlap": 50,
+   "overlap": 0,
    "failed": 0
   },
   {
