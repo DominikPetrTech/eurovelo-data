@@ -135,9 +135,10 @@ routes:
   kind: ev
   num: 12
   name: EuroVelo 12 · North Sea Cycle Route
-  status: live
+  status: build
   source: gpx
-  note: 'OSM relation covers only DK/DE/NL/BE/FR/GB (build 2026-12-28: 5080 of 6,750 km, failed – Norway and Sweden missing). Built from the official EuroVelo GPX instead (approved by Dominik 2026-12-28).'
+  gpx_order: true
+  note: 'OSM relation covers only DK/DE/NL/BE/FR/GB (build 2026-12-28: 5080 of 6,750 km, failed – Norway and Sweden missing). Built from the official EuroVelo GPX instead (approved by Dominik 2026-12-28). The shortest-path join of the GPX tracks skipped the German/Danish coast and Sweden (4995 km, 680 km gaps), so gpx_order follows the tracks in file order (test: about 7100 km, gaps 406 km, all ferries: Orkney–Shetland, Halmstad–Grenå, Calais–Dover, Norwegian fjords).'
   gpx_id: 35
   built:
     date: '2026-12-28'
