@@ -136,7 +136,7 @@ routes:
   num: 12
   name: EuroVelo 12 · North Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV12"]
-  status: planned
+  status: build
 - id: ev3
   kind: ev
   num: 3
