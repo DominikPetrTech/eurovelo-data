@@ -136,7 +136,14 @@ routes:
   num: 12
   name: EuroVelo 12 · North Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV12"]
-  status: build
+  status: live
+  built:
+    date: '2026-12-28'
+    km: 5080
+    gaps: 6
+    gap_km: 43.6
+    turns: 8706
+    stages: 28
 - id: ev3
   kind: ev
   num: 3
