@@ -135,9 +135,17 @@ routes:
   kind: ev
   num: 12
   name: EuroVelo 12 · North Sea Cycle Route
-  status: build
+  status: live
   source: gpx
   note: 'OSM relation covers only DK/DE/NL/BE/FR/GB (build 2026-12-28: 5080 of 6,750 km, failed – Norway and Sweden missing). Built from the official EuroVelo GPX instead (approved by Dominik 2026-12-28).'
+  gpx_id: 35
+  built:
+    date: '2026-12-28'
+    km: 4995
+    gaps: 9
+    gap_km: 680.0
+    turns: 8623
+    stages: 94
 - id: ev3
   kind: ev
   num: 3

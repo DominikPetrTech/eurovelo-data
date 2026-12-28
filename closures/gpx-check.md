@@ -91,3 +91,15 @@ Each week the official GPX of every source: gpx route is downloaded and its trac
   - app line, not official: 0.8 km from 59.3724,28.21473 to 59.37496,28.20247
   - app line, not official: 0.5 km from 65.84169,24.13332 to 65.84185,24.1443
 
+## ev12: no change in the official GPX
+- official 6708 km in 140 tracks (variants included), app 4995 km (built 2026-12-28); file unchanged since 2026-12-28 (watched since 2026-12-28)
+- for information (variants make the first number big): official track not in the app 2356.0 km; app line away from every official track 5.2 km
+  - official, not in the app: 81.9 km from 58.35062,11.93749 to 57.87114,11.98017
+  - official, not in the app: 75.7 km from 53.54053,8.58496 to 53.39102,8.14934
+  - official, not in the app: 72.4 km from 59.42944,10.65435 to 59.27375,11.13303
+  - official, not in the app: 71.4 km from 57.4875,12.07356 to 57.10665,12.2466
+  - official, not in the app: 70.9 km from 54.09119,9.07003 to 53.79001,9.41337
+  - official, not in the app: 70.0 km from 53.61437,9.30824 to 53.8733,8.7012
+  - app line, not official: 3.7 km from 60.49511,-1.16175 to 60.46902,-1.20511
+  - app line, not official: 1.5 km from 60.68193,-0.96954 to 60.67428,-0.99224
+

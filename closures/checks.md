@@ -1,9 +1,10 @@
 # Sanity check 2026-12-28
 
-101 findings (29 high).
+107 findings (28 high).
 
 | severity | route | what | detail |
 |---|---|---|---|
+| high | ev12 | route gaps | 680.0 km of 4995 km has no route data |
 | high | ev14 | trip: there and back (exit) | turns back at 13.02383,47.30227 on trip 13.14566,47.31405 → 13.02162,47.30091 (walk) |
 | high | ev14 | trip: there and back (exit) | turns back at 13.02042,47.30194 on trip 13.14566,47.31405 → 13.02162,47.30091 (walk) |
 | high | ev14 | trip: there and back (approach) | 175 m out and back at 13.00500,47.30524 on trip 12.99979,47.29710 → 13.14857,47.31632 (walk) |
@@ -15,8 +16,6 @@
 | high | ev17 | trip: there and back (approach) | turns back at 4.82302,45.64333 on trip 4.83614,45.68368 → 5.19840,45.77466 (bike) |
 | high | ev2 | trip: there and back (approach) | turns back at 30.36109,54.48649 on trip 30.36753,54.49450 → 31.06367,54.61051 (walk) |
 | high | ev4 | trip: there and back (detour) | 1495 m out and back at 18.31937,49.92768 on trip 18.33084,49.89546 → 18.34068,49.94492 (bike) |
-| high | ev4 | trip: no way found | 17.51200,49.49208 → 17.99035,49.63860 (straight line in the plan) |
-| high | ev4 | trip: no way found | 17.99207,49.64456 → 17.52548,49.49133 (straight line in the plan) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.84968,46.43631 on trip 9.00036,46.17507 → 8.85060,46.44034 (bike) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.85688,46.43138 on trip 9.00036,46.17507 → 8.85060,46.44034 (bike) |
 | high | ev5 | trip: there and back (exit) | turns back at 8.85399,46.43503 on trip 9.00036,46.17507 → 8.85060,46.44034 (bike) |
@@ -34,6 +33,13 @@
 | high | ev7 | trip: there and back (approach) | 845 m out and back at 17.77779,62.62425 on trip 17.76612,62.62759 → 17.87036,62.68270 (walk) |
 | high | ev7 | trip: there and back (approach) | turns back at 17.77786,62.62430 on trip 17.76612,62.62759 → 17.87036,62.68270 (walk) |
 | medium | ev11 | long gap | 40.2 km at 20.8891,50.0145 |
+| medium | ev12 | long gap | 169.1 km at -1.2733,59.8562 |
+| medium | ev12 | long gap | 41.7 km at 1.3152,51.1224 |
+| medium | ev12 | long gap | 16.7 km at 3.3776,51.3620 |
+| medium | ev12 | long gap | 214.7 km at 7.2170,53.1882 |
+| medium | ev12 | long gap | 136.5 km at 10.6341,57.7386 |
+| medium | ev12 | long gap | 74.4 km at 5.5973,58.9654 |
+| medium | ev12 | long gap | 20.4 km at 5.3336,59.9683 |
 | medium | ev14 | long gap | 19.0 km at 19.3496,47.5964 |
 | medium | ev5 | long gap | 24.8 km at 7.3582,47.7512 |
 | medium | ev5 | long gap | 27.4 km at 17.1081,40.5832 |
@@ -126,7 +132,7 @@
 | ev9 | ev9-cz-blucina-dunavka-2026 | 701 | 5295 | 7480 | 1.12 |  |
 | ev13 | jsdi-7370154 | 204 | 6794 | 10790 | 1.74 |  |
 
-## Random trips (192)
+## Random trips (208)
 
 | route | mode | from | to | km | there-and-back | m over closure | failed |
 |---|---|---|---|---|---|---|---|
@@ -156,8 +162,8 @@
 | ev4 | bike | 2.1147,50.9968 | 1.7324,50.9083 | 43.5 | 0 | 0 | 0 |
 | ev4 | bike | 16.4718,49.2585 | 16.8289,49.1266 | 41.3 | 1 | 0 | 0 |
 | ev4 | bike | 16.8295,49.1357 | 16.4620,49.2517 | 41.6 | 0 | 0 | 0 |
-| ev4 | walk | 17.5120,49.4921 | 17.9904,49.6386 | 54.7 | 2 | 0 | 1 |
-| ev4 | walk | 17.9921,49.6446 | 17.5255,49.4913 | 53.7 | 2 | 0 | 1 |
+| ev4 | walk | 17.5120,49.4921 | 17.9904,49.6386 | 54.6 | 2 | 0 | 0 |
+| ev4 | walk | 17.9921,49.6446 | 17.5255,49.4913 | 53.3 | 2 | 0 | 0 |
 | ev4 | bike | 15.1900,50.1134 | 15.4731,49.8636 | 48.3 | 0 | 0 | 0 |
 | ev4 | bike | 15.4821,49.8772 | 15.1989,50.0977 | 50.6 | 0 | 0 | 0 |
 | ev4 | bike | -1.8983,48.6627 | -1.5084,48.6300 | 53.6 | 0 | 0 | 0 |
@@ -322,3 +328,19 @@
 | ev17 | bike | 8.1071,46.3734 | 8.4793,46.5935 | 58.5 | 7 | 0 | 0 |
 | ev17 | bike | 5.2081,45.7696 | 4.8286,45.6705 | 55.2 | 2 | 0 | 0 |
 | ev17 | bike | 4.8361,45.6837 | 5.1984,45.7747 | 65 | 3 | 0 | 0 |
+| ev12 | bike | 4.4317,52.2542 | 4.5954,52.3951 | 25.8 | 0 | 0 | 0 |
+| ev12 | bike | 4.5929,52.3972 | 4.4451,52.2599 | 24.8 | 0 | 0 | 0 |
+| ev12 | bike | 8.3849,56.9630 | 8.5350,57.0642 | 17.1 | 0 | 0 | 0 |
+| ev12 | bike | 8.5226,57.0553 | 8.3948,56.9563 | 16.1 | 0 | 0 | 0 |
+| ev12 | walk | 9.0770,58.6564 | 8.9997,58.6070 | 13 | 0 | 0 | 0 |
+| ev12 | walk | 9.0152,58.6077 | 9.0961,58.6703 | 11.4 | 0 | 0 | 0 |
+| ev12 | bike | -1.4726,55.0889 | -1.4432,54.9993 | 13.5 | 0 | 0 | 0 |
+| ev12 | bike | -1.4397,54.9975 | -1.4830,55.0804 | 14.4 | 0 | 0 | 0 |
+| ev12 | bike | -3.1142,58.6373 | -3.2625,58.6232 | 9.9 | 0 | 0 | 0 |
+| ev12 | bike | -3.2582,58.6232 | -3.1200,58.6251 | 8.8 | 0 | 0 | 0 |
+| ev12 | walk | 7.4778,53.4812 | 7.6908,53.7161 | 34.1 | 0 | 0 | 0 |
+| ev12 | walk | 7.6813,53.7223 | 7.4678,53.4750 | 36 | 0 | 0 | 0 |
+| ev12 | bike | -4.2021,57.4684 | -3.5898,57.6289 | 58.9 | 0 | 0 | 0 |
+| ev12 | bike | -3.5923,57.6309 | -4.2025,57.4761 | 59 | 0 | 0 | 0 |
+| ev12 | bike | 6.4207,53.3723 | 6.5811,53.3983 | 24.1 | 0 | 0 | 0 |
+| ev12 | bike | 6.5895,53.3950 | 6.4254,53.3680 | 28.8 | 0 | 0 | 0 |

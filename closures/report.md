@@ -20,7 +20,10 @@
 | ev5 | 0 | 2 | 0 | 0 |
 | ev10 | 0 | 8 | 0 | 0 |
 | ev17 | 0 | 0 | 0 | 0 |
+| ev12 | 0 | 0 | 0 | 0 |
 
 ## Problems
 
+- JSDI Karlovarský kraj: Expecting value: line 1 column 1 (char 0)
+- JSDI Olomoucký kraj: Expecting value: line 1 column 1 (char 0)
 - JSDI Olomoucký kraj: Expecting value: line 1 column 1 (char 0)
