@@ -24,6 +24,5 @@
 
 ## Problems
 
-- JSDI Karlovarský kraj: Expecting value: line 1 column 1 (char 0)
-- JSDI Olomoucký kraj: Expecting value: line 1 column 1 (char 0)
+- JSDI Jihočeský kraj: Expecting value: line 1 column 1 (char 0)
 - JSDI Olomoucký kraj: Expecting value: line 1 column 1 (char 0)
