@@ -137,7 +137,8 @@ routes:
   name: EuroVelo 12 · North Sea Cycle Route
   osm: relation[route=bicycle][network=icn][ref="EV12"]
   status: failed
-  error: 'Built 2026-12-28 from OSM: only 5080 km of the official 6,750 km (en.eurovelo.com/ev12), -25 %. The OSM relation covers only DK, DE, NL, BE, FR and GB (incl. Orkney/Shetland, ferries as gaps); the Norwegian and Swedish parts (Kattegattleden Gothenburg – Helsingborg, shared with EV7) are missing. Bundle removed from the app; candidate for source: gpx like EV10/EV11.'
+  error: 'Built 2026-12-28 from OSM: only 5080 km of the official 6,750 km (en.eurovelo.com/ev12), -25 %. The OSM relation covers only DK, DE, NL, BE, FR and GB (incl. Orkney/Shetland, ferries as gaps);
+    the Norwegian and Swedish parts (Kattegattleden Gothenburg – Helsingborg, shared with EV7) are missing. Bundle removed from the app; candidate for source: gpx like EV10/EV11.'
   built:
     date: '2026-12-28'
     km: 5080
