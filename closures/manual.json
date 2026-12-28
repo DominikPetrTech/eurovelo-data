@@ -655,53 +655,6 @@
    "verified_by": "Dominik Petr, on site, 2026-12-01 (no-entry sign still up)"
   },
   {
-   "id": "ev9-cz-zeruvky-iii5709-2026",
-   "kind": "closure",
-   "title": {
-    "en": "Bystročice – Žerůvky: road III/5709 fully closed",
-    "cs": "Bystročice – Žerůvky: úplná uzavírka silnice III/5709"
-   },
-   "from": "2026-06-15",
-   "to": "2026-12-23",
-   "detour": {
-    "en": "Official detour: from Bystročice via III/5704 and III/5707 to Olšany u Prostějova (where EV9 continues)",
-    "cs": "Oficiální objížďka: z Bystročic po III/5704 a III/5707 do Olšan u Prostějova (kde EV9 pokračuje)"
-   },
-   "source": "https://mapy.com/cs/dopravni?source=di&id=7812476",
-   "geom": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      17.18863,
-      49.53613
-     ],
-     [
-      17.18502,
-      49.53925
-     ],
-     [
-      17.18657,
-      49.54203
-     ],
-     [
-      17.17798,
-      49.5466
-     ]
-    ]
-   },
-   "via": [
-    [
-     17.18686,
-     49.53529
-    ],
-    [
-     17.1773,
-     49.53294
-    ]
-   ],
-   "approx": false
-  },
-  {
    "id": "ev9-cz-brno-trnita-report",
    "kind": "report",
    "title": {
