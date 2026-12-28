@@ -12,5 +12,11 @@
   {"route": "ev10", "near": [10.4127, 54.8915], "what": "ferry Ærøskøbing – Svendborg"},
   {"route": "ev10", "near": [23.423, 58.9064], "what": "ferry Rohuküla – Heltermaa (Hiiumaa)"},
   {"route": "ev10", "near": [9.9856, 54.9941], "what": "ferry Fynshav – Søby (Ærø)"},
-  {"route": "ev10", "near": [22.5218, 58.6913], "what": "ferry Sõru – Triigi (Hiiumaa – Saaremaa)"}
+  {"route": "ev10", "near": [22.5218, 58.6913], "what": "ferry Sõru – Triigi (Hiiumaa – Saaremaa)"},
+  {"route": "ev12", "near": [-3.2948, 58.9522], "what": "ferry Orkney – Shetland (Kirkwall – Lerwick)"},
+  {"route": "ev12", "near": [-3.0694, 58.6437], "what": "ferry John o' Groats – Burwick (Orkney)"},
+  {"route": "ev12", "near": [12.8635, 56.6693], "what": "ferry Halmstad – Grenå"},
+  {"route": "ev12", "near": [1.8501, 50.9555], "what": "ferry Calais – Dover"},
+  {"route": "ev12", "near": [5.4264, 60.1456], "what": "fjord ferry south of Bergen"},
+  {"route": "ev12", "near": [5.8576, 59.3452], "what": "fjord ferry across Boknafjorden (north of Stavanger)"}
  ]}
